@@ -1,0 +1,18 @@
+[{
+ "name": "0_15_15",
+ "modelSeeds": [
+  "1421214891"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MMDGVEGGTHMYGGLENVQYVRTENQGLCRENQCHSYLVKHIKAPLPLVWMLVRRNDWPQKYKPFPSRCTVIGDPEIGSLLIVNVKGILPATTSRERLELLQDYEHILGIKISGGDHRLKLYSSILAVHPEIIEGRAGTMVIESFVVAVMQGNTKDETCYFVEALIRHNLYSLADVSEKLASQDYTQ",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 1
+}
+]

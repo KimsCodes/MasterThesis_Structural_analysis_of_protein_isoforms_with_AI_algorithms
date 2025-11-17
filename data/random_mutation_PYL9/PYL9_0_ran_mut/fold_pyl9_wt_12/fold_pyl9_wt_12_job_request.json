@@ -1,0 +1,18 @@
+[{
+ "name": "pyl9_wt_12",
+ "modelSeeds": [
+  "1936007177"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "MMDGVEGGTAMYGGLETVQYVRTHHQHLCRENQCTSALVKHIKAPLHLVWSLVRRFDQPQKYKPFVSRCTVIGDPEIGSLREVNVKSGLPATTSTERLELLDDEEHILGIKIIGGDHRLKNYSSILTVHPEIIEGRAGTMVIESFVVDVPQGNTKDETCYFVEALIRCNLKSLADVSERLASQDITQ",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 1
+}
+]

@@ -1,0 +1,18 @@
+[{
+ "name": "PYL9_15_3",
+ "modelSeeds": [
+  "1355136264"
+ ],
+ "sequences": [
+  {
+   "proteinChain": {
+    "sequence": "GPMMDGVEGDTAMYGGLETVMYVKTYHYHPCRENQCTSQLVKHIKAPLHLVWSAVRRMDHPQKYKPFVSRCTVIGDPEIGSLRDVNVKSGLPATTDTERLELLDDENHILGIKIIGGDHMLKNYSSILTVHPEIIQGRAGTMVIESFCVDVPQGNTKMETCYFVEALIRCNLKSLADVSERLASQDGTQ",
+    "count": 1,
+    "useStructureTemplate": true
+   }
+  }
+ ],
+ "dialect": "alphafoldserver",
+ "version": 1
+}
+]

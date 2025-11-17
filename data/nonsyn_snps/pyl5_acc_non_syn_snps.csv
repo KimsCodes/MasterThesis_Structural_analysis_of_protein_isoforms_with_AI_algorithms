@@ -1,0 +1,7 @@
+Chr,Pos,SNP,gene,Ref,ALt,variant,bp,AA,count,accessions
+5,1609534,5- 1609534,AT5G05440,G,C,missense_variant,c.161G>C,p.Gly54Ala,2,"6975,6976"
+5,1609741,5- 1609741,AT5G05440,G,A,missense_variant,c.368G>A,p.Arg123Lys,1,9596
+5,1609855,5- 1609855,AT5G05440,G,T,missense_variant,c.482G>T,p.Gly161Val,1,9905
+5,1609857,5- 1609857,AT5G05440,A,G,missense_variant,c.484A>G,p.Thr162Ala,1,9549
+5,1609861,5- 1609861,AT5G05440,T,C,missense_variant,c.488T>C,p.Val163Ala,4,"1163,8274,9716,9718"
+5,1609981,5- 1609981,AT5G05440,A,G,missense_variant,c.608A>G,p.Gln203Arg,1,9729

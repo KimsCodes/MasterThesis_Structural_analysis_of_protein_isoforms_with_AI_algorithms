@@ -1,0 +1,2048 @@
+# By using this file you agree to the legally binding terms of use found at alphafoldserver.com/output-terms
+data_ed5f392238916e4
+#
+_entry.id ed5f392238916e4
+#
+loop_
+_atom_type.symbol
+C 
+N 
+O 
+S 
+#
+loop_
+_audit_author.name
+_audit_author.pdbx_ordinal
+"Google DeepMind" 1 
+"Isomorphic Labs" 2 
+#
+_audit_conform.dict_location https://raw.githubusercontent.com/ihmwg/ModelCIF/master/dist/mmcif_ma.dic
+_audit_conform.dict_name     mmcif_ma.dic
+_audit_conform.dict_version  1.4.5
+#
+loop_
+_chem_comp.formula
+_chem_comp.formula_weight
+_chem_comp.id
+_chem_comp.mon_nstd_flag
+_chem_comp.name
+_chem_comp.pdbx_smiles
+_chem_comp.pdbx_synonyms
+_chem_comp.type
+"C3 H7 N O2"    89.093  ALA y ALANINE         C[C@H](N)C(O)=O                  ? "L-PEPTIDE LINKING" 
+"C6 H15 N4 O2"  175.209 ARG y ARGININE        N[C@@H](CCCNC(N)=[NH2+])C(O)=O   ? "L-PEPTIDE LINKING" 
+"C4 H8 N2 O3"   132.118 ASN y ASPARAGINE      N[C@@H](CC(N)=O)C(O)=O           ? "L-PEPTIDE LINKING" 
+"C4 H7 N O4"    133.103 ASP y "ASPARTIC ACID" N[C@@H](CC(O)=O)C(O)=O           ? "L-PEPTIDE LINKING" 
+"C3 H7 N O2 S"  121.158 CYS y CYSTEINE        N[C@@H](CS)C(O)=O                ? "L-PEPTIDE LINKING" 
+"C5 H10 N2 O3"  146.144 GLN y GLUTAMINE       N[C@@H](CCC(N)=O)C(O)=O          ? "L-PEPTIDE LINKING" 
+"C5 H9 N O4"    147.129 GLU y "GLUTAMIC ACID" N[C@@H](CCC(O)=O)C(O)=O          ? "L-PEPTIDE LINKING" 
+"C2 H5 N O2"    75.067  GLY y GLYCINE         NCC(O)=O                         ? "PEPTIDE LINKING"   
+"C6 H10 N3 O2"  156.162 HIS y HISTIDINE       N[C@@H](Cc1c[nH]c[nH+]1)C(O)=O   ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 ILE y ISOLEUCINE      CC[C@H](C)[C@H](N)C(O)=O         ? "L-PEPTIDE LINKING" 
+"C6 H13 N O2"   131.173 LEU y LEUCINE         CC(C)C[C@H](N)C(O)=O             ? "L-PEPTIDE LINKING" 
+"C6 H15 N2 O2"  147.195 LYS y LYSINE          N[C@@H](CCCC[NH3+])C(O)=O        ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2 S" 149.211 MET y METHIONINE      CSCC[C@H](N)C(O)=O               ? "L-PEPTIDE LINKING" 
+"C9 H11 N O2"   165.189 PHE y PHENYLALANINE   N[C@@H](Cc1ccccc1)C(O)=O         ? "L-PEPTIDE LINKING" 
+"C5 H9 N O2"    115.130 PRO y PROLINE         OC(=O)[C@@H]1CCCN1               ? "L-PEPTIDE LINKING" 
+"C3 H7 N O3"    105.093 SER y SERINE          N[C@@H](CO)C(O)=O                ? "L-PEPTIDE LINKING" 
+"C4 H9 N O3"    119.119 THR y THREONINE       C[C@@H](O)[C@H](N)C(O)=O         ? "L-PEPTIDE LINKING" 
+"C11 H12 N2 O2" 204.225 TRP y TRYPTOPHAN      N[C@@H](Cc1c[nH]c2ccccc12)C(O)=O ? "L-PEPTIDE LINKING" 
+"C9 H11 N O3"   181.189 TYR y TYROSINE        N[C@@H](Cc1ccc(O)cc1)C(O)=O      ? "L-PEPTIDE LINKING" 
+"C5 H11 N O2"   117.146 VAL y VALINE          CC(C)[C@H](N)C(O)=O              ? "L-PEPTIDE LINKING" 
+#
+_citation.book_publisher          ?
+_citation.country                 UK
+_citation.id                      primary
+_citation.journal_full            Nature
+_citation.journal_id_ASTM         NATUAS
+_citation.journal_id_CSD          0006
+_citation.journal_id_ISSN         0028-0836
+_citation.journal_volume          630
+_citation.page_first              493
+_citation.page_last               500
+_citation.pdbx_database_id_DOI    10.1038/s41586-024-07487-w
+_citation.pdbx_database_id_PubMed 38718835
+_citation.title                   "Accurate structure prediction of biomolecular interactions with AlphaFold 3"
+_citation.year                    2024
+#
+loop_
+_citation_author.citation_id
+_citation_author.name
+_citation_author.ordinal
+primary "Google DeepMind" 1 
+primary "Isomorphic Labs" 2 
+#
+_entity.id               1
+_entity.pdbx_description .
+_entity.type             polymer
+#
+_entity_poly.entity_id      1
+_entity_poly.pdbx_strand_id A
+_entity_poly.type           polypeptide(L)
+#
+loop_
+_entity_poly_seq.entity_id
+_entity_poly_seq.hetero
+_entity_poly_seq.mon_id
+_entity_poly_seq.num
+1 n GLY 1   
+1 n PRO 2   
+1 n MET 3   
+1 n MET 4   
+1 n ASN 5   
+1 n GLY 6   
+1 n VAL 7   
+1 n GLU 8   
+1 n GLY 9   
+1 n GLY 10  
+1 n THR 11  
+1 n ALA 12  
+1 n MET 13  
+1 n TYR 14  
+1 n TRP 15  
+1 n GLY 16  
+1 n LEU 17  
+1 n GLU 18  
+1 n THR 19  
+1 n ARG 20  
+1 n GLN 21  
+1 n TYR 22  
+1 n VAL 23  
+1 n VAL 24  
+1 n THR 25  
+1 n HIS 26  
+1 n ALA 27  
+1 n GLN 28  
+1 n HIS 29  
+1 n LEU 30  
+1 n CYS 31  
+1 n ARG 32  
+1 n GLU 33  
+1 n ASN 34  
+1 n GLN 35  
+1 n LEU 36  
+1 n THR 37  
+1 n SER 38  
+1 n ALA 39  
+1 n LEU 40  
+1 n VAL 41  
+1 n LYS 42  
+1 n HIS 43  
+1 n HIS 44  
+1 n LYS 45  
+1 n ALA 46  
+1 n PRO 47  
+1 n LEU 48  
+1 n ASP 49  
+1 n LEU 50  
+1 n VAL 51  
+1 n GLU 52  
+1 n PHE 53  
+1 n LEU 54  
+1 n VAL 55  
+1 n ARG 56  
+1 n ARG 57  
+1 n PHE 58  
+1 n ASP 59  
+1 n GLN 60  
+1 n PRO 61  
+1 n GLN 62  
+1 n LYS 63  
+1 n TYR 64  
+1 n LYS 65  
+1 n PRO 66  
+1 n PHE 67  
+1 n VAL 68  
+1 n SER 69  
+1 n ARG 70  
+1 n CYS 71  
+1 n THR 72  
+1 n VAL 73  
+1 n ILE 74  
+1 n GLY 75  
+1 n ASP 76  
+1 n PRO 77  
+1 n GLU 78  
+1 n THR 79  
+1 n GLY 80  
+1 n SER 81  
+1 n LEU 82  
+1 n PHE 83  
+1 n GLU 84  
+1 n VAL 85  
+1 n ASN 86  
+1 n VAL 87  
+1 n GLU 88  
+1 n SER 89  
+1 n GLY 90  
+1 n LEU 91  
+1 n PRO 92  
+1 n ALA 93  
+1 n THR 94  
+1 n ARG 95  
+1 n SER 96  
+1 n PHE 97  
+1 n ALA 98  
+1 n ARG 99  
+1 n LEU 100 
+1 n GLU 101 
+1 n LEU 102 
+1 n LEU 103 
+1 n ASP 104 
+1 n ASP 105 
+1 n GLU 106 
+1 n LEU 107 
+1 n HIS 108 
+1 n ILE 109 
+1 n LEU 110 
+1 n GLY 111 
+1 n ILE 112 
+1 n LYS 113 
+1 n CYS 114 
+1 n ILE 115 
+1 n GLY 116 
+1 n ALA 117 
+1 n MET 118 
+1 n HIS 119 
+1 n TYR 120 
+1 n GLN 121 
+1 n LYS 122 
+1 n ASN 123 
+1 n TYR 124 
+1 n SER 125 
+1 n SER 126 
+1 n PRO 127 
+1 n ARG 128 
+1 n THR 129 
+1 n VAL 130 
+1 n HIS 131 
+1 n PRO 132 
+1 n ASN 133 
+1 n ILE 134 
+1 n ASN 135 
+1 n ASN 136 
+1 n GLY 137 
+1 n MET 138 
+1 n ALA 139 
+1 n GLY 140 
+1 n THR 141 
+1 n MET 142 
+1 n VAL 143 
+1 n ILE 144 
+1 n GLU 145 
+1 n SER 146 
+1 n PHE 147 
+1 n VAL 148 
+1 n VAL 149 
+1 n ASP 150 
+1 n PRO 151 
+1 n PRO 152 
+1 n GLN 153 
+1 n GLY 154 
+1 n ASN 155 
+1 n THR 156 
+1 n LYS 157 
+1 n ASP 158 
+1 n GLU 159 
+1 n CYS 160 
+1 n CYS 161 
+1 n TYR 162 
+1 n PHE 163 
+1 n ASP 164 
+1 n ALA 165 
+1 n ALA 166 
+1 n LEU 167 
+1 n ILE 168 
+1 n ARG 169 
+1 n MET 170 
+1 n ASN 171 
+1 n LEU 172 
+1 n LYS 173 
+1 n SER 174 
+1 n PRO 175 
+1 n ALA 176 
+1 n ASP 177 
+1 n GLY 178 
+1 n SER 179 
+1 n GLU 180 
+1 n ARG 181 
+1 n LEU 182 
+1 n ALA 183 
+1 n CYS 184 
+1 n VAL 185 
+1 n ASP 186 
+1 n ILE 187 
+1 n THR 188 
+1 n GLN 189 
+#
+_ma_data.content_type "model coordinates"
+_ma_data.id           1
+_ma_data.name         Model
+#
+_ma_model_list.data_id          1
+_ma_model_list.model_group_id   1
+_ma_model_list.model_group_name "AlphaFold-beta-20231127 (2b86f29d-618d-47cf-8aef-20020b1102eb @ 2025-06-05 06:32:39)"
+_ma_model_list.model_id         1
+_ma_model_list.model_name       "Top ranked model"
+_ma_model_list.model_type       "Ab initio model"
+_ma_model_list.ordinal_id       1
+#
+loop_
+_ma_protocol_step.method_type
+_ma_protocol_step.ordinal_id
+_ma_protocol_step.protocol_id
+_ma_protocol_step.step_id
+"coevolution MSA" 1 1 1 
+"template search" 2 1 2 
+modeling          3 1 3 
+#
+loop_
+_ma_qa_metric.id
+_ma_qa_metric.mode
+_ma_qa_metric.name
+_ma_qa_metric.software_group_id
+_ma_qa_metric.type
+1 global pLDDT 1 pLDDT 
+2 local  pLDDT 1 pLDDT 
+#
+_ma_qa_metric_global.metric_id    1
+_ma_qa_metric_global.metric_value 71.53
+_ma_qa_metric_global.model_id     1
+_ma_qa_metric_global.ordinal_id   1
+#
+_ma_software_group.group_id    1
+_ma_software_group.ordinal_id  1
+_ma_software_group.software_id 1
+#
+_ma_target_entity.data_id   1
+_ma_target_entity.entity_id 1
+_ma_target_entity.origin    .
+#
+_ma_target_entity_instance.asym_id   A
+_ma_target_entity_instance.details   .
+_ma_target_entity_instance.entity_id 1
+#
+loop_
+_pdbx_data_usage.details
+_pdbx_data_usage.id
+_pdbx_data_usage.type
+_pdbx_data_usage.url
+;NON-COMMERCIAL USE ONLY, BY USING THIS FILE YOU AGREE TO THE TERMS OF USE FOUND
+AT alphafoldserver.com/output-terms.
+;
+1 license    ? 
+;THE INFORMATION IS NOT INTENDED FOR, HAS NOT BEEN VALIDATED FOR, AND IS NOT
+APPROVED FOR CLINICAL USE. IT SHOULD NOT BE USED FOR CLINICAL PURPOSE OR RELIED
+ON FOR MEDICAL OR OTHER PROFESSIONAL ADVICE. IT IS THEORETICAL MODELLING ONLY
+AND CAUTION SHOULD BE EXERCISED IN ITS USE. IT IS PROVIDED "AS-IS" WITHOUT ANY
+WARRANTY OF ANY KIND, WHETHER EXPRESSED OR IMPLIED. NO WARRANTY IS GIVEN THAT
+USE OF THE INFORMATION SHALL NOT INFRINGE THE RIGHTS OF ANY THIRD PARTY.
+;
+2 disclaimer ? 
+#
+loop_
+_pdbx_poly_seq_scheme.asym_id
+_pdbx_poly_seq_scheme.auth_seq_num
+_pdbx_poly_seq_scheme.entity_id
+_pdbx_poly_seq_scheme.hetero
+_pdbx_poly_seq_scheme.mon_id
+_pdbx_poly_seq_scheme.pdb_ins_code
+_pdbx_poly_seq_scheme.pdb_seq_num
+_pdbx_poly_seq_scheme.pdb_strand_id
+_pdbx_poly_seq_scheme.seq_id
+A 1   1 n GLY . 1   A 1   
+A 2   1 n PRO . 2   A 2   
+A 3   1 n MET . 3   A 3   
+A 4   1 n MET . 4   A 4   
+A 5   1 n ASN . 5   A 5   
+A 6   1 n GLY . 6   A 6   
+A 7   1 n VAL . 7   A 7   
+A 8   1 n GLU . 8   A 8   
+A 9   1 n GLY . 9   A 9   
+A 10  1 n GLY . 10  A 10  
+A 11  1 n THR . 11  A 11  
+A 12  1 n ALA . 12  A 12  
+A 13  1 n MET . 13  A 13  
+A 14  1 n TYR . 14  A 14  
+A 15  1 n TRP . 15  A 15  
+A 16  1 n GLY . 16  A 16  
+A 17  1 n LEU . 17  A 17  
+A 18  1 n GLU . 18  A 18  
+A 19  1 n THR . 19  A 19  
+A 20  1 n ARG . 20  A 20  
+A 21  1 n GLN . 21  A 21  
+A 22  1 n TYR . 22  A 22  
+A 23  1 n VAL . 23  A 23  
+A 24  1 n VAL . 24  A 24  
+A 25  1 n THR . 25  A 25  
+A 26  1 n HIS . 26  A 26  
+A 27  1 n ALA . 27  A 27  
+A 28  1 n GLN . 28  A 28  
+A 29  1 n HIS . 29  A 29  
+A 30  1 n LEU . 30  A 30  
+A 31  1 n CYS . 31  A 31  
+A 32  1 n ARG . 32  A 32  
+A 33  1 n GLU . 33  A 33  
+A 34  1 n ASN . 34  A 34  
+A 35  1 n GLN . 35  A 35  
+A 36  1 n LEU . 36  A 36  
+A 37  1 n THR . 37  A 37  
+A 38  1 n SER . 38  A 38  
+A 39  1 n ALA . 39  A 39  
+A 40  1 n LEU . 40  A 40  
+A 41  1 n VAL . 41  A 41  
+A 42  1 n LYS . 42  A 42  
+A 43  1 n HIS . 43  A 43  
+A 44  1 n HIS . 44  A 44  
+A 45  1 n LYS . 45  A 45  
+A 46  1 n ALA . 46  A 46  
+A 47  1 n PRO . 47  A 47  
+A 48  1 n LEU . 48  A 48  
+A 49  1 n ASP . 49  A 49  
+A 50  1 n LEU . 50  A 50  
+A 51  1 n VAL . 51  A 51  
+A 52  1 n GLU . 52  A 52  
+A 53  1 n PHE . 53  A 53  
+A 54  1 n LEU . 54  A 54  
+A 55  1 n VAL . 55  A 55  
+A 56  1 n ARG . 56  A 56  
+A 57  1 n ARG . 57  A 57  
+A 58  1 n PHE . 58  A 58  
+A 59  1 n ASP . 59  A 59  
+A 60  1 n GLN . 60  A 60  
+A 61  1 n PRO . 61  A 61  
+A 62  1 n GLN . 62  A 62  
+A 63  1 n LYS . 63  A 63  
+A 64  1 n TYR . 64  A 64  
+A 65  1 n LYS . 65  A 65  
+A 66  1 n PRO . 66  A 66  
+A 67  1 n PHE . 67  A 67  
+A 68  1 n VAL . 68  A 68  
+A 69  1 n SER . 69  A 69  
+A 70  1 n ARG . 70  A 70  
+A 71  1 n CYS . 71  A 71  
+A 72  1 n THR . 72  A 72  
+A 73  1 n VAL . 73  A 73  
+A 74  1 n ILE . 74  A 74  
+A 75  1 n GLY . 75  A 75  
+A 76  1 n ASP . 76  A 76  
+A 77  1 n PRO . 77  A 77  
+A 78  1 n GLU . 78  A 78  
+A 79  1 n THR . 79  A 79  
+A 80  1 n GLY . 80  A 80  
+A 81  1 n SER . 81  A 81  
+A 82  1 n LEU . 82  A 82  
+A 83  1 n PHE . 83  A 83  
+A 84  1 n GLU . 84  A 84  
+A 85  1 n VAL . 85  A 85  
+A 86  1 n ASN . 86  A 86  
+A 87  1 n VAL . 87  A 87  
+A 88  1 n GLU . 88  A 88  
+A 89  1 n SER . 89  A 89  
+A 90  1 n GLY . 90  A 90  
+A 91  1 n LEU . 91  A 91  
+A 92  1 n PRO . 92  A 92  
+A 93  1 n ALA . 93  A 93  
+A 94  1 n THR . 94  A 94  
+A 95  1 n ARG . 95  A 95  
+A 96  1 n SER . 96  A 96  
+A 97  1 n PHE . 97  A 97  
+A 98  1 n ALA . 98  A 98  
+A 99  1 n ARG . 99  A 99  
+A 100 1 n LEU . 100 A 100 
+A 101 1 n GLU . 101 A 101 
+A 102 1 n LEU . 102 A 102 
+A 103 1 n LEU . 103 A 103 
+A 104 1 n ASP . 104 A 104 
+A 105 1 n ASP . 105 A 105 
+A 106 1 n GLU . 106 A 106 
+A 107 1 n LEU . 107 A 107 
+A 108 1 n HIS . 108 A 108 
+A 109 1 n ILE . 109 A 109 
+A 110 1 n LEU . 110 A 110 
+A 111 1 n GLY . 111 A 111 
+A 112 1 n ILE . 112 A 112 
+A 113 1 n LYS . 113 A 113 
+A 114 1 n CYS . 114 A 114 
+A 115 1 n ILE . 115 A 115 
+A 116 1 n GLY . 116 A 116 
+A 117 1 n ALA . 117 A 117 
+A 118 1 n MET . 118 A 118 
+A 119 1 n HIS . 119 A 119 
+A 120 1 n TYR . 120 A 120 
+A 121 1 n GLN . 121 A 121 
+A 122 1 n LYS . 122 A 122 
+A 123 1 n ASN . 123 A 123 
+A 124 1 n TYR . 124 A 124 
+A 125 1 n SER . 125 A 125 
+A 126 1 n SER . 126 A 126 
+A 127 1 n PRO . 127 A 127 
+A 128 1 n ARG . 128 A 128 
+A 129 1 n THR . 129 A 129 
+A 130 1 n VAL . 130 A 130 
+A 131 1 n HIS . 131 A 131 
+A 132 1 n PRO . 132 A 132 
+A 133 1 n ASN . 133 A 133 
+A 134 1 n ILE . 134 A 134 
+A 135 1 n ASN . 135 A 135 
+A 136 1 n ASN . 136 A 136 
+A 137 1 n GLY . 137 A 137 
+A 138 1 n MET . 138 A 138 
+A 139 1 n ALA . 139 A 139 
+A 140 1 n GLY . 140 A 140 
+A 141 1 n THR . 141 A 141 
+A 142 1 n MET . 142 A 142 
+A 143 1 n VAL . 143 A 143 
+A 144 1 n ILE . 144 A 144 
+A 145 1 n GLU . 145 A 145 
+A 146 1 n SER . 146 A 146 
+A 147 1 n PHE . 147 A 147 
+A 148 1 n VAL . 148 A 148 
+A 149 1 n VAL . 149 A 149 
+A 150 1 n ASP . 150 A 150 
+A 151 1 n PRO . 151 A 151 
+A 152 1 n PRO . 152 A 152 
+A 153 1 n GLN . 153 A 153 
+A 154 1 n GLY . 154 A 154 
+A 155 1 n ASN . 155 A 155 
+A 156 1 n THR . 156 A 156 
+A 157 1 n LYS . 157 A 157 
+A 158 1 n ASP . 158 A 158 
+A 159 1 n GLU . 159 A 159 
+A 160 1 n CYS . 160 A 160 
+A 161 1 n CYS . 161 A 161 
+A 162 1 n TYR . 162 A 162 
+A 163 1 n PHE . 163 A 163 
+A 164 1 n ASP . 164 A 164 
+A 165 1 n ALA . 165 A 165 
+A 166 1 n ALA . 166 A 166 
+A 167 1 n LEU . 167 A 167 
+A 168 1 n ILE . 168 A 168 
+A 169 1 n ARG . 169 A 169 
+A 170 1 n MET . 170 A 170 
+A 171 1 n ASN . 171 A 171 
+A 172 1 n LEU . 172 A 172 
+A 173 1 n LYS . 173 A 173 
+A 174 1 n SER . 174 A 174 
+A 175 1 n PRO . 175 A 175 
+A 176 1 n ALA . 176 A 176 
+A 177 1 n ASP . 177 A 177 
+A 178 1 n GLY . 178 A 178 
+A 179 1 n SER . 179 A 179 
+A 180 1 n GLU . 180 A 180 
+A 181 1 n ARG . 181 A 181 
+A 182 1 n LEU . 182 A 182 
+A 183 1 n ALA . 183 A 183 
+A 184 1 n CYS . 184 A 184 
+A 185 1 n VAL . 185 A 185 
+A 186 1 n ASP . 186 A 186 
+A 187 1 n ILE . 187 A 187 
+A 188 1 n THR . 188 A 188 
+A 189 1 n GLN . 189 A 189 
+#
+_software.classification other
+_software.date           ?
+_software.description    "Structure prediction"
+_software.name           AlphaFold
+_software.pdbx_ordinal   1
+_software.type           package
+_software.version        "AlphaFold-beta-20231127 (2b86f29d-618d-47cf-8aef-20020b1102eb @ 2025-06-05 06:32:39)"
+#
+_struct_asym.entity_id 1
+_struct_asym.id        A
+#
+loop_
+_atom_site.group_PDB
+_atom_site.id
+_atom_site.type_symbol
+_atom_site.label_atom_id
+_atom_site.label_alt_id
+_atom_site.label_comp_id
+_atom_site.label_asym_id
+_atom_site.label_entity_id
+_atom_site.label_seq_id
+_atom_site.pdbx_PDB_ins_code
+_atom_site.Cartn_x
+_atom_site.Cartn_y
+_atom_site.Cartn_z
+_atom_site.occupancy
+_atom_site.B_iso_or_equiv
+_atom_site.auth_seq_id
+_atom_site.auth_asym_id
+_atom_site.pdbx_PDB_model_num
+ATOM 1    N N   . GLY A 1 1   ? 17.416  10.919  18.515  1.00 32.71 1   A 1 
+ATOM 2    C CA  . GLY A 1 1   ? 16.482  9.882   18.027  1.00 39.63 1   A 1 
+ATOM 3    C C   . GLY A 1 1   ? 17.063  9.262   16.781  1.00 40.41 1   A 1 
+ATOM 4    O O   . GLY A 1 1   ? 17.840  9.950   16.135  1.00 38.29 1   A 1 
+ATOM 5    N N   . PRO A 1 2   ? 16.758  7.989   16.478  1.00 33.73 2   A 1 
+ATOM 6    C CA  . PRO A 1 2   ? 17.337  7.329   15.309  1.00 37.71 2   A 1 
+ATOM 7    C C   . PRO A 1 2   ? 16.931  8.106   14.050  1.00 38.95 2   A 1 
+ATOM 8    O O   . PRO A 1 2   ? 15.753  8.336   13.805  1.00 38.36 2   A 1 
+ATOM 9    C CB  . PRO A 1 2   ? 16.813  5.891   15.339  1.00 37.14 2   A 1 
+ATOM 10   C CG  . PRO A 1 2   ? 15.514  5.992   16.137  1.00 36.55 2   A 1 
+ATOM 11   C CD  . PRO A 1 2   ? 15.752  7.156   17.103  1.00 40.52 2   A 1 
+ATOM 12   N N   . MET A 1 3   ? 17.920  8.565   13.296  1.00 30.37 3   A 1 
+ATOM 13   C CA  . MET A 1 3   ? 17.705  9.152   11.981  1.00 33.85 3   A 1 
+ATOM 14   C C   . MET A 1 3   ? 17.206  8.039   11.052  1.00 35.62 3   A 1 
+ATOM 15   O O   . MET A 1 3   ? 17.853  7.007   10.926  1.00 35.40 3   A 1 
+ATOM 16   C CB  . MET A 1 3   ? 19.003  9.757   11.428  1.00 33.71 3   A 1 
+ATOM 17   C CG  . MET A 1 3   ? 19.406  11.077  12.116  1.00 30.50 3   A 1 
+ATOM 18   S SD  . MET A 1 3   ? 20.850  11.873  11.348  1.00 27.98 3   A 1 
+ATOM 19   C CE  . MET A 1 3   ? 21.015  13.353  12.367  1.00 26.02 3   A 1 
+ATOM 20   N N   . MET A 1 4   ? 16.060  8.252   10.399  1.00 38.48 4   A 1 
+ATOM 21   C CA  . MET A 1 4   ? 15.753  7.510   9.185   1.00 40.80 4   A 1 
+ATOM 22   C C   . MET A 1 4   ? 16.860  7.840   8.180   1.00 41.31 4   A 1 
+ATOM 23   O O   . MET A 1 4   ? 16.965  8.985   7.733   1.00 40.46 4   A 1 
+ATOM 24   C CB  . MET A 1 4   ? 14.382  7.909   8.613   1.00 40.38 4   A 1 
+ATOM 25   C CG  . MET A 1 4   ? 13.209  7.251   9.350   1.00 37.52 4   A 1 
+ATOM 26   S SD  . MET A 1 4   ? 11.607  7.651   8.588   1.00 35.06 4   A 1 
+ATOM 27   C CE  . MET A 1 4   ? 10.504  6.574   9.523   1.00 34.19 4   A 1 
+ATOM 28   N N   . ASN A 1 5   ? 17.698  6.861   7.861   1.00 38.50 5   A 1 
+ATOM 29   C CA  . ASN A 1 5   ? 18.680  6.987   6.789   1.00 41.81 5   A 1 
+ATOM 30   C C   . ASN A 1 5   ? 17.911  7.059   5.466   1.00 41.15 5   A 1 
+ATOM 31   O O   . ASN A 1 5   ? 17.563  6.041   4.881   1.00 39.33 5   A 1 
+ATOM 32   C CB  . ASN A 1 5   ? 19.684  5.823   6.858   1.00 41.47 5   A 1 
+ATOM 33   C CG  . ASN A 1 5   ? 20.669  5.926   8.016   1.00 36.99 5   A 1 
+ATOM 34   O OD1 . ASN A 1 5   ? 20.851  6.959   8.630   1.00 33.66 5   A 1 
+ATOM 35   N ND2 . ASN A 1 5   ? 21.343  4.851   8.342   1.00 33.16 5   A 1 
+ATOM 36   N N   . GLY A 1 6   ? 17.555  8.282   5.057   1.00 37.95 6   A 1 
+ATOM 37   C CA  . GLY A 1 6   ? 17.089  8.547   3.714   1.00 40.02 6   A 1 
+ATOM 38   C C   . GLY A 1 6   ? 18.206  8.207   2.736   1.00 40.12 6   A 1 
+ATOM 39   O O   . GLY A 1 6   ? 19.353  8.580   2.970   1.00 38.04 6   A 1 
+ATOM 40   N N   . VAL A 1 7   ? 17.863  7.509   1.659   1.00 33.18 7   A 1 
+ATOM 41   C CA  . VAL A 1 7   ? 18.750  7.200   0.536   1.00 35.23 7   A 1 
+ATOM 42   C C   . VAL A 1 7   ? 19.466  8.486   0.102   1.00 35.07 7   A 1 
+ATOM 43   O O   . VAL A 1 7   ? 18.813  9.438   -0.333  1.00 33.33 7   A 1 
+ATOM 44   C CB  . VAL A 1 7   ? 17.930  6.598   -0.621  1.00 33.53 7   A 1 
+ATOM 45   C CG1 . VAL A 1 7   ? 18.792  6.246   -1.836  1.00 30.56 7   A 1 
+ATOM 46   C CG2 . VAL A 1 7   ? 17.188  5.318   -0.176  1.00 30.83 7   A 1 
+ATOM 47   N N   . GLU A 1 8   ? 20.790  8.546   0.254   1.00 28.17 8   A 1 
+ATOM 48   C CA  . GLU A 1 8   ? 21.611  9.643   -0.253  1.00 30.90 8   A 1 
+ATOM 49   C C   . GLU A 1 8   ? 21.454  9.724   -1.776  1.00 31.56 8   A 1 
+ATOM 50   O O   . GLU A 1 8   ? 21.816  8.805   -2.501  1.00 30.33 8   A 1 
+ATOM 51   C CB  . GLU A 1 8   ? 23.086  9.463   0.155   1.00 29.78 8   A 1 
+ATOM 52   C CG  . GLU A 1 8   ? 23.337  9.738   1.653   1.00 25.97 8   A 1 
+ATOM 53   C CD  . GLU A 1 8   ? 24.833  9.737   2.034   1.00 23.58 8   A 1 
+ATOM 54   O OE1 . GLU A 1 8   ? 25.151  10.363  3.068   1.00 21.88 8   A 1 
+ATOM 55   O OE2 . GLU A 1 8   ? 25.635  9.146   1.290   1.00 25.04 8   A 1 
+ATOM 56   N N   . GLY A 1 9   ? 20.839  10.810  -2.264  1.00 29.64 9   A 1 
+ATOM 57   C CA  . GLY A 1 9   ? 20.593  11.044  -3.694  1.00 32.29 9   A 1 
+ATOM 58   C C   . GLY A 1 9   ? 19.139  11.315  -4.079  1.00 33.53 9   A 1 
+ATOM 59   O O   . GLY A 1 9   ? 18.872  11.804  -5.182  1.00 32.00 9   A 1 
+ATOM 60   N N   . GLY A 1 10  ? 18.174  11.082  -3.184  1.00 30.50 10  A 1 
+ATOM 61   C CA  . GLY A 1 10  ? 16.800  11.544  -3.363  1.00 32.87 10  A 1 
+ATOM 62   C C   . GLY A 1 10  ? 16.649  12.967  -2.822  1.00 33.80 10  A 1 
+ATOM 63   O O   . GLY A 1 10  ? 17.028  13.231  -1.690  1.00 32.69 10  A 1 
+ATOM 64   N N   . THR A 1 11  ? 16.071  13.888  -3.595  1.00 27.87 11  A 1 
+ATOM 65   C CA  . THR A 1 11  ? 15.655  15.217  -3.122  1.00 29.76 11  A 1 
+ATOM 66   C C   . THR A 1 11  ? 14.921  15.033  -1.797  1.00 31.39 11  A 1 
+ATOM 67   O O   . THR A 1 11  ? 13.854  14.420  -1.774  1.00 30.33 11  A 1 
+ATOM 68   C CB  . THR A 1 11  ? 14.703  15.883  -4.128  1.00 27.99 11  A 1 
+ATOM 69   O OG1 . THR A 1 11  ? 15.197  15.751  -5.436  1.00 25.03 11  A 1 
+ATOM 70   C CG2 . THR A 1 11  ? 14.531  17.380  -3.858  1.00 24.30 11  A 1 
+ATOM 71   N N   . ALA A 1 12  ? 15.500  15.518  -0.691  1.00 32.79 12  A 1 
+ATOM 72   C CA  . ALA A 1 12  ? 14.887  15.434  0.627   1.00 34.69 12  A 1 
+ATOM 73   C C   . ALA A 1 12  ? 13.535  16.163  0.565   1.00 36.29 12  A 1 
+ATOM 74   O O   . ALA A 1 12  ? 13.469  17.392  0.592   1.00 35.52 12  A 1 
+ATOM 75   C CB  . ALA A 1 12  ? 15.846  16.038  1.668   1.00 32.96 12  A 1 
+ATOM 76   N N   . MET A 1 13  ? 12.455  15.386  0.391   1.00 39.83 13  A 1 
+ATOM 77   C CA  . MET A 1 13  ? 11.114  15.934  0.301   1.00 40.99 13  A 1 
+ATOM 78   C C   . MET A 1 13  ? 10.810  16.560  1.655   1.00 43.50 13  A 1 
+ATOM 79   O O   . MET A 1 13  ? 10.755  15.869  2.674   1.00 42.25 13  A 1 
+ATOM 80   C CB  . MET A 1 13  ? 10.123  14.844  -0.129  1.00 38.75 13  A 1 
+ATOM 81   C CG  . MET A 1 13  ? 8.759   15.415  -0.506  1.00 34.67 13  A 1 
+ATOM 82   S SD  . MET A 1 13  ? 7.553   14.183  -1.112  1.00 31.88 13  A 1 
+ATOM 83   C CE  . MET A 1 13  ? 8.162   13.886  -2.779  1.00 29.94 13  A 1 
+ATOM 84   N N   . TYR A 1 14  ? 10.688  17.891  1.691   1.00 38.89 14  A 1 
+ATOM 85   C CA  . TYR A 1 14  ? 10.360  18.607  2.913   1.00 40.51 14  A 1 
+ATOM 86   C C   . TYR A 1 14  ? 8.888   18.350  3.236   1.00 42.62 14  A 1 
+ATOM 87   O O   . TYR A 1 14  ? 7.995   19.053  2.791   1.00 40.62 14  A 1 
+ATOM 88   C CB  . TYR A 1 14  ? 10.707  20.091  2.772   1.00 36.30 14  A 1 
+ATOM 89   C CG  . TYR A 1 14  ? 10.751  20.826  4.108   1.00 32.01 14  A 1 
+ATOM 90   C CD1 . TYR A 1 14  ? 9.598   21.439  4.620   1.00 29.04 14  A 1 
+ATOM 91   C CD2 . TYR A 1 14  ? 11.963  20.894  4.821   1.00 27.64 14  A 1 
+ATOM 92   C CE1 . TYR A 1 14  ? 9.652   22.121  5.853   1.00 25.38 14  A 1 
+ATOM 93   C CE2 . TYR A 1 14  ? 12.015  21.577  6.056   1.00 26.52 14  A 1 
+ATOM 94   C CZ  . TYR A 1 14  ? 10.867  22.194  6.571   1.00 27.12 14  A 1 
+ATOM 95   O OH  . TYR A 1 14  ? 10.917  22.859  7.758   1.00 25.71 14  A 1 
+ATOM 96   N N   . TRP A 1 15  ? 8.632   17.275  3.977   1.00 49.00 15  A 1 
+ATOM 97   C CA  . TRP A 1 15  ? 7.293   17.002  4.483   1.00 51.92 15  A 1 
+ATOM 98   C C   . TRP A 1 15  ? 6.918   18.043  5.540   1.00 53.22 15  A 1 
+ATOM 99   O O   . TRP A 1 15  ? 7.728   18.367  6.413   1.00 50.53 15  A 1 
+ATOM 100  C CB  . TRP A 1 15  ? 7.222   15.574  5.034   1.00 49.63 15  A 1 
+ATOM 101  C CG  . TRP A 1 15  ? 7.533   14.466  4.078   1.00 48.30 15  A 1 
+ATOM 102  C CD1 . TRP A 1 15  ? 7.402   14.508  2.732   1.00 45.18 15  A 1 
+ATOM 103  C CD2 . TRP A 1 15  ? 8.007   13.119  4.372   1.00 45.89 15  A 1 
+ATOM 104  N NE1 . TRP A 1 15  ? 7.757   13.293  2.182   1.00 41.00 15  A 1 
+ATOM 105  C CE2 . TRP A 1 15  ? 8.133   12.392  3.152   1.00 42.13 15  A 1 
+ATOM 106  C CE3 . TRP A 1 15  ? 8.330   12.431  5.558   1.00 41.47 15  A 1 
+ATOM 107  C CZ2 . TRP A 1 15  ? 8.558   11.062  3.107   1.00 42.16 15  A 1 
+ATOM 108  C CZ3 . TRP A 1 15  ? 8.761   11.085  5.525   1.00 40.89 15  A 1 
+ATOM 109  C CH2 . TRP A 1 15  ? 8.871   10.401  4.307   1.00 41.26 15  A 1 
+ATOM 110  N N   . GLY A 1 16  ? 5.697   18.555  5.470   1.00 59.66 16  A 1 
+ATOM 111  C CA  . GLY A 1 16  ? 5.123   19.357  6.547   1.00 63.62 16  A 1 
+ATOM 112  C C   . GLY A 1 16  ? 5.119   18.593  7.878   1.00 66.84 16  A 1 
+ATOM 113  O O   . GLY A 1 16  ? 5.188   17.356  7.885   1.00 64.89 16  A 1 
+ATOM 114  N N   . LEU A 1 17  ? 5.052   19.307  8.996   1.00 59.29 17  A 1 
+ATOM 115  C CA  . LEU A 1 17  ? 5.075   18.703  10.334  1.00 63.74 17  A 1 
+ATOM 116  C C   . LEU A 1 17  ? 3.988   17.631  10.510  1.00 65.29 17  A 1 
+ATOM 117  O O   . LEU A 1 17  ? 4.262   16.565  11.053  1.00 64.38 17  A 1 
+ATOM 118  C CB  . LEU A 1 17  ? 4.907   19.804  11.395  1.00 62.51 17  A 1 
+ATOM 119  C CG  . LEU A 1 17  ? 6.133   20.721  11.572  1.00 56.67 17  A 1 
+ATOM 120  C CD1 . LEU A 1 17  ? 5.781   21.879  12.509  1.00 51.94 17  A 1 
+ATOM 121  C CD2 . LEU A 1 17  ? 7.332   19.976  12.167  1.00 55.33 17  A 1 
+ATOM 122  N N   . GLU A 1 18  ? 2.791   17.877  9.974   1.00 62.51 18  A 1 
+ATOM 123  C CA  . GLU A 1 18  ? 1.660   16.949  9.989   1.00 67.73 18  A 1 
+ATOM 124  C C   . GLU A 1 18  ? 1.965   15.648  9.234   1.00 68.33 18  A 1 
+ATOM 125  O O   . GLU A 1 18  ? 1.839   14.559  9.788   1.00 67.81 18  A 1 
+ATOM 126  C CB  . GLU A 1 18  ? 0.467   17.694  9.390   1.00 66.13 18  A 1 
+ATOM 127  C CG  . GLU A 1 18  ? -0.831  16.897  9.448   1.00 58.78 18  A 1 
+ATOM 128  C CD  . GLU A 1 18  ? -2.011  17.697  8.878   1.00 55.14 18  A 1 
+ATOM 129  O OE1 . GLU A 1 18  ? -3.161  17.326  9.202   1.00 51.31 18  A 1 
+ATOM 130  O OE2 . GLU A 1 18  ? -1.747  18.660  8.121   1.00 52.30 18  A 1 
+ATOM 131  N N   . THR A 1 19  ? 2.476   15.739  8.009   1.00 66.31 19  A 1 
+ATOM 132  C CA  . THR A 1 19  ? 2.890   14.563  7.221   1.00 68.40 19  A 1 
+ATOM 133  C C   . THR A 1 19  ? 3.954   13.742  7.944   1.00 69.25 19  A 1 
+ATOM 134  O O   . THR A 1 19  ? 3.882   12.518  7.976   1.00 68.26 19  A 1 
+ATOM 135  C CB  . THR A 1 19  ? 3.443   14.996  5.854   1.00 66.76 19  A 1 
+ATOM 136  O OG1 . THR A 1 19  ? 2.526   15.816  5.180   1.00 61.51 19  A 1 
+ATOM 137  C CG2 . THR A 1 19  ? 3.767   13.813  4.945   1.00 62.17 19  A 1 
+ATOM 138  N N   . ARG A 1 20  ? 4.945   14.409  8.567   1.00 67.44 20  A 1 
+ATOM 139  C CA  . ARG A 1 20  ? 5.966   13.720  9.354   1.00 67.11 20  A 1 
+ATOM 140  C C   . ARG A 1 20  ? 5.363   12.978  10.540  1.00 67.62 20  A 1 
+ATOM 141  O O   . ARG A 1 20  ? 5.760   11.848  10.801  1.00 67.17 20  A 1 
+ATOM 142  C CB  . ARG A 1 20  ? 7.034   14.698  9.867   1.00 65.06 20  A 1 
+ATOM 143  C CG  . ARG A 1 20  ? 7.913   15.226  8.731   1.00 58.63 20  A 1 
+ATOM 144  C CD  . ARG A 1 20  ? 8.981   16.147  9.318   1.00 55.42 20  A 1 
+ATOM 145  N NE  . ARG A 1 20  ? 9.829   16.730  8.256   1.00 50.60 20  A 1 
+ATOM 146  C CZ  . ARG A 1 20  ? 11.008  17.288  8.410   1.00 43.58 20  A 1 
+ATOM 147  N NH1 . ARG A 1 20  ? 11.582  17.404  9.588   1.00 41.41 20  A 1 
+ATOM 148  N NH2 . ARG A 1 20  ? 11.647  17.763  7.384   1.00 39.58 20  A 1 
+ATOM 149  N N   . GLN A 1 21  ? 4.399   13.594  11.235  1.00 67.49 21  A 1 
+ATOM 150  C CA  . GLN A 1 21  ? 3.723   12.969  12.359  1.00 69.30 21  A 1 
+ATOM 151  C C   . GLN A 1 21  ? 2.985   11.703  11.918  1.00 69.37 21  A 1 
+ATOM 152  O O   . GLN A 1 21  ? 3.185   10.653  12.520  1.00 68.72 21  A 1 
+ATOM 153  C CB  . GLN A 1 21  ? 2.783   13.988  13.025  1.00 68.95 21  A 1 
+ATOM 154  C CG  . GLN A 1 21  ? 2.136   13.433  14.305  1.00 62.80 21  A 1 
+ATOM 155  C CD  . GLN A 1 21  ? 3.159   13.064  15.370  1.00 58.40 21  A 1 
+ATOM 156  O OE1 . GLN A 1 21  ? 4.156   13.735  15.578  1.00 55.81 21  A 1 
+ATOM 157  N NE2 . GLN A 1 21  ? 2.965   11.981  16.078  1.00 52.14 21  A 1 
+ATOM 158  N N   . TYR A 1 22  ? 2.220   11.749  10.814  1.00 70.73 22  A 1 
+ATOM 159  C CA  . TYR A 1 22  ? 1.545   10.569  10.277  1.00 72.87 22  A 1 
+ATOM 160  C C   . TYR A 1 22  ? 2.523   9.457   9.864   1.00 71.93 22  A 1 
+ATOM 161  O O   . TYR A 1 22  ? 2.295   8.298   10.194  1.00 71.08 22  A 1 
+ATOM 162  C CB  . TYR A 1 22  ? 0.672   10.961  9.083   1.00 73.05 22  A 1 
+ATOM 163  C CG  . TYR A 1 22  ? -0.622  11.643  9.451   1.00 71.26 22  A 1 
+ATOM 164  C CD1 . TYR A 1 22  ? -1.574  10.960  10.226  1.00 67.99 22  A 1 
+ATOM 165  C CD2 . TYR A 1 22  ? -0.898  12.940  8.986   1.00 67.57 22  A 1 
+ATOM 166  C CE1 . TYR A 1 22  ? -2.806  11.574  10.544  1.00 63.99 22  A 1 
+ATOM 167  C CE2 . TYR A 1 22  ? -2.125  13.561  9.298   1.00 64.24 22  A 1 
+ATOM 168  C CZ  . TYR A 1 22  ? -3.074  12.875  10.076  1.00 65.72 22  A 1 
+ATOM 169  O OH  . TYR A 1 22  ? -4.265  13.469  10.376  1.00 63.17 22  A 1 
+ATOM 170  N N   . VAL A 1 23  ? 3.638   9.796   9.215   1.00 71.75 23  A 1 
+ATOM 171  C CA  . VAL A 1 23  ? 4.670   8.806   8.860   1.00 70.66 23  A 1 
+ATOM 172  C C   . VAL A 1 23  ? 5.256   8.156   10.108  1.00 69.37 23  A 1 
+ATOM 173  O O   . VAL A 1 23  ? 5.380   6.938   10.163  1.00 68.14 23  A 1 
+ATOM 174  C CB  . VAL A 1 23  ? 5.768   9.439   7.981   1.00 69.35 23  A 1 
+ATOM 175  C CG1 . VAL A 1 23  ? 6.970   8.510   7.773   1.00 64.01 23  A 1 
+ATOM 176  C CG2 . VAL A 1 23  ? 5.220   9.767   6.586   1.00 65.55 23  A 1 
+ATOM 177  N N   . VAL A 1 24  ? 5.581   8.932   11.141  1.00 69.07 24  A 1 
+ATOM 178  C CA  . VAL A 1 24  ? 6.123   8.388   12.399  1.00 68.79 24  A 1 
+ATOM 179  C C   . VAL A 1 24  ? 5.106   7.499   13.113  1.00 68.23 24  A 1 
+ATOM 180  O O   . VAL A 1 24  ? 5.483   6.468   13.657  1.00 66.60 24  A 1 
+ATOM 181  C CB  . VAL A 1 24  ? 6.611   9.525   13.317  1.00 67.62 24  A 1 
+ATOM 182  C CG1 . VAL A 1 24  ? 6.960   9.053   14.737  1.00 61.75 24  A 1 
+ATOM 183  C CG2 . VAL A 1 24  ? 7.885   10.168  12.735  1.00 64.19 24  A 1 
+ATOM 184  N N   . THR A 1 25  ? 3.822   7.871   13.100  1.00 70.25 25  A 1 
+ATOM 185  C CA  . THR A 1 25  ? 2.772   7.128   13.801  1.00 70.40 25  A 1 
+ATOM 186  C C   . THR A 1 25  ? 2.356   5.849   13.076  1.00 68.77 25  A 1 
+ATOM 187  O O   . THR A 1 25  ? 2.166   4.822   13.718  1.00 66.04 25  A 1 
+ATOM 188  C CB  . THR A 1 25  ? 1.551   8.038   14.024  1.00 69.98 25  A 1 
+ATOM 189  O OG1 . THR A 1 25  ? 1.935   9.168   14.773  1.00 65.63 25  A 1 
+ATOM 190  C CG2 . THR A 1 25  ? 0.439   7.367   14.823  1.00 65.63 25  A 1 
+ATOM 191  N N   . HIS A 1 26  ? 2.234   5.891   11.741  1.00 69.58 26  A 1 
+ATOM 192  C CA  . HIS A 1 26  ? 1.587   4.826   10.973  1.00 67.31 26  A 1 
+ATOM 193  C C   . HIS A 1 26  ? 2.517   4.067   10.016  1.00 66.79 26  A 1 
+ATOM 194  O O   . HIS A 1 26  ? 2.183   2.965   9.593   1.00 64.63 26  A 1 
+ATOM 195  C CB  . HIS A 1 26  ? 0.402   5.419   10.198  1.00 65.84 26  A 1 
+ATOM 196  C CG  . HIS A 1 26  ? -0.634  6.044   11.091  1.00 64.52 26  A 1 
+ATOM 197  N ND1 . HIS A 1 26  ? -1.505  5.365   11.917  1.00 57.81 26  A 1 
+ATOM 198  C CD2 . HIS A 1 26  ? -0.888  7.382   11.254  1.00 57.05 26  A 1 
+ATOM 199  C CE1 . HIS A 1 26  ? -2.260  6.271   12.559  1.00 57.03 26  A 1 
+ATOM 200  N NE2 . HIS A 1 26  ? -1.912  7.519   12.186  1.00 56.90 26  A 1 
+ATOM 201  N N   . ALA A 1 27  ? 3.663   4.632   9.667   1.00 68.16 27  A 1 
+ATOM 202  C CA  . ALA A 1 27  ? 4.560   4.064   8.662   1.00 67.54 27  A 1 
+ATOM 203  C C   . ALA A 1 27  ? 5.943   3.664   9.211   1.00 68.34 27  A 1 
+ATOM 204  O O   . ALA A 1 27  ? 6.821   3.256   8.451   1.00 65.23 27  A 1 
+ATOM 205  C CB  . ALA A 1 27  ? 4.644   5.047   7.478   1.00 64.15 27  A 1 
+ATOM 206  N N   . GLN A 1 28  ? 6.144   3.782   10.532  1.00 64.67 28  A 1 
+ATOM 207  C CA  . GLN A 1 28  ? 7.381   3.355   11.164  1.00 65.35 28  A 1 
+ATOM 208  C C   . GLN A 1 28  ? 7.360   1.846   11.432  1.00 66.56 28  A 1 
+ATOM 209  O O   . GLN A 1 28  ? 6.574   1.343   12.219  1.00 63.25 28  A 1 
+ATOM 210  C CB  . GLN A 1 28  ? 7.642   4.179   12.434  1.00 61.75 28  A 1 
+ATOM 211  C CG  . GLN A 1 28  ? 9.039   3.910   12.994  1.00 55.74 28  A 1 
+ATOM 212  C CD  . GLN A 1 28  ? 9.421   4.833   14.161  1.00 51.61 28  A 1 
+ATOM 213  O OE1 . GLN A 1 28  ? 8.679   5.689   14.611  1.00 49.62 28  A 1 
+ATOM 214  N NE2 . GLN A 1 28  ? 10.604  4.691   14.692  1.00 46.46 28  A 1 
+ATOM 215  N N   . HIS A 1 29  ? 8.294   1.136   10.819  1.00 69.83 29  A 1 
+ATOM 216  C CA  . HIS A 1 29  ? 8.475   -0.300  11.024  1.00 70.55 29  A 1 
+ATOM 217  C C   . HIS A 1 29  ? 9.645   -0.576  11.966  1.00 71.17 29  A 1 
+ATOM 218  O O   . HIS A 1 29  ? 10.720  0.014   11.835  1.00 68.77 29  A 1 
+ATOM 219  C CB  . HIS A 1 29  ? 8.694   -0.988  9.676   1.00 68.08 29  A 1 
+ATOM 220  C CG  . HIS A 1 29  ? 7.483   -0.911  8.784   1.00 66.49 29  A 1 
+ATOM 221  N ND1 . HIS A 1 29  ? 6.406   -1.786  8.823   1.00 60.73 29  A 1 
+ATOM 222  C CD2 . HIS A 1 29  ? 7.258   0.012   7.805   1.00 59.11 29  A 1 
+ATOM 223  C CE1 . HIS A 1 29  ? 5.559   -1.381  7.878   1.00 59.97 29  A 1 
+ATOM 224  N NE2 . HIS A 1 29  ? 6.029   -0.297  7.241   1.00 60.93 29  A 1 
+ATOM 225  N N   . LEU A 1 30  ? 9.453   -1.538  12.874  1.00 68.29 30  A 1 
+ATOM 226  C CA  . LEU A 1 30  ? 10.557  -2.152  13.607  1.00 69.41 30  A 1 
+ATOM 227  C C   . LEU A 1 30  ? 11.228  -3.179  12.685  1.00 71.56 30  A 1 
+ATOM 228  O O   . LEU A 1 30  ? 10.805  -4.333  12.603  1.00 68.00 30  A 1 
+ATOM 229  C CB  . LEU A 1 30  ? 10.050  -2.769  14.918  1.00 65.10 30  A 1 
+ATOM 230  C CG  . LEU A 1 30  ? 9.552   -1.748  15.956  1.00 57.75 30  A 1 
+ATOM 231  C CD1 . LEU A 1 30  ? 8.990   -2.494  17.159  1.00 53.82 30  A 1 
+ATOM 232  C CD2 . LEU A 1 30  ? 10.652  -0.812  16.440  1.00 53.53 30  A 1 
+ATOM 233  N N   . CYS A 1 31  ? 12.251  -2.739  11.960  1.00 72.62 31  A 1 
+ATOM 234  C CA  . CYS A 1 31  ? 12.994  -3.588  11.038  1.00 74.90 31  A 1 
+ATOM 235  C C   . CYS A 1 31  ? 14.061  -4.398  11.772  1.00 77.34 31  A 1 
+ATOM 236  O O   . CYS A 1 31  ? 14.774  -3.882  12.635  1.00 74.96 31  A 1 
+ATOM 237  C CB  . CYS A 1 31  ? 13.614  -2.728  9.934   1.00 69.69 31  A 1 
+ATOM 238  S SG  . CYS A 1 31  ? 12.265  -2.037  8.947   1.00 62.55 31  A 1 
+ATOM 239  N N   . ARG A 1 32  ? 14.219  -5.662  11.377  1.00 78.09 32  A 1 
+ATOM 240  C CA  . ARG A 1 32  ? 15.394  -6.462  11.737  1.00 79.62 32  A 1 
+ATOM 241  C C   . ARG A 1 32  ? 16.622  -5.947  10.980  1.00 80.79 32  A 1 
+ATOM 242  O O   . ARG A 1 32  ? 16.495  -5.327  9.932   1.00 79.35 32  A 1 
+ATOM 243  C CB  . ARG A 1 32  ? 15.140  -7.938  11.405  1.00 78.85 32  A 1 
+ATOM 244  C CG  . ARG A 1 32  ? 13.907  -8.518  12.117  1.00 75.57 32  A 1 
+ATOM 245  C CD  . ARG A 1 32  ? 13.653  -9.936  11.600  1.00 72.48 32  A 1 
+ATOM 246  N NE  . ARG A 1 32  ? 12.445  -10.519 12.199  1.00 66.74 32  A 1 
+ATOM 247  C CZ  . ARG A 1 32  ? 11.792  -11.577 11.757  1.00 60.21 32  A 1 
+ATOM 248  N NH1 . ARG A 1 32  ? 12.186  -12.235 10.696  1.00 56.46 32  A 1 
+ATOM 249  N NH2 . ARG A 1 32  ? 10.721  -12.007 12.380  1.00 54.14 32  A 1 
+ATOM 250  N N   . GLU A 1 33  ? 17.809  -6.289  11.459  1.00 77.58 33  A 1 
+ATOM 251  C CA  . GLU A 1 33  ? 19.074  -5.855  10.840  1.00 78.19 33  A 1 
+ATOM 252  C C   . GLU A 1 33  ? 19.198  -6.235  9.355   1.00 78.37 33  A 1 
+ATOM 253  O O   . GLU A 1 33  ? 19.811  -5.511  8.574   1.00 75.17 33  A 1 
+ATOM 254  C CB  . GLU A 1 33  ? 20.256  -6.468  11.583  1.00 75.69 33  A 1 
+ATOM 255  C CG  . GLU A 1 33  ? 20.402  -5.942  13.021  1.00 67.08 33  A 1 
+ATOM 256  C CD  . GLU A 1 33  ? 21.657  -6.495  13.714  1.00 61.99 33  A 1 
+ATOM 257  O OE1 . GLU A 1 33  ? 21.961  -5.989  14.817  1.00 57.12 33  A 1 
+ATOM 258  O OE2 . GLU A 1 33  ? 22.286  -7.414  13.151  1.00 58.08 33  A 1 
+ATOM 259  N N   . ASN A 1 34  ? 18.610  -7.366  8.957   1.00 81.38 34  A 1 
+ATOM 260  C CA  . ASN A 1 34  ? 18.615  -7.849  7.584   1.00 80.79 34  A 1 
+ATOM 261  C C   . ASN A 1 34  ? 17.468  -7.287  6.722   1.00 82.01 34  A 1 
+ATOM 262  O O   . ASN A 1 34  ? 17.445  -7.555  5.537   1.00 79.63 34  A 1 
+ATOM 263  C CB  . ASN A 1 34  ? 18.614  -9.392  7.584   1.00 77.44 34  A 1 
+ATOM 264  C CG  . ASN A 1 34  ? 17.311  -9.981  8.075   1.00 69.43 34  A 1 
+ATOM 265  O OD1 . ASN A 1 34  ? 16.739  -9.550  9.056   1.00 62.49 34  A 1 
+ATOM 266  N ND2 . ASN A 1 34  ? 16.793  -11.003 7.420   1.00 62.43 34  A 1 
+ATOM 267  N N   . GLN A 1 35  ? 16.530  -6.524  7.296   1.00 81.40 35  A 1 
+ATOM 268  C CA  . GLN A 1 35  ? 15.393  -5.969  6.570   1.00 82.66 35  A 1 
+ATOM 269  C C   . GLN A 1 35  ? 15.669  -4.552  6.061   1.00 81.30 35  A 1 
+ATOM 270  O O   . GLN A 1 35  ? 16.595  -3.870  6.504   1.00 80.10 35  A 1 
+ATOM 271  C CB  . GLN A 1 35  ? 14.121  -6.034  7.428   1.00 82.88 35  A 1 
+ATOM 272  C CG  . GLN A 1 35  ? 13.719  -7.490  7.692   1.00 80.50 35  A 1 
+ATOM 273  C CD  . GLN A 1 35  ? 12.390  -7.623  8.413   1.00 82.29 35  A 1 
+ATOM 274  O OE1 . GLN A 1 35  ? 12.126  -6.990  9.426   1.00 77.05 35  A 1 
+ATOM 275  N NE2 . GLN A 1 35  ? 11.523  -8.484  7.935   1.00 75.97 35  A 1 
+ATOM 276  N N   . LEU A 1 36  ? 14.853  -4.107  5.129   1.00 81.87 36  A 1 
+ATOM 277  C CA  . LEU A 1 36  ? 14.776  -2.719  4.690   1.00 81.34 36  A 1 
+ATOM 278  C C   . LEU A 1 36  ? 13.329  -2.220  4.764   1.00 82.45 36  A 1 
+ATOM 279  O O   . LEU A 1 36  ? 12.385  -3.002  4.714   1.00 80.89 36  A 1 
+ATOM 280  C CB  . LEU A 1 36  ? 15.407  -2.590  3.296   1.00 77.53 36  A 1 
+ATOM 281  C CG  . LEU A 1 36  ? 14.629  -3.291  2.173   1.00 69.89 36  A 1 
+ATOM 282  C CD1 . LEU A 1 36  ? 13.653  -2.346  1.471   1.00 63.56 36  A 1 
+ATOM 283  C CD2 . LEU A 1 36  ? 15.597  -3.828  1.133   1.00 64.22 36  A 1 
+ATOM 284  N N   . THR A 1 37  ? 13.182  -0.906  4.903   1.00 80.24 37  A 1 
+ATOM 285  C CA  . THR A 1 37  ? 11.890  -0.224  4.942   1.00 79.81 37  A 1 
+ATOM 286  C C   . THR A 1 37  ? 11.977  1.113   4.221   1.00 78.59 37  A 1 
+ATOM 287  O O   . THR A 1 37  ? 13.042  1.729   4.160   1.00 76.99 37  A 1 
+ATOM 288  C CB  . THR A 1 37  ? 11.404  -0.042  6.387   1.00 78.82 37  A 1 
+ATOM 289  O OG1 . THR A 1 37  ? 10.081  0.423   6.406   1.00 74.24 37  A 1 
+ATOM 290  C CG2 . THR A 1 37  ? 12.246  0.934   7.212   1.00 74.89 37  A 1 
+ATOM 291  N N   . SER A 1 38  ? 10.849  1.556   3.690   1.00 79.29 38  A 1 
+ATOM 292  C CA  . SER A 1 38  ? 10.678  2.909   3.170   1.00 78.94 38  A 1 
+ATOM 293  C C   . SER A 1 38  ? 9.212   3.321   3.268   1.00 80.45 38  A 1 
+ATOM 294  O O   . SER A 1 38  ? 8.334   2.470   3.370   1.00 80.06 38  A 1 
+ATOM 295  C CB  . SER A 1 38  ? 11.173  2.985   1.721   1.00 76.16 38  A 1 
+ATOM 296  O OG  . SER A 1 38  ? 11.207  4.324   1.272   1.00 68.37 38  A 1 
+ATOM 297  N N   . ALA A 1 39  ? 8.957   4.627   3.242   1.00 78.05 39  A 1 
+ATOM 298  C CA  . ALA A 1 39  ? 7.619   5.205   3.206   1.00 78.54 39  A 1 
+ATOM 299  C C   . ALA A 1 39  ? 7.509   6.196   2.051   1.00 78.57 39  A 1 
+ATOM 300  O O   . ALA A 1 39  ? 8.409   7.003   1.815   1.00 76.92 39  A 1 
+ATOM 301  C CB  . ALA A 1 39  ? 7.299   5.849   4.557   1.00 77.50 39  A 1 
+ATOM 302  N N   . LEU A 1 40  ? 6.384   6.145   1.341   1.00 79.95 40  A 1 
+ATOM 303  C CA  . LEU A 1 40  ? 6.051   7.019   0.236   1.00 80.97 40  A 1 
+ATOM 304  C C   . LEU A 1 40  ? 4.786   7.802   0.560   1.00 82.22 40  A 1 
+ATOM 305  O O   . LEU A 1 40  ? 3.837   7.261   1.112   1.00 82.54 40  A 1 
+ATOM 306  C CB  . LEU A 1 40  ? 5.891   6.218   -1.059  1.00 79.20 40  A 1 
+ATOM 307  C CG  . LEU A 1 40  ? 7.193   5.525   -1.514  1.00 70.53 40  A 1 
+ATOM 308  C CD1 . LEU A 1 40  ? 7.265   4.068   -1.057  1.00 64.70 40  A 1 
+ATOM 309  C CD2 . LEU A 1 40  ? 7.283   5.554   -3.034  1.00 63.69 40  A 1 
+ATOM 310  N N   . VAL A 1 41  ? 4.775   9.082   0.188   1.00 80.57 41  A 1 
+ATOM 311  C CA  . VAL A 1 41  ? 3.651   9.992   0.397   1.00 80.05 41  A 1 
+ATOM 312  C C   . VAL A 1 41  ? 3.186   10.501  -0.960  1.00 80.06 41  A 1 
+ATOM 313  O O   . VAL A 1 41  ? 3.992   10.918  -1.794  1.00 79.54 41  A 1 
+ATOM 314  C CB  . VAL A 1 41  ? 4.029   11.145  1.332   1.00 78.97 41  A 1 
+ATOM 315  C CG1 . VAL A 1 41  ? 2.827   12.063  1.598   1.00 75.08 41  A 1 
+ATOM 316  C CG2 . VAL A 1 41  ? 4.550   10.627  2.677   1.00 74.85 41  A 1 
+ATOM 317  N N   . LYS A 1 42  ? 1.863   10.485  -1.177  1.00 83.18 42  A 1 
+ATOM 318  C CA  . LYS A 1 42  ? 1.231   11.049  -2.366  1.00 82.65 42  A 1 
+ATOM 319  C C   . LYS A 1 42  ? 0.030   11.900  -1.968  1.00 83.83 42  A 1 
+ATOM 320  O O   . LYS A 1 42  ? -0.820  11.463  -1.209  1.00 84.24 42  A 1 
+ATOM 321  C CB  . LYS A 1 42  ? 0.846   9.893   -3.306  1.00 81.07 42  A 1 
+ATOM 322  C CG  . LYS A 1 42  ? 0.160   10.340  -4.604  1.00 76.35 42  A 1 
+ATOM 323  C CD  . LYS A 1 42  ? 1.054   11.179  -5.524  1.00 73.36 42  A 1 
+ATOM 324  C CE  . LYS A 1 42  ? 0.246   11.520  -6.774  1.00 66.95 42  A 1 
+ATOM 325  N NZ  . LYS A 1 42  ? 1.008   12.339  -7.729  1.00 60.31 42  A 1 
+ATOM 326  N N   . HIS A 1 43  ? -0.023  13.104  -2.516  1.00 83.66 43  A 1 
+ATOM 327  C CA  . HIS A 1 43  ? -1.181  13.988  -2.397  1.00 82.53 43  A 1 
+ATOM 328  C C   . HIS A 1 43  ? -2.055  13.878  -3.645  1.00 82.27 43  A 1 
+ATOM 329  O O   . HIS A 1 43  ? -1.550  13.920  -4.767  1.00 81.51 43  A 1 
+ATOM 330  C CB  . HIS A 1 43  ? -0.725  15.433  -2.153  1.00 82.23 43  A 1 
+ATOM 331  C CG  . HIS A 1 43  ? 0.056   15.584  -0.871  1.00 80.44 43  A 1 
+ATOM 332  N ND1 . HIS A 1 43  ? -0.459  15.839  0.376   1.00 73.65 43  A 1 
+ATOM 333  C CD2 . HIS A 1 43  ? 1.414   15.476  -0.730  1.00 73.17 43  A 1 
+ATOM 334  C CE1 . HIS A 1 43  ? 0.564   15.886  1.245   1.00 74.08 43  A 1 
+ATOM 335  N NE2 . HIS A 1 43  ? 1.720   15.666  0.622   1.00 74.79 43  A 1 
+ATOM 336  N N   . HIS A 1 44  ? -3.369  13.760  -3.430  1.00 83.53 44  A 1 
+ATOM 337  C CA  . HIS A 1 44  ? -4.412  13.718  -4.449  1.00 83.29 44  A 1 
+ATOM 338  C C   . HIS A 1 44  ? -5.291  14.962  -4.324  1.00 82.78 44  A 1 
+ATOM 339  O O   . HIS A 1 44  ? -5.633  15.373  -3.220  1.00 82.28 44  A 1 
+ATOM 340  C CB  . HIS A 1 44  ? -5.238  12.438  -4.283  1.00 83.63 44  A 1 
+ATOM 341  C CG  . HIS A 1 44  ? -4.408  11.185  -4.437  1.00 83.40 44  A 1 
+ATOM 342  N ND1 . HIS A 1 44  ? -4.041  10.610  -5.631  1.00 77.23 44  A 1 
+ATOM 343  C CD2 . HIS A 1 44  ? -3.848  10.442  -3.439  1.00 77.19 44  A 1 
+ATOM 344  C CE1 . HIS A 1 44  ? -3.283  9.534   -5.349  1.00 77.58 44  A 1 
+ATOM 345  N NE2 . HIS A 1 44  ? -3.133  9.398   -4.033  1.00 78.79 44  A 1 
+ATOM 346  N N   . LYS A 1 45  ? -5.685  15.557  -5.452  1.00 83.33 45  A 1 
+ATOM 347  C CA  . LYS A 1 45  ? -6.634  16.680  -5.528  1.00 82.66 45  A 1 
+ATOM 348  C C   . LYS A 1 45  ? -8.070  16.160  -5.578  1.00 83.18 45  A 1 
+ATOM 349  O O   . LYS A 1 45  ? -8.839  16.495  -6.479  1.00 82.18 45  A 1 
+ATOM 350  C CB  . LYS A 1 45  ? -6.312  17.576  -6.730  1.00 81.53 45  A 1 
+ATOM 351  C CG  . LYS A 1 45  ? -4.933  18.223  -6.664  1.00 78.17 45  A 1 
+ATOM 352  C CD  . LYS A 1 45  ? -4.767  19.057  -7.927  1.00 75.22 45  A 1 
+ATOM 353  C CE  . LYS A 1 45  ? -3.402  19.713  -7.982  1.00 70.30 45  A 1 
+ATOM 354  N NZ  . LYS A 1 45  ? -3.250  20.448  -9.255  1.00 64.78 45  A 1 
+ATOM 355  N N   . ALA A 1 46  ? -8.417  15.287  -4.646  1.00 83.42 46  A 1 
+ATOM 356  C CA  . ALA A 1 46  ? -9.732  14.674  -4.538  1.00 83.99 46  A 1 
+ATOM 357  C C   . ALA A 1 46  ? -10.108 14.495  -3.064  1.00 85.36 46  A 1 
+ATOM 358  O O   . ALA A 1 46  ? -9.212  14.304  -2.232  1.00 85.55 46  A 1 
+ATOM 359  C CB  . ALA A 1 46  ? -9.714  13.340  -5.291  1.00 82.58 46  A 1 
+ATOM 360  N N   . PRO A 1 47  ? -11.412 14.551  -2.710  1.00 84.97 47  A 1 
+ATOM 361  C CA  . PRO A 1 47  ? -11.890 14.296  -1.358  1.00 85.16 47  A 1 
+ATOM 362  C C   . PRO A 1 47  ? -11.493 12.911  -0.837  1.00 86.65 47  A 1 
+ATOM 363  O O   . PRO A 1 47  ? -11.334 11.972  -1.615  1.00 86.69 47  A 1 
+ATOM 364  C CB  . PRO A 1 47  ? -13.414 14.452  -1.421  1.00 83.13 47  A 1 
+ATOM 365  C CG  . PRO A 1 47  ? -13.641 15.353  -2.625  1.00 80.35 47  A 1 
+ATOM 366  C CD  . PRO A 1 47  ? -12.513 14.942  -3.571  1.00 82.89 47  A 1 
+ATOM 367  N N   . LEU A 1 48  ? -11.393 12.800  0.496   1.00 86.97 48  A 1 
+ATOM 368  C CA  . LEU A 1 48  ? -11.019 11.569  1.203   1.00 88.26 48  A 1 
+ATOM 369  C C   . LEU A 1 48  ? -11.850 10.367  0.745   1.00 88.03 48  A 1 
+ATOM 370  O O   . LEU A 1 48  ? -11.278 9.367   0.328   1.00 87.82 48  A 1 
+ATOM 371  C CB  . LEU A 1 48  ? -11.199 11.812  2.716   1.00 88.52 48  A 1 
+ATOM 372  C CG  . LEU A 1 48  ? -10.816 10.610  3.595   1.00 88.34 48  A 1 
+ATOM 373  C CD1 . LEU A 1 48  ? -9.300  10.421  3.641   1.00 85.22 48  A 1 
+ATOM 374  C CD2 . LEU A 1 48  ? -11.292 10.848  5.019   1.00 85.34 48  A 1 
+ATOM 375  N N   . ASP A 1 49  ? -13.180 10.499  0.743   1.00 88.65 49  A 1 
+ATOM 376  C CA  . ASP A 1 49  ? -14.109 9.402   0.456   1.00 87.83 49  A 1 
+ATOM 377  C C   . ASP A 1 49  ? -13.899 8.812   -0.948  1.00 87.77 49  A 1 
+ATOM 378  O O   . ASP A 1 49  ? -13.999 7.600   -1.138  1.00 86.45 49  A 1 
+ATOM 379  C CB  . ASP A 1 49  ? -15.555 9.901   0.586   1.00 86.68 49  A 1 
+ATOM 380  C CG  . ASP A 1 49  ? -15.888 10.534  1.940   1.00 81.63 49  A 1 
+ATOM 381  O OD1 . ASP A 1 49  ? -15.140 10.286  2.910   1.00 75.09 49  A 1 
+ATOM 382  O OD2 . ASP A 1 49  ? -16.849 11.328  1.966   1.00 74.93 49  A 1 
+ATOM 383  N N   . LEU A 1 50  ? -13.550 9.643   -1.937  1.00 85.07 50  A 1 
+ATOM 384  C CA  . LEU A 1 50  ? -13.311 9.193   -3.303  1.00 84.12 50  A 1 
+ATOM 385  C C   . LEU A 1 50  ? -11.993 8.429   -3.435  1.00 84.36 50  A 1 
+ATOM 386  O O   . LEU A 1 50  ? -11.919 7.428   -4.157  1.00 83.72 50  A 1 
+ATOM 387  C CB  . LEU A 1 50  ? -13.311 10.393  -4.264  1.00 82.17 50  A 1 
+ATOM 388  C CG  . LEU A 1 50  ? -14.655 11.130  -4.392  1.00 74.38 50  A 1 
+ATOM 389  C CD1 . LEU A 1 50  ? -14.505 12.248  -5.421  1.00 69.63 50  A 1 
+ATOM 390  C CD2 . LEU A 1 50  ? -15.792 10.222  -4.841  1.00 68.47 50  A 1 
+ATOM 391  N N   . VAL A 1 51  ? -10.947 8.884   -2.747  1.00 84.40 51  A 1 
+ATOM 392  C CA  . VAL A 1 51  ? -9.653  8.189   -2.732  1.00 85.19 51  A 1 
+ATOM 393  C C   . VAL A 1 51  ? -9.786  6.877   -1.953  1.00 85.00 51  A 1 
+ATOM 394  O O   . VAL A 1 51  ? -9.374  5.830   -2.456  1.00 84.30 51  A 1 
+ATOM 395  C CB  . VAL A 1 51  ? -8.535  9.075   -2.157  1.00 85.36 51  A 1 
+ATOM 396  C CG1 . VAL A 1 51  ? -7.194  8.350   -2.134  1.00 82.26 51  A 1 
+ATOM 397  C CG2 . VAL A 1 51  ? -8.360  10.341  -3.011  1.00 82.37 51  A 1 
+ATOM 398  N N   . GLU A 1 52  ? -10.414 6.935   -0.771  1.00 86.87 52  A 1 
+ATOM 399  C CA  . GLU A 1 52  ? -10.625 5.780   0.094   1.00 86.66 52  A 1 
+ATOM 400  C C   . GLU A 1 52  ? -11.460 4.702   -0.601  1.00 85.63 52  A 1 
+ATOM 401  O O   . GLU A 1 52  ? -11.055 3.540   -0.635  1.00 84.71 52  A 1 
+ATOM 402  C CB  . GLU A 1 52  ? -11.278 6.247   1.401   1.00 86.10 52  A 1 
+ATOM 403  C CG  . GLU A 1 52  ? -11.503 5.115   2.423   1.00 81.49 52  A 1 
+ATOM 404  C CD  . GLU A 1 52  ? -10.223 4.336   2.797   1.00 77.97 52  A 1 
+ATOM 405  O OE1 . GLU A 1 52  ? -10.372 3.208   3.297   1.00 67.92 52  A 1 
+ATOM 406  O OE2 . GLU A 1 52  ? -9.114  4.844   2.518   1.00 68.44 52  A 1 
+ATOM 407  N N   . PHE A 1 53  ? -12.544 5.083   -1.285  1.00 86.68 53  A 1 
+ATOM 408  C CA  . PHE A 1 53  ? -13.374 4.165   -2.063  1.00 85.36 53  A 1 
+ATOM 409  C C   . PHE A 1 53  ? -12.573 3.321   -3.068  1.00 85.40 53  A 1 
+ATOM 410  O O   . PHE A 1 53  ? -12.892 2.154   -3.295  1.00 84.29 53  A 1 
+ATOM 411  C CB  . PHE A 1 53  ? -14.444 4.975   -2.803  1.00 83.91 53  A 1 
+ATOM 412  C CG  . PHE A 1 53  ? -15.295 4.148   -3.731  1.00 80.84 53  A 1 
+ATOM 413  C CD1 . PHE A 1 53  ? -15.025 4.110   -5.120  1.00 75.44 53  A 1 
+ATOM 414  C CD2 . PHE A 1 53  ? -16.342 3.367   -3.211  1.00 74.29 53  A 1 
+ATOM 415  C CE1 . PHE A 1 53  ? -15.794 3.303   -5.960  1.00 70.01 53  A 1 
+ATOM 416  C CE2 . PHE A 1 53  ? -17.111 2.557   -4.062  1.00 69.79 53  A 1 
+ATOM 417  C CZ  . PHE A 1 53  ? -16.839 2.529   -5.438  1.00 69.94 53  A 1 
+ATOM 418  N N   . LEU A 1 54  ? -11.535 3.890   -3.665  1.00 84.78 54  A 1 
+ATOM 419  C CA  . LEU A 1 54  ? -10.667 3.171   -4.596  1.00 83.80 54  A 1 
+ATOM 420  C C   . LEU A 1 54  ? -9.637  2.309   -3.864  1.00 83.98 54  A 1 
+ATOM 421  O O   . LEU A 1 54  ? -9.473  1.134   -4.202  1.00 82.81 54  A 1 
+ATOM 422  C CB  . LEU A 1 54  ? -9.978  4.176   -5.536  1.00 82.09 54  A 1 
+ATOM 423  C CG  . LEU A 1 54  ? -10.924 4.887   -6.522  1.00 73.75 54  A 1 
+ATOM 424  C CD1 . LEU A 1 54  ? -10.132 5.931   -7.312  1.00 69.14 54  A 1 
+ATOM 425  C CD2 . LEU A 1 54  ? -11.547 3.925   -7.527  1.00 67.90 54  A 1 
+ATOM 426  N N   . VAL A 1 55  ? -8.923  2.874   -2.880  1.00 84.13 55  A 1 
+ATOM 427  C CA  . VAL A 1 55  ? -7.734  2.222   -2.312  1.00 83.50 55  A 1 
+ATOM 428  C C   . VAL A 1 55  ? -8.050  1.176   -1.252  1.00 84.23 55  A 1 
+ATOM 429  O O   . VAL A 1 55  ? -7.226  0.290   -1.047  1.00 83.57 55  A 1 
+ATOM 430  C CB  . VAL A 1 55  ? -6.683  3.216   -1.805  1.00 82.19 55  A 1 
+ATOM 431  C CG1 . VAL A 1 55  ? -6.228  4.157   -2.936  1.00 75.82 55  A 1 
+ATOM 432  C CG2 . VAL A 1 55  ? -7.138  4.039   -0.606  1.00 75.62 55  A 1 
+ATOM 433  N N   . ARG A 1 56  ? -9.247  1.214   -0.625  1.00 86.28 56  A 1 
+ATOM 434  C CA  . ARG A 1 56  ? -9.715  0.186   0.323   1.00 86.13 56  A 1 
+ATOM 435  C C   . ARG A 1 56  ? -10.082 -1.145  -0.333  1.00 86.32 56  A 1 
+ATOM 436  O O   . ARG A 1 56  ? -10.209 -2.159  0.342   1.00 83.95 56  A 1 
+ATOM 437  C CB  . ARG A 1 56  ? -10.882 0.725   1.177   1.00 83.69 56  A 1 
+ATOM 438  C CG  . ARG A 1 56  ? -12.242 0.761   0.434   1.00 74.88 56  A 1 
+ATOM 439  C CD  . ARG A 1 56  ? -13.335 1.407   1.300   1.00 72.01 56  A 1 
+ATOM 440  N NE  . ARG A 1 56  ? -13.734 0.552   2.440   1.00 65.06 56  A 1 
+ATOM 441  C CZ  . ARG A 1 56  ? -14.703 -0.332  2.470   1.00 58.15 56  A 1 
+ATOM 442  N NH1 . ARG A 1 56  ? -15.473 -0.568  1.433   1.00 53.63 56  A 1 
+ATOM 443  N NH2 . ARG A 1 56  ? -14.923 -1.004  3.553   1.00 50.21 56  A 1 
+ATOM 444  N N   . ARG A 1 57  ? -10.264 -1.161  -1.656  1.00 86.94 57  A 1 
+ATOM 445  C CA  . ARG A 1 57  ? -10.703 -2.347  -2.409  1.00 86.95 57  A 1 
+ATOM 446  C C   . ARG A 1 57  ? -9.563  -3.344  -2.602  1.00 88.14 57  A 1 
+ATOM 447  O O   . ARG A 1 57  ? -9.056  -3.526  -3.711  1.00 87.01 57  A 1 
+ATOM 448  C CB  . ARG A 1 57  ? -11.347 -1.928  -3.747  1.00 85.38 57  A 1 
+ATOM 449  C CG  . ARG A 1 57  ? -12.633 -1.111  -3.575  1.00 80.28 57  A 1 
+ATOM 450  C CD  . ARG A 1 57  ? -13.730 -1.868  -2.816  1.00 75.17 57  A 1 
+ATOM 451  N NE  . ARG A 1 57  ? -14.177 -3.068  -3.554  1.00 68.99 57  A 1 
+ATOM 452  C CZ  . ARG A 1 57  ? -15.272 -3.192  -4.275  1.00 61.04 57  A 1 
+ATOM 453  N NH1 . ARG A 1 57  ? -16.059 -2.179  -4.514  1.00 56.98 57  A 1 
+ATOM 454  N NH2 . ARG A 1 57  ? -15.592 -4.341  -4.770  1.00 52.85 57  A 1 
+ATOM 455  N N   . PHE A 1 58  ? -9.178  -4.015  -1.516  1.00 85.85 58  A 1 
+ATOM 456  C CA  . PHE A 1 58  ? -8.163  -5.075  -1.542  1.00 85.64 58  A 1 
+ATOM 457  C C   . PHE A 1 58  ? -8.573  -6.255  -2.442  1.00 87.23 58  A 1 
+ATOM 458  O O   . PHE A 1 58  ? -7.707  -6.912  -3.006  1.00 86.51 58  A 1 
+ATOM 459  C CB  . PHE A 1 58  ? -7.882  -5.563  -0.114  1.00 84.19 58  A 1 
+ATOM 460  C CG  . PHE A 1 58  ? -8.932  -6.509  0.438   1.00 82.94 58  A 1 
+ATOM 461  C CD1 . PHE A 1 58  ? -10.066 -6.001  1.097   1.00 79.97 58  A 1 
+ATOM 462  C CD2 . PHE A 1 58  ? -8.781  -7.896  0.265   1.00 81.22 58  A 1 
+ATOM 463  C CE1 . PHE A 1 58  ? -11.046 -6.889  1.580   1.00 76.51 58  A 1 
+ATOM 464  C CE2 . PHE A 1 58  ? -9.761  -8.770  0.741   1.00 76.69 58  A 1 
+ATOM 465  C CZ  . PHE A 1 58  ? -10.890 -8.274  1.395   1.00 76.97 58  A 1 
+ATOM 466  N N   . ASP A 1 59  ? -9.883  -6.467  -2.619  1.00 89.38 59  A 1 
+ATOM 467  C CA  . ASP A 1 59  ? -10.495 -7.473  -3.488  1.00 89.77 59  A 1 
+ATOM 468  C C   . ASP A 1 59  ? -10.463 -7.095  -4.981  1.00 90.53 59  A 1 
+ATOM 469  O O   . ASP A 1 59  ? -10.635 -7.954  -5.846  1.00 89.61 59  A 1 
+ATOM 470  C CB  . ASP A 1 59  ? -11.947 -7.688  -3.014  1.00 88.78 59  A 1 
+ATOM 471  C CG  . ASP A 1 59  ? -12.858 -6.466  -3.240  1.00 87.76 59  A 1 
+ATOM 472  O OD1 . ASP A 1 59  ? -12.459 -5.331  -2.897  1.00 85.02 59  A 1 
+ATOM 473  O OD2 . ASP A 1 59  ? -13.953 -6.613  -3.826  1.00 84.38 59  A 1 
+ATOM 474  N N   . GLN A 1 60  ? -10.229 -5.817  -5.307  1.00 88.72 60  A 1 
+ATOM 475  C CA  . GLN A 1 60  ? -10.207 -5.290  -6.678  1.00 88.90 60  A 1 
+ATOM 476  C C   . GLN A 1 60  ? -9.017  -4.346  -6.940  1.00 88.88 60  A 1 
+ATOM 477  O O   . GLN A 1 60  ? -9.205  -3.236  -7.454  1.00 87.51 60  A 1 
+ATOM 478  C CB  . GLN A 1 60  ? -11.564 -4.626  -7.002  1.00 88.26 60  A 1 
+ATOM 479  C CG  . GLN A 1 60  ? -12.721 -5.629  -6.934  1.00 85.65 60  A 1 
+ATOM 480  C CD  . GLN A 1 60  ? -14.086 -5.035  -7.253  1.00 82.39 60  A 1 
+ATOM 481  O OE1 . GLN A 1 60  ? -14.254 -3.930  -7.733  1.00 74.77 60  A 1 
+ATOM 482  N NE2 . GLN A 1 60  ? -15.136 -5.769  -6.971  1.00 72.36 60  A 1 
+ATOM 483  N N   . PRO A 1 61  ? -7.776  -4.747  -6.607  1.00 87.80 61  A 1 
+ATOM 484  C CA  . PRO A 1 61  ? -6.610  -3.881  -6.750  1.00 87.02 61  A 1 
+ATOM 485  C C   . PRO A 1 61  ? -6.343  -3.475  -8.208  1.00 86.90 61  A 1 
+ATOM 486  O O   . PRO A 1 61  ? -5.773  -2.411  -8.441  1.00 85.46 61  A 1 
+ATOM 487  C CB  . PRO A 1 61  ? -5.448  -4.679  -6.150  1.00 86.40 61  A 1 
+ATOM 488  C CG  . PRO A 1 61  ? -5.862  -6.126  -6.362  1.00 85.47 61  A 1 
+ATOM 489  C CD  . PRO A 1 61  ? -7.372  -6.076  -6.168  1.00 87.62 61  A 1 
+ATOM 490  N N   . GLN A 1 62  ? -6.822  -4.244  -9.188  1.00 86.93 62  A 1 
+ATOM 491  C CA  . GLN A 1 62  ? -6.718  -3.931  -10.612 1.00 86.56 62  A 1 
+ATOM 492  C C   . GLN A 1 62  ? -7.421  -2.628  -11.020 1.00 85.16 62  A 1 
+ATOM 493  O O   . GLN A 1 62  ? -7.106  -2.068  -12.060 1.00 83.77 62  A 1 
+ATOM 494  C CB  . GLN A 1 62  ? -7.234  -5.115  -11.461 1.00 86.96 62  A 1 
+ATOM 495  C CG  . GLN A 1 62  ? -8.749  -5.419  -11.400 1.00 84.90 62  A 1 
+ATOM 496  C CD  . GLN A 1 62  ? -9.213  -6.228  -10.182 1.00 87.43 62  A 1 
+ATOM 497  O OE1 . GLN A 1 62  ? -8.500  -6.436  -9.217  1.00 82.65 62  A 1 
+ATOM 498  N NE2 . GLN A 1 62  ? -10.429 -6.718  -10.181 1.00 81.27 62  A 1 
+ATOM 499  N N   . LYS A 1 63  ? -8.315  -2.094  -10.184 1.00 85.72 63  A 1 
+ATOM 500  C CA  . LYS A 1 63  ? -8.949  -0.786  -10.433 1.00 83.60 63  A 1 
+ATOM 501  C C   . LYS A 1 63  ? -7.978  0.390   -10.372 1.00 82.83 63  A 1 
+ATOM 502  O O   . LYS A 1 63  ? -8.266  1.430   -10.945 1.00 80.73 63  A 1 
+ATOM 503  C CB  . LYS A 1 63  ? -10.099 -0.554  -9.439  1.00 83.36 63  A 1 
+ATOM 504  C CG  . LYS A 1 63  ? -11.314 -1.419  -9.778  1.00 81.90 63  A 1 
+ATOM 505  C CD  . LYS A 1 63  ? -12.496 -1.037  -8.874  1.00 77.17 63  A 1 
+ATOM 506  C CE  . LYS A 1 63  ? -13.757 -1.699  -9.398  1.00 73.60 63  A 1 
+ATOM 507  N NZ  . LYS A 1 63  ? -14.928 -1.412  -8.529  1.00 66.90 63  A 1 
+ATOM 508  N N   . TYR A 1 64  ? -6.853  0.231   -9.655  1.00 82.28 64  A 1 
+ATOM 509  C CA  . TYR A 1 64  ? -5.896  1.319   -9.448  1.00 81.74 64  A 1 
+ATOM 510  C C   . TYR A 1 64  ? -4.427  0.887   -9.499  1.00 82.27 64  A 1 
+ATOM 511  O O   . TYR A 1 64  ? -3.550  1.746   -9.631  1.00 80.91 64  A 1 
+ATOM 512  C CB  . TYR A 1 64  ? -6.227  2.001   -8.113  1.00 80.46 64  A 1 
+ATOM 513  C CG  . TYR A 1 64  ? -5.953  1.157   -6.889  1.00 79.64 64  A 1 
+ATOM 514  C CD1 . TYR A 1 64  ? -6.952  0.322   -6.352  1.00 76.69 64  A 1 
+ATOM 515  C CD2 . TYR A 1 64  ? -4.692  1.222   -6.265  1.00 76.73 64  A 1 
+ATOM 516  C CE1 . TYR A 1 64  ? -6.703  -0.437  -5.198  1.00 72.75 64  A 1 
+ATOM 517  C CE2 . TYR A 1 64  ? -4.438  0.457   -5.112  1.00 72.99 64  A 1 
+ATOM 518  C CZ  . TYR A 1 64  ? -5.441  -0.371  -4.568  1.00 73.94 64  A 1 
+ATOM 519  O OH  . TYR A 1 64  ? -5.194  -1.088  -3.445  1.00 71.45 64  A 1 
+ATOM 520  N N   . LYS A 1 65  ? -4.124  -0.405  -9.422  1.00 82.11 65  A 1 
+ATOM 521  C CA  . LYS A 1 65  ? -2.755  -0.917  -9.562  1.00 83.41 65  A 1 
+ATOM 522  C C   . LYS A 1 65  ? -2.518  -1.360  -11.009 1.00 83.84 65  A 1 
+ATOM 523  O O   . LYS A 1 65  ? -3.073  -2.379  -11.411 1.00 84.04 65  A 1 
+ATOM 524  C CB  . LYS A 1 65  ? -2.495  -2.061  -8.574  1.00 83.80 65  A 1 
+ATOM 525  C CG  . LYS A 1 65  ? -2.554  -1.596  -7.110  1.00 83.50 65  A 1 
+ATOM 526  C CD  . LYS A 1 65  ? -2.028  -2.676  -6.156  1.00 81.53 65  A 1 
+ATOM 527  C CE  . LYS A 1 65  ? -2.025  -2.130  -4.720  1.00 78.80 65  A 1 
+ATOM 528  N NZ  . LYS A 1 65  ? -1.326  -3.038  -3.774  1.00 72.25 65  A 1 
+ATOM 529  N N   . PRO A 1 66  ? -1.699  -0.645  -11.788 1.00 83.96 66  A 1 
+ATOM 530  C CA  . PRO A 1 66  ? -1.588  -0.853  -13.236 1.00 83.93 66  A 1 
+ATOM 531  C C   . PRO A 1 66  ? -0.969  -2.197  -13.635 1.00 84.67 66  A 1 
+ATOM 532  O O   . PRO A 1 66  ? -1.135  -2.630  -14.762 1.00 82.88 66  A 1 
+ATOM 533  C CB  . PRO A 1 66  ? -0.734  0.320   -13.736 1.00 82.11 66  A 1 
+ATOM 534  C CG  . PRO A 1 66  ? 0.108   0.702   -12.519 1.00 81.14 66  A 1 
+ATOM 535  C CD  . PRO A 1 66  ? -0.848  0.453   -11.354 1.00 83.83 66  A 1 
+ATOM 536  N N   . PHE A 1 67  ? -0.273  -2.846  -12.703 1.00 84.15 67  A 1 
+ATOM 537  C CA  . PHE A 1 67  ? 0.368   -4.142  -12.954 1.00 84.15 67  A 1 
+ATOM 538  C C   . PHE A 1 67  ? -0.475  -5.342  -12.550 1.00 85.90 67  A 1 
+ATOM 539  O O   . PHE A 1 67  ? -0.018  -6.474  -12.680 1.00 84.63 67  A 1 
+ATOM 540  C CB  . PHE A 1 67  ? 1.708   -4.180  -12.221 1.00 80.76 67  A 1 
+ATOM 541  C CG  . PHE A 1 67  ? 2.616   -3.041  -12.602 1.00 73.06 67  A 1 
+ATOM 542  C CD1 . PHE A 1 67  ? 3.064   -2.920  -13.930 1.00 67.31 67  A 1 
+ATOM 543  C CD2 . PHE A 1 67  ? 2.996   -2.092  -11.645 1.00 67.18 67  A 1 
+ATOM 544  C CE1 . PHE A 1 67  ? 3.909   -1.868  -14.300 1.00 59.81 67  A 1 
+ATOM 545  C CE2 . PHE A 1 67  ? 3.850   -1.039  -12.009 1.00 60.20 67  A 1 
+ATOM 546  C CZ  . PHE A 1 67  ? 4.308   -0.935  -13.337 1.00 58.13 67  A 1 
+ATOM 547  N N   . VAL A 1 68  ? -1.673  -5.136  -12.022 1.00 84.05 68  A 1 
+ATOM 548  C CA  . VAL A 1 68  ? -2.540  -6.224  -11.575 1.00 86.17 68  A 1 
+ATOM 549  C C   . VAL A 1 68  ? -3.566  -6.520  -12.658 1.00 87.34 68  A 1 
+ATOM 550  O O   . VAL A 1 68  ? -4.399  -5.679  -12.959 1.00 87.35 68  A 1 
+ATOM 551  C CB  . VAL A 1 68  ? -3.213  -5.904  -10.231 1.00 85.47 68  A 1 
+ATOM 552  C CG1 . VAL A 1 68  ? -4.171  -7.027  -9.818  1.00 81.93 68  A 1 
+ATOM 553  C CG2 . VAL A 1 68  ? -2.156  -5.752  -9.123  1.00 81.39 68  A 1 
+ATOM 554  N N   . SER A 1 69  ? -3.532  -7.728  -13.194 1.00 88.88 69  A 1 
+ATOM 555  C CA  . SER A 1 69  ? -4.518  -8.183  -14.181 1.00 89.69 69  A 1 
+ATOM 556  C C   . SER A 1 69  ? -5.761  -8.783  -13.530 1.00 90.32 69  A 1 
+ATOM 557  O O   . SER A 1 69  ? -6.875  -8.637  -14.032 1.00 89.81 69  A 1 
+ATOM 558  C CB  . SER A 1 69  ? -3.875  -9.194  -15.136 1.00 89.27 69  A 1 
+ATOM 559  O OG  . SER A 1 69  ? -3.321  -10.298 -14.440 1.00 86.27 69  A 1 
+ATOM 560  N N   . ARG A 1 70  ? -5.590  -9.455  -12.380 1.00 91.93 70  A 1 
+ATOM 561  C CA  . ARG A 1 70  ? -6.688  -10.121 -11.678 1.00 92.12 70  A 1 
+ATOM 562  C C   . ARG A 1 70  ? -6.391  -10.271 -10.186 1.00 91.90 70  A 1 
+ATOM 563  O O   . ARG A 1 70  ? -5.261  -10.560 -9.807  1.00 90.85 70  A 1 
+ATOM 564  C CB  . ARG A 1 70  ? -6.928  -11.491 -12.342 1.00 90.89 70  A 1 
+ATOM 565  C CG  . ARG A 1 70  ? -8.144  -12.231 -11.782 1.00 86.02 70  A 1 
+ATOM 566  C CD  . ARG A 1 70  ? -8.361  -13.550 -12.526 1.00 84.09 70  A 1 
+ATOM 567  N NE  . ARG A 1 70  ? -9.480  -14.315 -11.949 1.00 74.33 70  A 1 
+ATOM 568  C CZ  . ARG A 1 70  ? -9.962  -15.455 -12.398 1.00 68.64 70  A 1 
+ATOM 569  N NH1 . ARG A 1 70  ? -9.470  -16.036 -13.457 1.00 62.11 70  A 1 
+ATOM 570  N NH2 . ARG A 1 70  ? -10.948 -16.028 -11.781 1.00 57.30 70  A 1 
+ATOM 571  N N   . CYS A 1 71  ? -7.443  -10.185 -9.374  1.00 92.33 71  A 1 
+ATOM 572  C CA  . CYS A 1 71  ? -7.426  -10.572 -7.965  1.00 92.57 71  A 1 
+ATOM 573  C C   . CYS A 1 71  ? -8.532  -11.595 -7.700  1.00 92.84 71  A 1 
+ATOM 574  O O   . CYS A 1 71  ? -9.627  -11.487 -8.254  1.00 92.48 71  A 1 
+ATOM 575  C CB  . CYS A 1 71  ? -7.566  -9.318  -7.104  1.00 91.45 71  A 1 
+ATOM 576  S SG  . CYS A 1 71  ? -7.377  -9.738  -5.348  1.00 89.82 71  A 1 
+ATOM 577  N N   . THR A 1 72  ? -8.243  -12.600 -6.882  1.00 93.33 72  A 1 
+ATOM 578  C CA  . THR A 1 72  ? -9.214  -13.604 -6.427  1.00 93.29 72  A 1 
+ATOM 579  C C   . THR A 1 72  ? -9.092  -13.750 -4.920  1.00 93.39 72  A 1 
+ATOM 580  O O   . THR A 1 72  ? -8.050  -14.182 -4.436  1.00 92.31 72  A 1 
+ATOM 581  C CB  . THR A 1 72  ? -8.989  -14.955 -7.123  1.00 92.53 72  A 1 
+ATOM 582  O OG1 . THR A 1 72  ? -9.036  -14.780 -8.527  1.00 87.43 72  A 1 
+ATOM 583  C CG2 . THR A 1 72  ? -10.059 -15.982 -6.763  1.00 86.61 72  A 1 
+ATOM 584  N N   . VAL A 1 73  ? -10.141 -13.380 -4.188  1.00 93.48 73  A 1 
+ATOM 585  C CA  . VAL A 1 73  ? -10.223 -13.588 -2.734  1.00 93.11 73  A 1 
+ATOM 586  C C   . VAL A 1 73  ? -10.551 -15.056 -2.470  1.00 92.87 73  A 1 
+ATOM 587  O O   . VAL A 1 73  ? -11.376 -15.653 -3.164  1.00 92.10 73  A 1 
+ATOM 588  C CB  . VAL A 1 73  ? -11.249 -12.641 -2.079  1.00 91.81 73  A 1 
+ATOM 589  C CG1 . VAL A 1 73  ? -11.279 -12.805 -0.563  1.00 87.45 73  A 1 
+ATOM 590  C CG2 . VAL A 1 73  ? -10.898 -11.171 -2.382  1.00 87.92 73  A 1 
+ATOM 591  N N   . ILE A 1 74  ? -9.884  -15.642 -1.478  1.00 92.25 74  A 1 
+ATOM 592  C CA  . ILE A 1 74  ? -10.048 -17.024 -1.045  1.00 90.03 74  A 1 
+ATOM 593  C C   . ILE A 1 74  ? -10.784 -16.997 0.302   1.00 89.07 74  A 1 
+ATOM 594  O O   . ILE A 1 74  ? -10.197 -16.627 1.321   1.00 85.36 74  A 1 
+ATOM 595  C CB  . ILE A 1 74  ? -8.678  -17.735 -0.951  1.00 88.22 74  A 1 
+ATOM 596  C CG1 . ILE A 1 74  ? -7.891  -17.658 -2.282  1.00 85.54 74  A 1 
+ATOM 597  C CG2 . ILE A 1 74  ? -8.876  -19.204 -0.514  1.00 84.20 74  A 1 
+ATOM 598  C CD1 . ILE A 1 74  ? -6.428  -18.139 -2.172  1.00 77.85 74  A 1 
+ATOM 599  N N   . GLY A 1 75  ? -12.051 -17.418 0.299   1.00 88.41 75  A 1 
+ATOM 600  C CA  . GLY A 1 75  ? -12.940 -17.341 1.455   1.00 86.31 75  A 1 
+ATOM 601  C C   . GLY A 1 75  ? -13.691 -16.006 1.519   1.00 86.90 75  A 1 
+ATOM 602  O O   . GLY A 1 75  ? -13.853 -15.334 0.501   1.00 84.58 75  A 1 
+ATOM 603  N N   . ASP A 1 76  ? -14.161 -15.660 2.724   1.00 86.07 76  A 1 
+ATOM 604  C CA  . ASP A 1 76  ? -14.909 -14.430 2.947   1.00 85.72 76  A 1 
+ATOM 605  C C   . ASP A 1 76  ? -13.985 -13.195 2.931   1.00 86.26 76  A 1 
+ATOM 606  O O   . ASP A 1 76  ? -12.845 -13.276 3.400   1.00 84.46 76  A 1 
+ATOM 607  C CB  . ASP A 1 76  ? -15.720 -14.527 4.248   1.00 83.76 76  A 1 
+ATOM 608  C CG  . ASP A 1 76  ? -16.807 -15.609 4.150   1.00 79.59 76  A 1 
+ATOM 609  O OD1 . ASP A 1 76  ? -17.482 -15.662 3.093   1.00 75.87 76  A 1 
+ATOM 610  O OD2 . ASP A 1 76  ? -16.932 -16.417 5.102   1.00 75.17 76  A 1 
+ATOM 611  N N   . PRO A 1 77  ? -14.428 -12.064 2.374   1.00 86.36 77  A 1 
+ATOM 612  C CA  . PRO A 1 77  ? -13.608 -10.856 2.233   1.00 84.56 77  A 1 
+ATOM 613  C C   . PRO A 1 77  ? -13.521 -10.071 3.548   1.00 85.62 77  A 1 
+ATOM 614  O O   . PRO A 1 77  ? -14.111 -9.003  3.689   1.00 83.26 77  A 1 
+ATOM 615  C CB  . PRO A 1 77  ? -14.261 -10.083 1.086   1.00 81.86 77  A 1 
+ATOM 616  C CG  . PRO A 1 77  ? -15.738 -10.428 1.239   1.00 78.16 77  A 1 
+ATOM 617  C CD  . PRO A 1 77  ? -15.706 -11.885 1.709   1.00 81.04 77  A 1 
+ATOM 618  N N   . GLU A 1 78  ? -12.772 -10.592 4.523   1.00 86.73 78  A 1 
+ATOM 619  C CA  . GLU A 1 78  ? -12.584 -9.989  5.841   1.00 88.66 78  A 1 
+ATOM 620  C C   . GLU A 1 78  ? -11.102 -9.953  6.263   1.00 90.48 78  A 1 
+ATOM 621  O O   . GLU A 1 78  ? -10.217 -10.485 5.584   1.00 89.60 78  A 1 
+ATOM 622  C CB  . GLU A 1 78  ? -13.464 -10.721 6.872   1.00 85.51 78  A 1 
+ATOM 623  C CG  . GLU A 1 78  ? -13.093 -12.201 7.075   1.00 78.45 78  A 1 
+ATOM 624  C CD  . GLU A 1 78  ? -13.964 -12.899 8.140   1.00 76.78 78  A 1 
+ATOM 625  O OE1 . GLU A 1 78  ? -13.699 -14.103 8.384   1.00 68.14 78  A 1 
+ATOM 626  O OE2 . GLU A 1 78  ? -14.842 -12.235 8.735   1.00 70.09 78  A 1 
+ATOM 627  N N   . THR A 1 79  ? -10.801 -9.294  7.378   1.00 89.96 79  A 1 
+ATOM 628  C CA  . THR A 1 79  ? -9.448  -9.310  7.963   1.00 91.01 79  A 1 
+ATOM 629  C C   . THR A 1 79  ? -9.019  -10.753 8.232   1.00 91.32 79  A 1 
+ATOM 630  O O   . THR A 1 79  ? -9.744  -11.536 8.828   1.00 89.33 79  A 1 
+ATOM 631  C CB  . THR A 1 79  ? -9.379  -8.473  9.243   1.00 89.49 79  A 1 
+ATOM 632  O OG1 . THR A 1 79  ? -9.611  -7.122  8.916   1.00 83.27 79  A 1 
+ATOM 633  C CG2 . THR A 1 79  ? -8.009  -8.524  9.910   1.00 81.36 79  A 1 
+ATOM 634  N N   . GLY A 1 80  ? -7.829  -11.114 7.774   1.00 92.34 80  A 1 
+ATOM 635  C CA  . GLY A 1 80  ? -7.316  -12.479 7.782   1.00 92.54 80  A 1 
+ATOM 636  C C   . GLY A 1 80  ? -7.532  -13.249 6.478   1.00 93.05 80  A 1 
+ATOM 637  O O   . GLY A 1 80  ? -6.856  -14.269 6.271   1.00 91.49 80  A 1 
+ATOM 638  N N   . SER A 1 81  ? -8.395  -12.770 5.577   1.00 92.54 81  A 1 
+ATOM 639  C CA  . SER A 1 81  ? -8.638  -13.406 4.285   1.00 91.96 81  A 1 
+ATOM 640  C C   . SER A 1 81  ? -7.384  -13.444 3.413   1.00 92.30 81  A 1 
+ATOM 641  O O   . SER A 1 81  ? -6.512  -12.563 3.468   1.00 91.83 81  A 1 
+ATOM 642  C CB  . SER A 1 81  ? -9.797  -12.755 3.525   1.00 89.66 81  A 1 
+ATOM 643  O OG  . SER A 1 81  ? -9.480  -11.432 3.162   1.00 79.56 81  A 1 
+ATOM 644  N N   . LEU A 1 82  ? -7.298  -14.499 2.612   1.00 91.94 82  A 1 
+ATOM 645  C CA  . LEU A 1 82  ? -6.228  -14.691 1.644   1.00 92.26 82  A 1 
+ATOM 646  C C   . LEU A 1 82  ? -6.703  -14.246 0.265   1.00 92.55 82  A 1 
+ATOM 647  O O   . LEU A 1 82  ? -7.868  -14.404 -0.094  1.00 91.75 82  A 1 
+ATOM 648  C CB  . LEU A 1 82  ? -5.770  -16.153 1.628   1.00 90.33 82  A 1 
+ATOM 649  C CG  . LEU A 1 82  ? -5.322  -16.714 2.990   1.00 83.46 82  A 1 
+ATOM 650  C CD1 . LEU A 1 82  ? -4.819  -18.147 2.813   1.00 77.90 82  A 1 
+ATOM 651  C CD2 . LEU A 1 82  ? -4.210  -15.890 3.626   1.00 78.13 82  A 1 
+ATOM 652  N N   . PHE A 1 83  ? -5.786  -13.746 -0.549  1.00 91.08 83  A 1 
+ATOM 653  C CA  . PHE A 1 83  ? -6.080  -13.425 -1.937  1.00 90.74 83  A 1 
+ATOM 654  C C   . PHE A 1 83  ? -4.893  -13.710 -2.841  1.00 90.97 83  A 1 
+ATOM 655  O O   . PHE A 1 83  ? -3.726  -13.573 -2.468  1.00 90.27 83  A 1 
+ATOM 656  C CB  . PHE A 1 83  ? -6.613  -11.990 -2.053  1.00 88.74 83  A 1 
+ATOM 657  C CG  . PHE A 1 83  ? -5.709  -10.922 -1.476  1.00 88.42 83  A 1 
+ATOM 658  C CD1 . PHE A 1 83  ? -5.768  -10.622 -0.096  1.00 83.23 83  A 1 
+ATOM 659  C CD2 . PHE A 1 83  ? -4.851  -10.196 -2.317  1.00 84.38 83  A 1 
+ATOM 660  C CE1 . PHE A 1 83  ? -4.972  -9.594  0.422   1.00 79.24 83  A 1 
+ATOM 661  C CE2 . PHE A 1 83  ? -4.065  -9.167  -1.794  1.00 80.68 83  A 1 
+ATOM 662  C CZ  . PHE A 1 83  ? -4.124  -8.855  -0.418  1.00 80.07 83  A 1 
+ATOM 663  N N   . GLU A 1 84  ? -5.226  -14.146 -4.042  1.00 90.83 84  A 1 
+ATOM 664  C CA  . GLU A 1 84  ? -4.294  -14.388 -5.132  1.00 90.93 84  A 1 
+ATOM 665  C C   . GLU A 1 84  ? -4.352  -13.212 -6.110  1.00 90.82 84  A 1 
+ATOM 666  O O   . GLU A 1 84  ? -5.423  -12.820 -6.565  1.00 89.88 84  A 1 
+ATOM 667  C CB  . GLU A 1 84  ? -4.646  -15.713 -5.815  1.00 89.30 84  A 1 
+ATOM 668  C CG  . GLU A 1 84  ? -3.646  -16.060 -6.916  1.00 84.70 84  A 1 
+ATOM 669  C CD  . GLU A 1 84  ? -4.016  -17.356 -7.659  1.00 83.96 84  A 1 
+ATOM 670  O OE1 . GLU A 1 84  ? -3.789  -17.412 -8.894  1.00 75.20 84  A 1 
+ATOM 671  O OE2 . GLU A 1 84  ? -4.438  -18.337 -7.027  1.00 77.29 84  A 1 
+ATOM 672  N N   . VAL A 1 85  ? -3.198  -12.684 -6.452  1.00 90.19 85  A 1 
+ATOM 673  C CA  . VAL A 1 85  ? -3.033  -11.592 -7.413  1.00 89.55 85  A 1 
+ATOM 674  C C   . VAL A 1 85  ? -2.223  -12.097 -8.597  1.00 89.73 85  A 1 
+ATOM 675  O O   . VAL A 1 85  ? -1.090  -12.544 -8.428  1.00 88.89 85  A 1 
+ATOM 676  C CB  . VAL A 1 85  ? -2.366  -10.372 -6.754  1.00 87.75 85  A 1 
+ATOM 677  C CG1 . VAL A 1 85  ? -2.224  -9.225  -7.743  1.00 80.73 85  A 1 
+ATOM 678  C CG2 . VAL A 1 85  ? -3.188  -9.854  -5.567  1.00 81.30 85  A 1 
+ATOM 679  N N   . ASN A 1 86  ? -2.784  -11.993 -9.797  1.00 89.59 86  A 1 
+ATOM 680  C CA  . ASN A 1 86  ? -2.045  -12.162 -11.037 1.00 89.37 86  A 1 
+ATOM 681  C C   . ASN A 1 86  ? -1.542  -10.798 -11.519 1.00 88.74 86  A 1 
+ATOM 682  O O   . ASN A 1 86  ? -2.290  -9.817  -11.480 1.00 87.67 86  A 1 
+ATOM 683  C CB  . ASN A 1 86  ? -2.918  -12.845 -12.099 1.00 88.96 86  A 1 
+ATOM 684  C CG  . ASN A 1 86  ? -3.388  -14.229 -11.664 1.00 85.00 86  A 1 
+ATOM 685  O OD1 . ASN A 1 86  ? -2.624  -15.116 -11.351 1.00 76.72 86  A 1 
+ATOM 686  N ND2 . ASN A 1 86  ? -4.675  -14.453 -11.623 1.00 76.30 86  A 1 
+ATOM 687  N N   . VAL A 1 87  ? -0.297  -10.742 -11.969 1.00 86.61 87  A 1 
+ATOM 688  C CA  . VAL A 1 87  ? 0.319   -9.524  -12.494 1.00 85.93 87  A 1 
+ATOM 689  C C   . VAL A 1 87  ? 0.546   -9.625  -13.999 1.00 86.90 87  A 1 
+ATOM 690  O O   . VAL A 1 87  ? 0.655   -10.719 -14.559 1.00 85.86 87  A 1 
+ATOM 691  C CB  . VAL A 1 87  ? 1.598   -9.138  -11.728 1.00 82.67 87  A 1 
+ATOM 692  C CG1 . VAL A 1 87  ? 1.320   -8.946  -10.231 1.00 75.21 87  A 1 
+ATOM 693  C CG2 . VAL A 1 87  ? 2.728   -10.151 -11.869 1.00 75.04 87  A 1 
+ATOM 694  N N   . GLU A 1 88  ? 0.593   -8.464  -14.644 1.00 83.34 88  A 1 
+ATOM 695  C CA  . GLU A 1 88  ? 0.836   -8.327  -16.076 1.00 83.15 88  A 1 
+ATOM 696  C C   . GLU A 1 88  ? 2.226   -8.851  -16.478 1.00 80.97 88  A 1 
+ATOM 697  O O   . GLU A 1 88  ? 3.167   -8.916  -15.682 1.00 75.16 88  A 1 
+ATOM 698  C CB  . GLU A 1 88  ? 0.680   -6.857  -16.499 1.00 82.25 88  A 1 
+ATOM 699  C CG  . GLU A 1 88  ? -0.767  -6.329  -16.409 1.00 78.71 88  A 1 
+ATOM 700  C CD  . GLU A 1 88  ? -1.755  -7.043  -17.339 1.00 78.44 88  A 1 
+ATOM 701  O OE1 . GLU A 1 88  ? -2.977  -6.833  -17.145 1.00 69.87 88  A 1 
+ATOM 702  O OE2 . GLU A 1 88  ? -1.300  -7.800  -18.222 1.00 70.78 88  A 1 
+ATOM 703  N N   . SER A 1 89  ? 2.356   -9.218  -17.747 1.00 79.38 89  A 1 
+ATOM 704  C CA  . SER A 1 89  ? 3.629   -9.680  -18.307 1.00 78.22 89  A 1 
+ATOM 705  C C   . SER A 1 89  ? 4.709   -8.587  -18.255 1.00 77.26 89  A 1 
+ATOM 706  O O   . SER A 1 89  ? 4.414   -7.408  -18.401 1.00 72.31 89  A 1 
+ATOM 707  C CB  . SER A 1 89  ? 3.425   -10.160 -19.747 1.00 74.39 89  A 1 
+ATOM 708  O OG  . SER A 1 89  ? 2.938   -9.113  -20.558 1.00 67.98 89  A 1 
+ATOM 709  N N   . GLY A 1 90  ? 5.971   -9.006  -18.107 1.00 79.06 90  A 1 
+ATOM 710  C CA  . GLY A 1 90  ? 7.122   -8.094  -18.079 1.00 78.53 90  A 1 
+ATOM 711  C C   . GLY A 1 90  ? 7.672   -7.811  -16.679 1.00 78.67 90  A 1 
+ATOM 712  O O   . GLY A 1 90  ? 8.727   -7.196  -16.558 1.00 75.81 90  A 1 
+ATOM 713  N N   . LEU A 1 91  ? 7.004   -8.290  -15.635 1.00 75.20 91  A 1 
+ATOM 714  C CA  . LEU A 1 91  ? 7.512   -8.274  -14.266 1.00 76.07 91  A 1 
+ATOM 715  C C   . LEU A 1 91  ? 8.200   -9.607  -13.903 1.00 75.34 91  A 1 
+ATOM 716  O O   . LEU A 1 91  ? 7.853   -10.645 -14.472 1.00 72.26 91  A 1 
+ATOM 717  C CB  . LEU A 1 91  ? 6.370   -7.921  -13.303 1.00 74.00 91  A 1 
+ATOM 718  C CG  . LEU A 1 91  ? 5.839   -6.476  -13.461 1.00 71.55 91  A 1 
+ATOM 719  C CD1 . LEU A 1 91  ? 4.656   -6.282  -12.513 1.00 69.76 91  A 1 
+ATOM 720  C CD2 . LEU A 1 91  ? 6.896   -5.424  -13.124 1.00 69.27 91  A 1 
+ATOM 721  N N   . PRO A 1 92  ? 9.124   -9.610  -12.913 1.00 75.17 92  A 1 
+ATOM 722  C CA  . PRO A 1 92  ? 9.801   -10.825 -12.452 1.00 74.06 92  A 1 
+ATOM 723  C C   . PRO A 1 92  ? 8.887   -11.758 -11.616 1.00 73.81 92  A 1 
+ATOM 724  O O   . PRO A 1 92  ? 9.359   -12.563 -10.825 1.00 69.24 92  A 1 
+ATOM 725  C CB  . PRO A 1 92  ? 11.020  -10.313 -11.666 1.00 71.02 92  A 1 
+ATOM 726  C CG  . PRO A 1 92  ? 10.518  -9.002  -11.075 1.00 69.66 92  A 1 
+ATOM 727  C CD  . PRO A 1 92  ? 9.633   -8.448  -12.188 1.00 71.72 92  A 1 
+ATOM 728  N N   . ALA A 1 93  ? 7.580   -11.620 -11.772 1.00 73.48 93  A 1 
+ATOM 729  C CA  . ALA A 1 93  ? 6.561   -12.420 -11.129 1.00 74.06 93  A 1 
+ATOM 730  C C   . ALA A 1 93  ? 5.342   -12.531 -12.038 1.00 76.98 93  A 1 
+ATOM 731  O O   . ALA A 1 93  ? 5.056   -11.625 -12.809 1.00 73.42 93  A 1 
+ATOM 732  C CB  . ALA A 1 93  ? 6.169   -11.757 -9.809  1.00 67.77 93  A 1 
+ATOM 733  N N   . THR A 1 94  ? 4.571   -13.605 -11.896 1.00 80.91 94  A 1 
+ATOM 734  C CA  . THR A 1 94  ? 3.270   -13.762 -12.560 1.00 83.47 94  A 1 
+ATOM 735  C C   . THR A 1 94  ? 2.121   -13.886 -11.564 1.00 86.02 94  A 1 
+ATOM 736  O O   . THR A 1 94  ? 0.975   -13.644 -11.909 1.00 84.72 94  A 1 
+ATOM 737  C CB  . THR A 1 94  ? 3.273   -14.971 -13.506 1.00 79.83 94  A 1 
+ATOM 738  O OG1 . THR A 1 94  ? 3.607   -16.145 -12.799 1.00 72.19 94  A 1 
+ATOM 739  C CG2 . THR A 1 94  ? 4.286   -14.819 -14.636 1.00 70.09 94  A 1 
+ATOM 740  N N   . ARG A 1 95  ? 2.439   -14.248 -10.312 1.00 86.59 95  A 1 
+ATOM 741  C CA  . ARG A 1 95  ? 1.450   -14.515 -9.266  1.00 86.26 95  A 1 
+ATOM 742  C C   . ARG A 1 95  ? 2.014   -14.209 -7.882  1.00 86.15 95  A 1 
+ATOM 743  O O   . ARG A 1 95  ? 3.163   -14.526 -7.595  1.00 83.88 95  A 1 
+ATOM 744  C CB  . ARG A 1 95  ? 1.039   -15.984 -9.380  1.00 84.01 95  A 1 
+ATOM 745  C CG  . ARG A 1 95  ? -0.177  -16.333 -8.521  1.00 75.82 95  A 1 
+ATOM 746  C CD  . ARG A 1 95  ? -0.521  -17.824 -8.649  1.00 76.15 95  A 1 
+ATOM 747  N NE  . ARG A 1 95  ? -0.897  -18.196 -10.029 1.00 69.10 95  A 1 
+ATOM 748  C CZ  . ARG A 1 95  ? -1.840  -19.061 -10.350 1.00 64.69 95  A 1 
+ATOM 749  N NH1 . ARG A 1 95  ? -2.527  -19.722 -9.462  1.00 61.41 95  A 1 
+ATOM 750  N NH2 . ARG A 1 95  ? -2.131  -19.283 -11.597 1.00 54.58 95  A 1 
+ATOM 751  N N   . SER A 1 96  ? 1.169   -13.646 -7.027  1.00 86.53 96  A 1 
+ATOM 752  C CA  . SER A 1 96  ? 1.460   -13.379 -5.620  1.00 86.41 96  A 1 
+ATOM 753  C C   . SER A 1 96  ? 0.283   -13.809 -4.752  1.00 87.91 96  A 1 
+ATOM 754  O O   . SER A 1 96  ? -0.869  -13.641 -5.140  1.00 87.86 96  A 1 
+ATOM 755  C CB  . SER A 1 96  ? 1.760   -11.891 -5.421  1.00 83.75 96  A 1 
+ATOM 756  O OG  . SER A 1 96  ? 2.184   -11.637 -4.101  1.00 73.61 96  A 1 
+ATOM 757  N N   . PHE A 1 97  ? 0.572   -14.350 -3.565  1.00 88.06 97  A 1 
+ATOM 758  C CA  . PHE A 1 97  ? -0.407  -14.639 -2.528  1.00 88.41 97  A 1 
+ATOM 759  C C   . PHE A 1 97  ? -0.190  -13.682 -1.365  1.00 88.94 97  A 1 
+ATOM 760  O O   . PHE A 1 97  ? 0.929   -13.537 -0.869  1.00 87.88 97  A 1 
+ATOM 761  C CB  . PHE A 1 97  ? -0.308  -16.089 -2.061  1.00 86.97 97  A 1 
+ATOM 762  C CG  . PHE A 1 97  ? -0.604  -17.091 -3.153  1.00 82.19 97  A 1 
+ATOM 763  C CD1 . PHE A 1 97  ? -1.927  -17.492 -3.397  1.00 78.28 97  A 1 
+ATOM 764  C CD2 . PHE A 1 97  ? 0.449   -17.623 -3.935  1.00 77.35 97  A 1 
+ATOM 765  C CE1 . PHE A 1 97  ? -2.194  -18.423 -4.410  1.00 73.00 97  A 1 
+ATOM 766  C CE2 . PHE A 1 97  ? 0.169   -18.552 -4.946  1.00 72.51 97  A 1 
+ATOM 767  C CZ  . PHE A 1 97  ? -1.148  -18.954 -5.182  1.00 72.82 97  A 1 
+ATOM 768  N N   . ALA A 1 98  ? -1.260  -13.045 -0.932  1.00 89.63 98  A 1 
+ATOM 769  C CA  . ALA A 1 98  ? -1.220  -12.103 0.163   1.00 89.84 98  A 1 
+ATOM 770  C C   . ALA A 1 98  ? -2.365  -12.357 1.152   1.00 90.94 98  A 1 
+ATOM 771  O O   . ALA A 1 98  ? -3.338  -13.048 0.839   1.00 91.04 98  A 1 
+ATOM 772  C CB  . ALA A 1 98  ? -1.211  -10.686 -0.410  1.00 88.01 98  A 1 
+ATOM 773  N N   . ARG A 1 99  ? -2.221  -11.813 2.342   1.00 91.07 99  A 1 
+ATOM 774  C CA  . ARG A 1 99  ? -3.229  -11.815 3.402   1.00 91.87 99  A 1 
+ATOM 775  C C   . ARG A 1 99  ? -3.572  -10.386 3.779   1.00 91.59 99  A 1 
+ATOM 776  O O   . ARG A 1 99  ? -2.669  -9.556  3.898   1.00 91.24 99  A 1 
+ATOM 777  C CB  . ARG A 1 99  ? -2.711  -12.628 4.594   1.00 91.61 99  A 1 
+ATOM 778  C CG  . ARG A 1 99  ? -3.777  -12.781 5.681   1.00 90.79 99  A 1 
+ATOM 779  C CD  . ARG A 1 99  ? -3.341  -13.796 6.746   1.00 89.46 99  A 1 
+ATOM 780  N NE  . ARG A 1 99  ? -2.168  -13.316 7.501   1.00 82.22 99  A 1 
+ATOM 781  C CZ  . ARG A 1 99  ? -1.520  -13.955 8.441   1.00 79.06 99  A 1 
+ATOM 782  N NH1 . ARG A 1 99  ? -1.820  -15.178 8.781   1.00 71.81 99  A 1 
+ATOM 783  N NH2 . ARG A 1 99  ? -0.551  -13.365 9.070   1.00 69.25 99  A 1 
+ATOM 784  N N   . LEU A 1 100 ? -4.862  -10.117 3.985   1.00 90.43 100 A 1 
+ATOM 785  C CA  . LEU A 1 100 ? -5.334  -8.879  4.583   1.00 90.75 100 A 1 
+ATOM 786  C C   . LEU A 1 100 ? -5.042  -8.932  6.090   1.00 90.75 100 A 1 
+ATOM 787  O O   . LEU A 1 100 ? -5.669  -9.695  6.811   1.00 89.99 100 A 1 
+ATOM 788  C CB  . LEU A 1 100 ? -6.832  -8.726  4.282   1.00 90.12 100 A 1 
+ATOM 789  C CG  . LEU A 1 100 ? -7.434  -7.407  4.780   1.00 88.75 100 A 1 
+ATOM 790  C CD1 . LEU A 1 100 ? -6.849  -6.200  4.035   1.00 85.10 100 A 1 
+ATOM 791  C CD2 . LEU A 1 100 ? -8.941  -7.427  4.546   1.00 85.51 100 A 1 
+ATOM 792  N N   . GLU A 1 101 ? -4.082  -8.161  6.562   1.00 90.80 101 A 1 
+ATOM 793  C CA  . GLU A 1 101 ? -3.721  -8.112  7.979   1.00 89.73 101 A 1 
+ATOM 794  C C   . GLU A 1 101 ? -4.616  -7.148  8.757   1.00 89.30 101 A 1 
+ATOM 795  O O   . GLU A 1 101 ? -4.922  -7.401  9.918   1.00 88.02 101 A 1 
+ATOM 796  C CB  . GLU A 1 101 ? -2.263  -7.668  8.152   1.00 88.48 101 A 1 
+ATOM 797  C CG  . GLU A 1 101 ? -1.225  -8.646  7.592   1.00 84.70 101 A 1 
+ATOM 798  C CD  . GLU A 1 101 ? -1.117  -9.953  8.374   1.00 82.81 101 A 1 
+ATOM 799  O OE1 . GLU A 1 101 ? -1.063  -11.014 7.718   1.00 72.50 101 A 1 
+ATOM 800  O OE2 . GLU A 1 101 ? -0.981  -9.969  9.608   1.00 73.75 101 A 1 
+ATOM 801  N N   . LEU A 1 102 ? -5.026  -6.047  8.131   1.00 89.97 102 A 1 
+ATOM 802  C CA  . LEU A 1 102 ? -5.835  -5.008  8.741   1.00 89.52 102 A 1 
+ATOM 803  C C   . LEU A 1 102 ? -6.661  -4.291  7.673   1.00 90.35 102 A 1 
+ATOM 804  O O   . LEU A 1 102 ? -6.131  -3.911  6.631   1.00 89.18 102 A 1 
+ATOM 805  C CB  . LEU A 1 102 ? -4.902  -4.030  9.488   1.00 86.89 102 A 1 
+ATOM 806  C CG  . LEU A 1 102 ? -5.607  -2.871  10.217  1.00 81.62 102 A 1 
+ATOM 807  C CD1 . LEU A 1 102 ? -6.563  -3.364  11.304  1.00 76.24 102 A 1 
+ATOM 808  C CD2 . LEU A 1 102 ? -4.546  -1.991  10.889  1.00 75.31 102 A 1 
+ATOM 809  N N   . LEU A 1 103 ? -7.951  -4.077  7.982   1.00 87.60 103 A 1 
+ATOM 810  C CA  . LEU A 1 103 ? -8.822  -3.169  7.256   1.00 87.94 103 A 1 
+ATOM 811  C C   . LEU A 1 103 ? -9.623  -2.393  8.301   1.00 87.75 103 A 1 
+ATOM 812  O O   . LEU A 1 103 ? -10.441 -2.983  9.000   1.00 86.90 103 A 1 
+ATOM 813  C CB  . LEU A 1 103 ? -9.722  -3.960  6.302   1.00 87.07 103 A 1 
+ATOM 814  C CG  . LEU A 1 103 ? -10.679 -3.088  5.462   1.00 85.10 103 A 1 
+ATOM 815  C CD1 . LEU A 1 103 ? -9.918  -2.161  4.513   1.00 81.11 103 A 1 
+ATOM 816  C CD2 . LEU A 1 103 ? -11.573 -4.003  4.621   1.00 81.01 103 A 1 
+ATOM 817  N N   . ASP A 1 104 ? -9.361  -1.107  8.421   1.00 87.51 104 A 1 
+ATOM 818  C CA  . ASP A 1 104 ? -10.025 -0.211  9.358   1.00 87.69 104 A 1 
+ATOM 819  C C   . ASP A 1 104 ? -10.599 0.965   8.565   1.00 87.00 104 A 1 
+ATOM 820  O O   . ASP A 1 104 ? -9.854  1.812   8.068   1.00 85.91 104 A 1 
+ATOM 821  C CB  . ASP A 1 104 ? -9.028  0.219   10.441  1.00 86.86 104 A 1 
+ATOM 822  C CG  . ASP A 1 104 ? -9.688  0.979   11.587  1.00 85.90 104 A 1 
+ATOM 823  O OD1 . ASP A 1 104 ? -10.589 1.800   11.312  1.00 81.82 104 A 1 
+ATOM 824  O OD2 . ASP A 1 104 ? -9.262  0.743   12.741  1.00 80.60 104 A 1 
+ATOM 825  N N   . ASP A 1 105 ? -11.927 0.965   8.420   1.00 86.84 105 A 1 
+ATOM 826  C CA  . ASP A 1 105 ? -12.641 1.986   7.655   1.00 85.76 105 A 1 
+ATOM 827  C C   . ASP A 1 105 ? -12.765 3.316   8.427   1.00 85.33 105 A 1 
+ATOM 828  O O   . ASP A 1 105 ? -12.914 4.365   7.805   1.00 84.08 105 A 1 
+ATOM 829  C CB  . ASP A 1 105 ? -14.039 1.462   7.281   1.00 84.14 105 A 1 
+ATOM 830  C CG  . ASP A 1 105 ? -14.055 0.366   6.202   1.00 81.56 105 A 1 
+ATOM 831  O OD1 . ASP A 1 105 ? -13.171 0.330   5.318   1.00 77.96 105 A 1 
+ATOM 832  O OD2 . ASP A 1 105 ? -15.046 -0.398  6.117   1.00 78.31 105 A 1 
+ATOM 833  N N   . GLU A 1 106 ? -12.683 3.297   9.762   1.00 84.45 106 A 1 
+ATOM 834  C CA  . GLU A 1 106 ? -12.752 4.512   10.584  1.00 85.33 106 A 1 
+ATOM 835  C C   . GLU A 1 106 ? -11.414 5.256   10.584  1.00 84.73 106 A 1 
+ATOM 836  O O   . GLU A 1 106 ? -11.373 6.483   10.521  1.00 83.00 106 A 1 
+ATOM 837  C CB  . GLU A 1 106 ? -13.151 4.175   12.033  1.00 85.41 106 A 1 
+ATOM 838  C CG  . GLU A 1 106 ? -14.565 3.596   12.166  1.00 78.24 106 A 1 
+ATOM 839  C CD  . GLU A 1 106 ? -15.026 3.406   13.630  1.00 71.48 106 A 1 
+ATOM 840  O OE1 . GLU A 1 106 ? -16.214 3.045   13.818  1.00 63.00 106 A 1 
+ATOM 841  O OE2 . GLU A 1 106 ? -14.227 3.647   14.563  1.00 64.87 106 A 1 
+ATOM 842  N N   . LEU A 1 107 ? -10.318 4.505   10.623  1.00 84.37 107 A 1 
+ATOM 843  C CA  . LEU A 1 107 ? -8.964  5.045   10.608  1.00 83.60 107 A 1 
+ATOM 844  C C   . LEU A 1 107 ? -8.349  5.110   9.203   1.00 84.40 107 A 1 
+ATOM 845  O O   . LEU A 1 107 ? -7.239  5.634   9.047   1.00 82.79 107 A 1 
+ATOM 846  C CB  . LEU A 1 107 ? -8.085  4.237   11.580  1.00 81.96 107 A 1 
+ATOM 847  C CG  . LEU A 1 107 ? -8.559  4.247   13.049  1.00 77.63 107 A 1 
+ATOM 848  C CD1 . LEU A 1 107 ? -7.579  3.431   13.894  1.00 74.53 107 A 1 
+ATOM 849  C CD2 . LEU A 1 107 ? -8.610  5.662   13.632  1.00 74.21 107 A 1 
+ATOM 850  N N   . HIS A 1 108 ? -9.048  4.593   8.182   1.00 83.80 108 A 1 
+ATOM 851  C CA  . HIS A 1 108 ? -8.596  4.506   6.794   1.00 84.28 108 A 1 
+ATOM 852  C C   . HIS A 1 108 ? -7.243  3.786   6.651   1.00 84.65 108 A 1 
+ATOM 853  O O   . HIS A 1 108 ? -6.302  4.290   6.030   1.00 83.69 108 A 1 
+ATOM 854  C CB  . HIS A 1 108 ? -8.630  5.888   6.132   1.00 83.25 108 A 1 
+ATOM 855  C CG  . HIS A 1 108 ? -9.928  6.615   6.324   1.00 82.55 108 A 1 
+ATOM 856  N ND1 . HIS A 1 108 ? -11.169 6.176   5.923   1.00 73.83 108 A 1 
+ATOM 857  C CD2 . HIS A 1 108 ? -10.102 7.840   6.918   1.00 73.74 108 A 1 
+ATOM 858  C CE1 . HIS A 1 108 ? -12.073 7.109   6.282   1.00 76.35 108 A 1 
+ATOM 859  N NE2 . HIS A 1 108 ? -11.466 8.146   6.873   1.00 76.66 108 A 1 
+ATOM 860  N N   . ILE A 1 109 ? -7.140  2.596   7.257   1.00 83.52 109 A 1 
+ATOM 861  C CA  . ILE A 1 109 ? -5.923  1.785   7.256   1.00 84.33 109 A 1 
+ATOM 862  C C   . ILE A 1 109 ? -6.157  0.487   6.474   1.00 84.34 109 A 1 
+ATOM 863  O O   . ILE A 1 109 ? -7.095  -0.257  6.739   1.00 85.10 109 A 1 
+ATOM 864  C CB  . ILE A 1 109 ? -5.398  1.495   8.676   1.00 82.45 109 A 1 
+ATOM 865  C CG1 . ILE A 1 109 ? -5.314  2.788   9.527   1.00 75.34 109 A 1 
+ATOM 866  C CG2 . ILE A 1 109 ? -4.022  0.795   8.589   1.00 76.72 109 A 1 
+ATOM 867  C CD1 . ILE A 1 109 ? -4.726  2.626   10.927  1.00 70.45 109 A 1 
+ATOM 868  N N   . LEU A 1 110 ? -5.255  0.185   5.551   1.00 84.05 110 A 1 
+ATOM 869  C CA  . LEU A 1 110 ? -5.198  -1.083  4.841   1.00 84.67 110 A 1 
+ATOM 870  C C   . LEU A 1 110 ? -3.814  -1.712  5.015   1.00 83.70 110 A 1 
+ATOM 871  O O   . LEU A 1 110 ? -2.822  -1.179  4.518   1.00 83.88 110 A 1 
+ATOM 872  C CB  . LEU A 1 110 ? -5.537  -0.829  3.358   1.00 83.76 110 A 1 
+ATOM 873  C CG  . LEU A 1 110 ? -5.464  -2.094  2.485   1.00 80.15 110 A 1 
+ATOM 874  C CD1 . LEU A 1 110 ? -6.622  -3.047  2.744   1.00 74.48 110 A 1 
+ATOM 875  C CD2 . LEU A 1 110 ? -5.504  -1.710  1.003   1.00 74.88 110 A 1 
+ATOM 876  N N   . GLY A 1 111 ? -3.743  -2.862  5.674   1.00 84.53 111 A 1 
+ATOM 877  C CA  . GLY A 1 111 ? -2.510  -3.615  5.894   1.00 84.21 111 A 1 
+ATOM 878  C C   . GLY A 1 111 ? -2.485  -4.918  5.105   1.00 85.43 111 A 1 
+ATOM 879  O O   . GLY A 1 111 ? -3.361  -5.763  5.270   1.00 86.21 111 A 1 
+ATOM 880  N N   . ILE A 1 112 ? -1.477  -5.109  4.275   1.00 85.01 112 A 1 
+ATOM 881  C CA  . ILE A 1 112 ? -1.298  -6.316  3.466   1.00 84.96 112 A 1 
+ATOM 882  C C   . ILE A 1 112 ? 0.044   -6.967  3.799   1.00 84.03 112 A 1 
+ATOM 883  O O   . ILE A 1 112 ? 1.060   -6.296  3.906   1.00 84.62 112 A 1 
+ATOM 884  C CB  . ILE A 1 112 ? -1.432  -6.005  1.960   1.00 83.84 112 A 1 
+ATOM 885  C CG1 . ILE A 1 112 ? -2.869  -5.508  1.642   1.00 77.33 112 A 1 
+ATOM 886  C CG2 . ILE A 1 112 ? -1.085  -7.237  1.109   1.00 77.04 112 A 1 
+ATOM 887  C CD1 . ILE A 1 112 ? -3.056  -5.013  0.204   1.00 70.83 112 A 1 
+ATOM 888  N N   . LYS A 1 113 ? 0.053   -8.314  3.879   1.00 86.11 113 A 1 
+ATOM 889  C CA  . LYS A 1 113 ? 1.263   -9.117  4.010   1.00 86.79 113 A 1 
+ATOM 890  C C   . LYS A 1 113 ? 1.360   -10.134 2.883   1.00 86.49 113 A 1 
+ATOM 891  O O   . LYS A 1 113 ? 0.437   -10.899 2.657   1.00 87.05 113 A 1 
+ATOM 892  C CB  . LYS A 1 113 ? 1.261   -9.773  5.387   1.00 85.63 113 A 1 
+ATOM 893  C CG  . LYS A 1 113 ? 2.560   -10.532 5.668   1.00 79.68 113 A 1 
+ATOM 894  C CD  . LYS A 1 113 ? 2.548   -10.986 7.124   1.00 77.88 113 A 1 
+ATOM 895  C CE  . LYS A 1 113 ? 3.864   -11.677 7.482   1.00 69.76 113 A 1 
+ATOM 896  N NZ  . LYS A 1 113 ? 3.880   -11.975 8.923   1.00 60.86 113 A 1 
+ATOM 897  N N   . CYS A 1 114 ? 2.499   -10.177 2.211   1.00 84.58 114 A 1 
+ATOM 898  C CA  . CYS A 1 114 ? 2.807   -11.240 1.260   1.00 82.56 114 A 1 
+ATOM 899  C C   . CYS A 1 114 ? 3.154   -12.521 2.022   1.00 80.36 114 A 1 
+ATOM 900  O O   . CYS A 1 114 ? 4.052   -12.530 2.865   1.00 81.22 114 A 1 
+ATOM 901  C CB  . CYS A 1 114 ? 3.926   -10.771 0.331   1.00 80.14 114 A 1 
+ATOM 902  S SG  . CYS A 1 114 ? 4.222   -12.039 -0.915  1.00 69.11 114 A 1 
+ATOM 903  N N   . ILE A 1 115 ? 2.440   -13.593 1.742   1.00 84.91 115 A 1 
+ATOM 904  C CA  . ILE A 1 115 ? 2.610   -14.897 2.392   1.00 82.40 115 A 1 
+ATOM 905  C C   . ILE A 1 115 ? 3.237   -15.941 1.466   1.00 78.90 115 A 1 
+ATOM 906  O O   . ILE A 1 115 ? 3.684   -16.992 1.915   1.00 73.19 115 A 1 
+ATOM 907  C CB  . ILE A 1 115 ? 1.282   -15.403 2.989   1.00 81.51 115 A 1 
+ATOM 908  C CG1 . ILE A 1 115 ? 0.184   -15.530 1.910   1.00 76.52 115 A 1 
+ATOM 909  C CG2 . ILE A 1 115 ? 0.832   -14.475 4.132   1.00 74.44 115 A 1 
+ATOM 910  C CD1 . ILE A 1 115 ? -0.978  -16.400 2.369   1.00 70.65 115 A 1 
+ATOM 911  N N   . GLY A 1 116 ? 3.289   -15.655 0.158   1.00 79.30 116 A 1 
+ATOM 912  C CA  . GLY A 1 116 ? 3.907   -16.518 -0.830  1.00 76.00 116 A 1 
+ATOM 913  C C   . GLY A 1 116 ? 3.790   -15.918 -2.222  1.00 74.76 116 A 1 
+ATOM 914  O O   . GLY A 1 116 ? 2.768   -15.341 -2.572  1.00 69.08 116 A 1 
+ATOM 915  N N   . ALA A 1 117 ? 4.842   -16.055 -3.019  1.00 69.26 117 A 1 
+ATOM 916  C CA  . ALA A 1 117 ? 4.837   -15.492 -4.351  1.00 66.09 117 A 1 
+ATOM 917  C C   . ALA A 1 117 ? 5.851   -16.175 -5.246  1.00 67.01 117 A 1 
+ATOM 918  O O   . ALA A 1 117 ? 6.881   -16.662 -4.789  1.00 61.19 117 A 1 
+ATOM 919  C CB  . ALA A 1 117 ? 5.126   -14.001 -4.237  1.00 58.25 117 A 1 
+ATOM 920  N N   . MET A 1 118 ? 5.599   -16.138 -6.557  1.00 56.23 118 A 1 
+ATOM 921  C CA  . MET A 1 118 ? 6.613   -16.424 -7.569  1.00 55.12 118 A 1 
+ATOM 922  C C   . MET A 1 118 ? 7.440   -15.159 -7.867  1.00 57.75 118 A 1 
+ATOM 923  O O   . MET A 1 118 ? 7.702   -14.825 -9.017  1.00 53.38 118 A 1 
+ATOM 924  C CB  . MET A 1 118 ? 5.973   -17.034 -8.823  1.00 49.10 118 A 1 
+ATOM 925  C CG  . MET A 1 118 ? 5.314   -18.378 -8.533  1.00 42.95 118 A 1 
+ATOM 926  S SD  . MET A 1 118 ? 5.161   -19.475 -9.976  1.00 37.93 118 A 1 
+ATOM 927  C CE  . MET A 1 118 ? 4.052   -18.490 -11.012 1.00 34.66 118 A 1 
+ATOM 928  N N   . HIS A 1 119 ? 7.820   -14.446 -6.821  1.00 62.03 119 A 1 
+ATOM 929  C CA  . HIS A 1 119 ? 8.703   -13.294 -6.862  1.00 61.50 119 A 1 
+ATOM 930  C C   . HIS A 1 119 ? 9.657   -13.308 -5.659  1.00 64.83 119 A 1 
+ATOM 931  O O   . HIS A 1 119 ? 9.490   -14.071 -4.714  1.00 60.64 119 A 1 
+ATOM 932  C CB  . HIS A 1 119 ? 7.888   -11.993 -6.965  1.00 55.07 119 A 1 
+ATOM 933  C CG  . HIS A 1 119 ? 7.022   -11.671 -5.775  1.00 49.75 119 A 1 
+ATOM 934  N ND1 . HIS A 1 119 ? 7.431   -11.365 -4.506  1.00 45.70 119 A 1 
+ATOM 935  C CD2 . HIS A 1 119 ? 5.660   -11.535 -5.799  1.00 44.83 119 A 1 
+ATOM 936  C CE1 . HIS A 1 119 ? 6.336   -11.056 -3.778  1.00 41.42 119 A 1 
+ATOM 937  N NE2 . HIS A 1 119 ? 5.239   -11.140 -4.534  1.00 42.82 119 A 1 
+ATOM 938  N N   . TYR A 1 120 ? 10.659  -12.459 -5.705  1.00 66.93 120 A 1 
+ATOM 939  C CA  . TYR A 1 120 ? 11.789  -12.465 -4.775  1.00 67.64 120 A 1 
+ATOM 940  C C   . TYR A 1 120 ? 11.475  -11.914 -3.372  1.00 71.37 120 A 1 
+ATOM 941  O O   . TYR A 1 120 ? 12.285  -12.073 -2.468  1.00 67.63 120 A 1 
+ATOM 942  C CB  . TYR A 1 120 ? 12.926  -11.688 -5.439  1.00 60.85 120 A 1 
+ATOM 943  C CG  . TYR A 1 120 ? 12.600  -10.228 -5.666  1.00 54.36 120 A 1 
+ATOM 944  C CD1 . TYR A 1 120 ? 12.017  -9.809  -6.879  1.00 49.35 120 A 1 
+ATOM 945  C CD2 . TYR A 1 120 ? 12.824  -9.294  -4.637  1.00 48.11 120 A 1 
+ATOM 946  C CE1 . TYR A 1 120 ? 11.645  -8.467  -7.049  1.00 40.89 120 A 1 
+ATOM 947  C CE2 . TYR A 1 120 ? 12.449  -7.956  -4.804  1.00 42.37 120 A 1 
+ATOM 948  C CZ  . TYR A 1 120 ? 11.849  -7.540  -6.006  1.00 40.15 120 A 1 
+ATOM 949  O OH  . TYR A 1 120 ? 11.466  -6.261  -6.143  1.00 36.73 120 A 1 
+ATOM 950  N N   . GLN A 1 121 ? 10.333  -11.246 -3.177  1.00 70.15 121 A 1 
+ATOM 951  C CA  . GLN A 1 121 ? 10.000  -10.580 -1.921  1.00 73.08 121 A 1 
+ATOM 952  C C   . GLN A 1 121 ? 9.639   -11.597 -0.842  1.00 76.34 121 A 1 
+ATOM 953  O O   . GLN A 1 121 ? 8.657   -12.335 -0.955  1.00 75.20 121 A 1 
+ATOM 954  C CB  . GLN A 1 121 ? 8.832   -9.599  -2.137  1.00 69.41 121 A 1 
+ATOM 955  C CG  . GLN A 1 121 ? 9.170   -8.422  -3.057  1.00 65.46 121 A 1 
+ATOM 956  C CD  . GLN A 1 121 ? 7.939   -7.625  -3.490  1.00 61.80 121 A 1 
+ATOM 957  O OE1 . GLN A 1 121 ? 6.816   -8.120  -3.519  1.00 58.53 121 A 1 
+ATOM 958  N NE2 . GLN A 1 121 ? 8.092   -6.395  -3.883  1.00 54.49 121 A 1 
+ATOM 959  N N   . LYS A 1 122 ? 10.418  -11.625 0.252   1.00 79.51 122 A 1 
+ATOM 960  C CA  . LYS A 1 122 ? 10.134  -12.412 1.452   1.00 82.12 122 A 1 
+ATOM 961  C C   . LYS A 1 122 ? 9.771   -11.489 2.599   1.00 83.51 122 A 1 
+ATOM 962  O O   . LYS A 1 122 ? 10.366  -10.425 2.759   1.00 82.36 122 A 1 
+ATOM 963  C CB  . LYS A 1 122 ? 11.331  -13.285 1.829   1.00 80.20 122 A 1 
+ATOM 964  C CG  . LYS A 1 122 ? 11.583  -14.385 0.795   1.00 73.90 122 A 1 
+ATOM 965  C CD  . LYS A 1 122 ? 12.729  -15.280 1.268   1.00 71.19 122 A 1 
+ATOM 966  C CE  . LYS A 1 122 ? 12.987  -16.385 0.245   1.00 63.42 122 A 1 
+ATOM 967  N NZ  . LYS A 1 122 ? 14.099  -17.257 0.677   1.00 55.40 122 A 1 
+ATOM 968  N N   . ASN A 1 123 ? 8.803   -11.917 3.420   1.00 82.83 123 A 1 
+ATOM 969  C CA  . ASN A 1 123 ? 8.320   -11.149 4.573   1.00 83.77 123 A 1 
+ATOM 970  C C   . ASN A 1 123 ? 7.905   -9.713  4.215   1.00 85.16 123 A 1 
+ATOM 971  O O   . ASN A 1 123 ? 8.051   -8.813  5.033   1.00 83.74 123 A 1 
+ATOM 972  C CB  . ASN A 1 123 ? 9.346   -11.234 5.719   1.00 82.00 123 A 1 
+ATOM 973  C CG  . ASN A 1 123 ? 9.581   -12.662 6.170   1.00 78.04 123 A 1 
+ATOM 974  O OD1 . ASN A 1 123 ? 8.648   -13.407 6.438   1.00 73.99 123 A 1 
+ATOM 975  N ND2 . ASN A 1 123 ? 10.817  -13.079 6.277   1.00 71.12 123 A 1 
+ATOM 976  N N   . TYR A 1 124 ? 7.375   -9.505  3.000   1.00 83.82 124 A 1 
+ATOM 977  C CA  . TYR A 1 124 ? 6.879   -8.210  2.569   1.00 85.41 124 A 1 
+ATOM 978  C C   . TYR A 1 124 ? 5.590   -7.862  3.316   1.00 86.04 124 A 1 
+ATOM 979  O O   . TYR A 1 124 ? 4.633   -8.628  3.297   1.00 85.32 124 A 1 
+ATOM 980  C CB  . TYR A 1 124 ? 6.668   -8.204  1.054   1.00 84.81 124 A 1 
+ATOM 981  C CG  . TYR A 1 124 ? 6.214   -6.870  0.507   1.00 83.48 124 A 1 
+ATOM 982  C CD1 . TYR A 1 124 ? 4.833   -6.560  0.431   1.00 79.86 124 A 1 
+ATOM 983  C CD2 . TYR A 1 124 ? 7.160   -5.922  0.089   1.00 79.92 124 A 1 
+ATOM 984  C CE1 . TYR A 1 124 ? 4.415   -5.314  -0.065  1.00 76.56 124 A 1 
+ATOM 985  C CE2 . TYR A 1 124 ? 6.745   -4.673  -0.419  1.00 76.82 124 A 1 
+ATOM 986  C CZ  . TYR A 1 124 ? 5.375   -4.369  -0.493  1.00 78.03 124 A 1 
+ATOM 987  O OH  . TYR A 1 124 ? 4.977   -3.167  -0.984  1.00 76.42 124 A 1 
+ATOM 988  N N   . SER A 1 125 ? 5.559   -6.696  3.947   1.00 86.33 125 A 1 
+ATOM 989  C CA  . SER A 1 125 ? 4.380   -6.129  4.590   1.00 86.59 125 A 1 
+ATOM 990  C C   . SER A 1 125 ? 4.257   -4.663  4.203   1.00 86.71 125 A 1 
+ATOM 991  O O   . SER A 1 125 ? 5.263   -3.964  4.180   1.00 85.92 125 A 1 
+ATOM 992  C CB  . SER A 1 125 ? 4.464   -6.300  6.102   1.00 85.45 125 A 1 
+ATOM 993  O OG  . SER A 1 125 ? 3.266   -5.897  6.720   1.00 73.21 125 A 1 
+ATOM 994  N N   . SER A 1 126 ? 3.041   -4.225  3.900   1.00 86.57 126 A 1 
+ATOM 995  C CA  . SER A 1 126 ? 2.781   -2.869  3.433   1.00 86.60 126 A 1 
+ATOM 996  C C   . SER A 1 126 ? 1.482   -2.327  4.040   1.00 87.10 126 A 1 
+ATOM 997  O O   . SER A 1 126 ? 0.397   -2.644  3.540   1.00 86.95 126 A 1 
+ATOM 998  C CB  . SER A 1 126 ? 2.736   -2.846  1.902   1.00 84.59 126 A 1 
+ATOM 999  O OG  . SER A 1 126 ? 2.623   -1.526  1.407   1.00 76.14 126 A 1 
+ATOM 1000 N N   . PRO A 1 127 ? 1.554   -1.547  5.131   1.00 87.29 127 A 1 
+ATOM 1001 C CA  . PRO A 1 127 ? 0.452   -0.724  5.580   1.00 87.48 127 A 1 
+ATOM 1002 C C   . PRO A 1 127 ? 0.331   0.535   4.718   1.00 87.74 127 A 1 
+ATOM 1003 O O   . PRO A 1 127 ? 1.320   1.178   4.348   1.00 86.59 127 A 1 
+ATOM 1004 C CB  . PRO A 1 127 ? 0.744   -0.397  7.041   1.00 84.96 127 A 1 
+ATOM 1005 C CG  . PRO A 1 127 ? 2.263   -0.368  7.084   1.00 81.27 127 A 1 
+ATOM 1006 C CD  . PRO A 1 127 ? 2.667   -1.432  6.061   1.00 85.01 127 A 1 
+ATOM 1007 N N   . ARG A 1 128 ? -0.917  0.897   4.420   1.00 87.46 128 A 1 
+ATOM 1008 C CA  . ARG A 1 128 ? -1.309  2.143   3.780   1.00 87.96 128 A 1 
+ATOM 1009 C C   . ARG A 1 128 ? -2.292  2.876   4.667   1.00 87.77 128 A 1 
+ATOM 1010 O O   . ARG A 1 128 ? -3.204  2.256   5.199   1.00 86.76 128 A 1 
+ATOM 1011 C CB  . ARG A 1 128 ? -1.903  1.838   2.403   1.00 86.20 128 A 1 
+ATOM 1012 C CG  . ARG A 1 128 ? -2.287  3.120   1.654   1.00 80.53 128 A 1 
+ATOM 1013 C CD  . ARG A 1 128 ? -3.058  2.794   0.381   1.00 79.02 128 A 1 
+ATOM 1014 N NE  . ARG A 1 128 ? -2.209  2.092   -0.600  1.00 72.58 128 A 1 
+ATOM 1015 C CZ  . ARG A 1 128 ? -2.630  1.486   -1.682  1.00 67.25 128 A 1 
+ATOM 1016 N NH1 . ARG A 1 128 ? -3.891  1.411   -1.969  1.00 61.45 128 A 1 
+ATOM 1017 N NH2 . ARG A 1 128 ? -1.783  0.949   -2.502  1.00 58.95 128 A 1 
+ATOM 1018 N N   . THR A 1 129 ? -2.149  4.196   4.780   1.00 88.92 129 A 1 
+ATOM 1019 C CA  . THR A 1 129 ? -3.087  5.074   5.478   1.00 88.52 129 A 1 
+ATOM 1020 C C   . THR A 1 129 ? -3.521  6.215   4.570   1.00 88.72 129 A 1 
+ATOM 1021 O O   . THR A 1 129 ? -2.766  6.653   3.698   1.00 88.70 129 A 1 
+ATOM 1022 C CB  . THR A 1 129 ? -2.517  5.610   6.795   1.00 87.95 129 A 1 
+ATOM 1023 O OG1 . THR A 1 129 ? -1.385  6.412   6.574   1.00 84.14 129 A 1 
+ATOM 1024 C CG2 . THR A 1 129 ? -2.070  4.494   7.736   1.00 83.79 129 A 1 
+ATOM 1025 N N   . VAL A 1 130 ? -4.757  6.688   4.765   1.00 89.80 130 A 1 
+ATOM 1026 C CA  . VAL A 1 130 ? -5.359  7.763   3.976   1.00 90.18 130 A 1 
+ATOM 1027 C C   . VAL A 1 130 ? -5.812  8.871   4.921   1.00 89.96 130 A 1 
+ATOM 1028 O O   . VAL A 1 130 ? -6.466  8.618   5.920   1.00 89.30 130 A 1 
+ATOM 1029 C CB  . VAL A 1 130 ? -6.503  7.243   3.091   1.00 89.42 130 A 1 
+ATOM 1030 C CG1 . VAL A 1 130 ? -6.888  8.293   2.054   1.00 81.99 130 A 1 
+ATOM 1031 C CG2 . VAL A 1 130 ? -6.111  5.978   2.317   1.00 81.94 130 A 1 
+ATOM 1032 N N   . HIS A 1 131 ? -5.448  10.113  4.625   1.00 90.13 131 A 1 
+ATOM 1033 C CA  . HIS A 1 131 ? -5.664  11.253  5.515   1.00 88.95 131 A 1 
+ATOM 1034 C C   . HIS A 1 131 ? -6.271  12.430  4.743   1.00 88.70 131 A 1 
+ATOM 1035 O O   . HIS A 1 131 ? -5.835  12.700  3.623   1.00 88.35 131 A 1 
+ATOM 1036 C CB  . HIS A 1 131 ? -4.336  11.673  6.152   1.00 88.71 131 A 1 
+ATOM 1037 C CG  . HIS A 1 131 ? -3.638  10.544  6.865   1.00 88.04 131 A 1 
+ATOM 1038 N ND1 . HIS A 1 131 ? -3.980  10.033  8.106   1.00 81.83 131 A 1 
+ATOM 1039 C CD2 . HIS A 1 131 ? -2.592  9.810   6.376   1.00 81.51 131 A 1 
+ATOM 1040 C CE1 . HIS A 1 131 ? -3.162  9.000   8.344   1.00 82.79 131 A 1 
+ATOM 1041 N NE2 . HIS A 1 131 ? -2.309  8.838   7.325   1.00 83.30 131 A 1 
+ATOM 1042 N N   . PRO A 1 132 ? -7.235  13.165  5.329   1.00 90.02 132 A 1 
+ATOM 1043 C CA  . PRO A 1 132 ? -7.713  14.397  4.730   1.00 88.86 132 A 1 
+ATOM 1044 C C   . PRO A 1 132 ? -6.581  15.425  4.675   1.00 87.63 132 A 1 
+ATOM 1045 O O   . PRO A 1 132 ? -5.724  15.487  5.551   1.00 86.13 132 A 1 
+ATOM 1046 C CB  . PRO A 1 132 ? -8.874  14.862  5.614   1.00 88.28 132 A 1 
+ATOM 1047 C CG  . PRO A 1 132 ? -8.515  14.294  6.991   1.00 87.27 132 A 1 
+ATOM 1048 C CD  . PRO A 1 132 ? -7.814  12.980  6.655   1.00 89.67 132 A 1 
+ATOM 1049 N N   . ASN A 1 133 ? -6.592  16.254  3.638   1.00 88.25 133 A 1 
+ATOM 1050 C CA  . ASN A 1 133 ? -5.647  17.344  3.470   1.00 85.69 133 A 1 
+ATOM 1051 C C   . ASN A 1 133 ? -6.356  18.541  2.821   1.00 85.36 133 A 1 
+ATOM 1052 O O   . ASN A 1 133 ? -7.240  18.363  1.993   1.00 82.44 133 A 1 
+ATOM 1053 C CB  . ASN A 1 133 ? -4.449  16.842  2.641   1.00 80.99 133 A 1 
+ATOM 1054 C CG  . ASN A 1 133 ? -3.349  17.883  2.576   1.00 75.49 133 A 1 
+ATOM 1055 O OD1 . ASN A 1 133 ? -3.158  18.566  1.584   1.00 65.62 133 A 1 
+ATOM 1056 N ND2 . ASN A 1 133 ? -2.600  18.047  3.636   1.00 67.62 133 A 1 
+ATOM 1057 N N   . ILE A 1 134 ? -5.957  19.758  3.174   1.00 83.44 134 A 1 
+ATOM 1058 C CA  . ILE A 1 134 ? -6.478  20.974  2.548   1.00 81.19 134 A 1 
+ATOM 1059 C C   . ILE A 1 134 ? -5.351  21.632  1.762   1.00 78.94 134 A 1 
+ATOM 1060 O O   . ILE A 1 134 ? -4.373  22.100  2.331   1.00 75.36 134 A 1 
+ATOM 1061 C CB  . ILE A 1 134 ? -7.127  21.920  3.583   1.00 80.08 134 A 1 
+ATOM 1062 C CG1 . ILE A 1 134 ? -8.305  21.218  4.296   1.00 76.14 134 A 1 
+ATOM 1063 C CG2 . ILE A 1 134 ? -7.605  23.209  2.876   1.00 75.94 134 A 1 
+ATOM 1064 C CD1 . ILE A 1 134 ? -8.963  22.053  5.404   1.00 70.09 134 A 1 
+ATOM 1065 N N   . ASN A 1 135 ? -5.517  21.702  0.443   1.00 76.23 135 A 1 
+ATOM 1066 C CA  . ASN A 1 135 ? -4.576  22.380  -0.441  1.00 74.27 135 A 1 
+ATOM 1067 C C   . ASN A 1 135 ? -5.259  23.577  -1.101  1.00 74.75 135 A 1 
+ATOM 1068 O O   . ASN A 1 135 ? -6.210  23.420  -1.859  1.00 72.01 135 A 1 
+ATOM 1069 C CB  . ASN A 1 135 ? -4.034  21.368  -1.466  1.00 70.51 135 A 1 
+ATOM 1070 C CG  . ASN A 1 135 ? -2.948  20.479  -0.887  1.00 64.34 135 A 1 
+ATOM 1071 O OD1 . ASN A 1 135 ? -2.072  20.922  -0.163  1.00 61.41 135 A 1 
+ATOM 1072 N ND2 . ASN A 1 135 ? -2.926  19.218  -1.225  1.00 59.00 135 A 1 
+ATOM 1073 N N   . ASN A 1 136 ? -4.762  24.794  -0.828  1.00 76.06 136 A 1 
+ATOM 1074 C CA  . ASN A 1 136 ? -5.289  26.041  -1.384  1.00 77.26 136 A 1 
+ATOM 1075 C C   . ASN A 1 136 ? -6.811  26.223  -1.190  1.00 79.36 136 A 1 
+ATOM 1076 O O   . ASN A 1 136 ? -7.502  26.695  -2.084  1.00 77.13 136 A 1 
+ATOM 1077 C CB  . ASN A 1 136 ? -4.842  26.178  -2.853  1.00 74.72 136 A 1 
+ATOM 1078 C CG  . ASN A 1 136 ? -3.339  26.180  -3.027  1.00 70.04 136 A 1 
+ATOM 1079 O OD1 . ASN A 1 136 ? -2.576  26.574  -2.162  1.00 67.05 136 A 1 
+ATOM 1080 N ND2 . ASN A 1 136 ? -2.852  25.737  -4.157  1.00 65.47 136 A 1 
+ATOM 1081 N N   . GLY A 1 137 ? -7.331  25.820  -0.030  1.00 81.03 137 A 1 
+ATOM 1082 C CA  . GLY A 1 137 ? -8.758  25.902  0.296   1.00 82.17 137 A 1 
+ATOM 1083 C C   . GLY A 1 137 ? -9.634  24.820  -0.339  1.00 83.05 137 A 1 
+ATOM 1084 O O   . GLY A 1 137 ? -10.835 24.807  -0.094  1.00 80.61 137 A 1 
+ATOM 1085 N N   . MET A 1 138 ? -9.077  23.907  -1.112  1.00 82.31 138 A 1 
+ATOM 1086 C CA  . MET A 1 138 ? -9.790  22.763  -1.679  1.00 81.52 138 A 1 
+ATOM 1087 C C   . MET A 1 138 ? -9.503  21.490  -0.886  1.00 82.46 138 A 1 
+ATOM 1088 O O   . MET A 1 138 ? -8.371  21.268  -0.441  1.00 81.20 138 A 1 
+ATOM 1089 C CB  . MET A 1 138 ? -9.429  22.569  -3.156  1.00 78.55 138 A 1 
+ATOM 1090 C CG  . MET A 1 138 ? -9.826  23.776  -4.012  1.00 71.34 138 A 1 
+ATOM 1091 S SD  . MET A 1 138 ? -9.603  23.541  -5.804  1.00 65.73 138 A 1 
+ATOM 1092 C CE  . MET A 1 138 ? -7.808  23.326  -5.895  1.00 57.59 138 A 1 
+ATOM 1093 N N   . ALA A 1 139 ? -10.525 20.650  -0.738  1.00 81.90 139 A 1 
+ATOM 1094 C CA  . ALA A 1 139 ? -10.381 19.328  -0.159  1.00 81.54 139 A 1 
+ATOM 1095 C C   . ALA A 1 139 ? -9.428  18.476  -1.012  1.00 82.89 139 A 1 
+ATOM 1096 O O   . ALA A 1 139 ? -9.573  18.372  -2.228  1.00 81.66 139 A 1 
+ATOM 1097 C CB  . ALA A 1 139 ? -11.761 18.683  -0.015  1.00 79.18 139 A 1 
+ATOM 1098 N N   . GLY A 1 140 ? -8.460  17.873  -0.348  1.00 85.36 140 A 1 
+ATOM 1099 C CA  . GLY A 1 140 ? -7.525  16.938  -0.921  1.00 86.05 140 A 1 
+ATOM 1100 C C   . GLY A 1 140 ? -7.304  15.753  0.011   1.00 87.99 140 A 1 
+ATOM 1101 O O   . GLY A 1 140 ? -7.838  15.703  1.123   1.00 87.56 140 A 1 
+ATOM 1102 N N   . THR A 1 141 ? -6.514  14.818  -0.439  1.00 85.91 141 A 1 
+ATOM 1103 C CA  . THR A 1 141 ? -6.206  13.606  0.313   1.00 86.51 141 A 1 
+ATOM 1104 C C   . THR A 1 141 ? -4.721  13.295  0.245   1.00 86.17 141 A 1 
+ATOM 1105 O O   . THR A 1 141 ? -4.100  13.397  -0.810  1.00 85.33 141 A 1 
+ATOM 1106 C CB  . THR A 1 141 ? -7.022  12.419  -0.213  1.00 87.23 141 A 1 
+ATOM 1107 O OG1 . THR A 1 141 ? -8.380  12.757  -0.221  1.00 82.97 141 A 1 
+ATOM 1108 C CG2 . THR A 1 141 ? -6.853  11.178  0.641   1.00 83.00 141 A 1 
+ATOM 1109 N N   . MET A 1 142 ? -4.151  12.897  1.366   1.00 86.39 142 A 1 
+ATOM 1110 C CA  . MET A 1 142 ? -2.793  12.391  1.476   1.00 86.91 142 A 1 
+ATOM 1111 C C   . MET A 1 142 ? -2.832  10.879  1.702   1.00 87.63 142 A 1 
+ATOM 1112 O O   . MET A 1 142 ? -3.451  10.412  2.657   1.00 87.59 142 A 1 
+ATOM 1113 C CB  . MET A 1 142 ? -2.075  13.130  2.605   1.00 85.81 142 A 1 
+ATOM 1114 C CG  . MET A 1 142 ? -0.650  12.625  2.823   1.00 82.79 142 A 1 
+ATOM 1115 S SD  . MET A 1 142 ? 0.270   13.544  4.077   1.00 82.10 142 A 1 
+ATOM 1116 C CE  . MET A 1 142 ? -0.699  13.171  5.562   1.00 73.34 142 A 1 
+ATOM 1117 N N   . VAL A 1 143 ? -2.161  10.125  0.859   1.00 85.97 143 A 1 
+ATOM 1118 C CA  . VAL A 1 143 ? -1.964  8.679   1.011   1.00 86.12 143 A 1 
+ATOM 1119 C C   . VAL A 1 143 ? -0.515  8.430   1.405   1.00 85.69 143 A 1 
+ATOM 1120 O O   . VAL A 1 143 ? 0.402   8.931   0.750   1.00 85.05 143 A 1 
+ATOM 1121 C CB  . VAL A 1 143 ? -2.339  7.909   -0.268  1.00 86.37 143 A 1 
+ATOM 1122 C CG1 . VAL A 1 143 ? -2.207  6.392   -0.057  1.00 83.43 143 A 1 
+ATOM 1123 C CG2 . VAL A 1 143 ? -3.781  8.202   -0.700  1.00 83.05 143 A 1 
+ATOM 1124 N N   . ILE A 1 144 ? -0.321  7.651   2.456   1.00 86.05 144 A 1 
+ATOM 1125 C CA  . ILE A 1 144 ? 0.988   7.181   2.909   1.00 85.92 144 A 1 
+ATOM 1126 C C   . ILE A 1 144 ? 1.009   5.668   2.759   1.00 85.97 144 A 1 
+ATOM 1127 O O   . ILE A 1 144 ? 0.152   4.974   3.287   1.00 85.79 144 A 1 
+ATOM 1128 C CB  . ILE A 1 144 ? 1.276   7.605   4.362   1.00 85.45 144 A 1 
+ATOM 1129 C CG1 . ILE A 1 144 ? 1.122   9.132   4.541   1.00 83.53 144 A 1 
+ATOM 1130 C CG2 . ILE A 1 144 ? 2.694   7.136   4.762   1.00 83.13 144 A 1 
+ATOM 1131 C CD1 . ILE A 1 144 ? 1.328   9.622   5.983   1.00 79.86 144 A 1 
+ATOM 1132 N N   . GLU A 1 145 ? 1.993   5.143   2.042   1.00 85.37 145 A 1 
+ATOM 1133 C CA  . GLU A 1 145 ? 2.236   3.707   1.934   1.00 85.20 145 A 1 
+ATOM 1134 C C   . GLU A 1 145 ? 3.674   3.421   2.313   1.00 83.93 145 A 1 
+ATOM 1135 O O   . GLU A 1 145 ? 4.614   3.990   1.741   1.00 82.30 145 A 1 
+ATOM 1136 C CB  . GLU A 1 145 ? 1.858   3.204   0.529   1.00 84.84 145 A 1 
+ATOM 1137 C CG  . GLU A 1 145 ? 1.908   1.671   0.404   1.00 82.59 145 A 1 
+ATOM 1138 C CD  . GLU A 1 145 ? 1.241   1.137   -0.887  1.00 82.84 145 A 1 
+ATOM 1139 O OE1 . GLU A 1 145 ? 1.229   -0.105  -1.108  1.00 73.85 145 A 1 
+ATOM 1140 O OE2 . GLU A 1 145 ? 0.628   1.915   -1.639  1.00 75.50 145 A 1 
+ATOM 1141 N N   . SER A 1 146 ? 3.862   2.568   3.310   1.00 83.65 146 A 1 
+ATOM 1142 C CA  . SER A 1 146 ? 5.176   2.106   3.719   1.00 83.09 146 A 1 
+ATOM 1143 C C   . SER A 1 146 ? 5.324   0.611   3.452   1.00 83.01 146 A 1 
+ATOM 1144 O O   . SER A 1 146 ? 4.352   -0.076  3.175   1.00 82.95 146 A 1 
+ATOM 1145 C CB  . SER A 1 146 ? 5.456   2.462   5.184   1.00 81.53 146 A 1 
+ATOM 1146 O OG  . SER A 1 146 ? 4.521   1.855   6.053   1.00 78.12 146 A 1 
+ATOM 1147 N N   . PHE A 1 147 ? 6.540   0.116   3.512   1.00 82.75 147 A 1 
+ATOM 1148 C CA  . PHE A 1 147 ? 6.788   -1.316  3.441   1.00 82.83 147 A 1 
+ATOM 1149 C C   . PHE A 1 147 ? 7.990   -1.725  4.277   1.00 83.04 147 A 1 
+ATOM 1150 O O   . PHE A 1 147 ? 8.890   -0.922  4.552   1.00 82.52 147 A 1 
+ATOM 1151 C CB  . PHE A 1 147 ? 6.945   -1.761  1.980   1.00 81.74 147 A 1 
+ATOM 1152 C CG  . PHE A 1 147 ? 8.187   -1.240  1.291   1.00 80.66 147 A 1 
+ATOM 1153 C CD1 . PHE A 1 147 ? 8.165   0.006   0.637   1.00 77.17 147 A 1 
+ATOM 1154 C CD2 . PHE A 1 147 ? 9.365   -2.008  1.282   1.00 77.00 147 A 1 
+ATOM 1155 C CE1 . PHE A 1 147 ? 9.309   0.477   -0.021  1.00 73.61 147 A 1 
+ATOM 1156 C CE2 . PHE A 1 147 ? 10.506  -1.534  0.620   1.00 73.63 147 A 1 
+ATOM 1157 C CZ  . PHE A 1 147 ? 10.484  -0.295  -0.037  1.00 76.58 147 A 1 
+ATOM 1158 N N   . VAL A 1 148 ? 8.016   -3.000  4.631   1.00 84.11 148 A 1 
+ATOM 1159 C CA  . VAL A 1 148 ? 9.178   -3.718  5.146   1.00 84.68 148 A 1 
+ATOM 1160 C C   . VAL A 1 148 ? 9.342   -5.005  4.347   1.00 84.87 148 A 1 
+ATOM 1161 O O   . VAL A 1 148 ? 8.353   -5.660  4.016   1.00 84.84 148 A 1 
+ATOM 1162 C CB  . VAL A 1 148 ? 9.058   -3.964  6.663   1.00 83.48 148 A 1 
+ATOM 1163 C CG1 . VAL A 1 148 ? 7.841   -4.791  7.058   1.00 73.44 148 A 1 
+ATOM 1164 C CG2 . VAL A 1 148 ? 10.308  -4.639  7.228   1.00 74.00 148 A 1 
+ATOM 1165 N N   . VAL A 1 149 ? 10.579  -5.366  4.007   1.00 85.37 149 A 1 
+ATOM 1166 C CA  . VAL A 1 149 ? 10.883  -6.567  3.209   1.00 85.49 149 A 1 
+ATOM 1167 C C   . VAL A 1 149 ? 12.280  -7.104  3.530   1.00 85.95 149 A 1 
+ATOM 1168 O O   . VAL A 1 149 ? 13.182  -6.351  3.900   1.00 85.79 149 A 1 
+ATOM 1169 C CB  . VAL A 1 149 ? 10.690  -6.262  1.711   1.00 83.85 149 A 1 
+ATOM 1170 C CG1 . VAL A 1 149 ? 11.674  -5.228  1.162   1.00 78.13 149 A 1 
+ATOM 1171 C CG2 . VAL A 1 149 ? 10.756  -7.519  0.839   1.00 78.11 149 A 1 
+ATOM 1172 N N   . ASP A 1 150 ? 12.447  -8.408  3.383   1.00 86.00 150 A 1 
+ATOM 1173 C CA  . ASP A 1 150 ? 13.761  -9.040  3.386   1.00 85.89 150 A 1 
+ATOM 1174 C C   . ASP A 1 150 ? 14.388  -8.915  1.985   1.00 85.74 150 A 1 
+ATOM 1175 O O   . ASP A 1 150 ? 13.773  -9.379  1.013   1.00 84.91 150 A 1 
+ATOM 1176 C CB  . ASP A 1 150 ? 13.672  -10.528 3.762   1.00 85.14 150 A 1 
+ATOM 1177 C CG  . ASP A 1 150 ? 13.192  -10.837 5.182   1.00 83.93 150 A 1 
+ATOM 1178 O OD1 . ASP A 1 150 ? 12.898  -9.922  5.974   1.00 81.67 150 A 1 
+ATOM 1179 O OD2 . ASP A 1 150 ? 13.069  -12.039 5.494   1.00 81.55 150 A 1 
+ATOM 1180 N N   . PRO A 1 151 ? 15.593  -8.339  1.831   1.00 84.14 151 A 1 
+ATOM 1181 C CA  . PRO A 1 151 ? 16.269  -8.305  0.546   1.00 83.27 151 A 1 
+ATOM 1182 C C   . PRO A 1 151 ? 16.574  -9.730  0.066   1.00 83.56 151 A 1 
+ATOM 1183 O O   . PRO A 1 151 ? 17.022  -10.567 0.859   1.00 82.05 151 A 1 
+ATOM 1184 C CB  . PRO A 1 151 ? 17.538  -7.468  0.745   1.00 80.87 151 A 1 
+ATOM 1185 C CG  . PRO A 1 151 ? 17.833  -7.640  2.240   1.00 77.32 151 A 1 
+ATOM 1186 C CD  . PRO A 1 151 ? 16.447  -7.784  2.864   1.00 80.42 151 A 1 
+ATOM 1187 N N   . PRO A 1 152 ? 16.347  -10.050 -1.220  1.00 83.13 152 A 1 
+ATOM 1188 C CA  . PRO A 1 152 ? 16.678  -11.351 -1.761  1.00 81.84 152 A 1 
+ATOM 1189 C C   . PRO A 1 152 ? 18.195  -11.567 -1.799  1.00 83.26 152 A 1 
+ATOM 1190 O O   . PRO A 1 152 ? 18.991  -10.629 -1.859  1.00 82.28 152 A 1 
+ATOM 1191 C CB  . PRO A 1 152 ? 16.057  -11.392 -3.157  1.00 78.99 152 A 1 
+ATOM 1192 C CG  . PRO A 1 152 ? 16.057  -9.928  -3.569  1.00 76.07 152 A 1 
+ATOM 1193 C CD  . PRO A 1 152 ? 15.835  -9.179  -2.254  1.00 78.71 152 A 1 
+ATOM 1194 N N   . GLN A 1 153 ? 18.597  -12.834 -1.787  1.00 83.73 153 A 1 
+ATOM 1195 C CA  . GLN A 1 153 ? 20.006  -13.199 -1.861  1.00 83.60 153 A 1 
+ATOM 1196 C C   . GLN A 1 153 ? 20.627  -12.692 -3.170  1.00 84.25 153 A 1 
+ATOM 1197 O O   . GLN A 1 153 ? 20.092  -12.953 -4.245  1.00 82.08 153 A 1 
+ATOM 1198 C CB  . GLN A 1 153 ? 20.132  -14.721 -1.722  1.00 81.27 153 A 1 
+ATOM 1199 C CG  . GLN A 1 153 ? 21.603  -15.170 -1.640  1.00 72.09 153 A 1 
+ATOM 1200 C CD  . GLN A 1 153 ? 21.752  -16.682 -1.452  1.00 66.76 153 A 1 
+ATOM 1201 O OE1 . GLN A 1 153 ? 20.804  -17.446 -1.435  1.00 61.61 153 A 1 
+ATOM 1202 N NE2 . GLN A 1 153 ? 22.966  -17.169 -1.298  1.00 57.29 153 A 1 
+ATOM 1203 N N   . GLY A 1 154 ? 21.767  -12.030 -3.065  1.00 82.77 154 A 1 
+ATOM 1204 C CA  . GLY A 1 154 ? 22.489  -11.479 -4.210  1.00 84.05 154 A 1 
+ATOM 1205 C C   . GLY A 1 154 ? 22.155  -10.028 -4.547  1.00 85.75 154 A 1 
+ATOM 1206 O O   . GLY A 1 154 ? 22.880  -9.434  -5.336  1.00 83.47 154 A 1 
+ATOM 1207 N N   . ASN A 1 155 ? 21.124  -9.451  -3.927  1.00 82.34 155 A 1 
+ATOM 1208 C CA  . ASN A 1 155 ? 20.769  -8.046  -4.112  1.00 82.66 155 A 1 
+ATOM 1209 C C   . ASN A 1 155 ? 21.184  -7.205  -2.900  1.00 82.96 155 A 1 
+ATOM 1210 O O   . ASN A 1 155 ? 21.126  -7.655  -1.759  1.00 81.90 155 A 1 
+ATOM 1211 C CB  . ASN A 1 155 ? 19.265  -7.899  -4.380  1.00 80.83 155 A 1 
+ATOM 1212 C CG  . ASN A 1 155 ? 18.802  -8.479  -5.703  1.00 77.08 155 A 1 
+ATOM 1213 O OD1 . ASN A 1 155 ? 19.421  -9.312  -6.343  1.00 69.66 155 A 1 
+ATOM 1214 N ND2 . ASN A 1 155 ? 17.640  -8.083  -6.164  1.00 69.82 155 A 1 
+ATOM 1215 N N   . THR A 1 156 ? 21.549  -5.966  -3.161  1.00 80.33 156 A 1 
+ATOM 1216 C CA  . THR A 1 156 ? 21.774  -4.968  -2.117  1.00 80.22 156 A 1 
+ATOM 1217 C C   . THR A 1 156 ? 20.444  -4.441  -1.565  1.00 79.86 156 A 1 
+ATOM 1218 O O   . THR A 1 156 ? 19.394  -4.520  -2.204  1.00 79.25 156 A 1 
+ATOM 1219 C CB  . THR A 1 156 ? 22.639  -3.806  -2.633  1.00 80.51 156 A 1 
+ATOM 1220 O OG1 . THR A 1 156 ? 21.943  -3.099  -3.621  1.00 79.51 156 A 1 
+ATOM 1221 C CG2 . THR A 1 156 ? 23.976  -4.265  -3.210  1.00 78.44 156 A 1 
+ATOM 1222 N N   . LYS A 1 157 ? 20.479  -3.864  -0.360  1.00 79.46 157 A 1 
+ATOM 1223 C CA  . LYS A 1 157 ? 19.302  -3.211  0.226   1.00 78.32 157 A 1 
+ATOM 1224 C C   . LYS A 1 157 ? 18.805  -2.055  -0.643  1.00 78.95 157 A 1 
+ATOM 1225 O O   . LYS A 1 157 ? 17.602  -1.901  -0.803  1.00 77.45 157 A 1 
+ATOM 1226 C CB  . LYS A 1 157 ? 19.603  -2.704  1.646   1.00 76.27 157 A 1 
+ATOM 1227 C CG  . LYS A 1 157 ? 19.798  -3.851  2.654   1.00 73.86 157 A 1 
+ATOM 1228 C CD  . LYS A 1 157 ? 19.893  -3.285  4.079   1.00 70.92 157 A 1 
+ATOM 1229 C CE  . LYS A 1 157 ? 20.031  -4.427  5.077   1.00 67.60 157 A 1 
+ATOM 1230 N NZ  . LYS A 1 157 ? 19.943  -3.952  6.483   1.00 61.24 157 A 1 
+ATOM 1231 N N   . ASP A 1 158 ? 19.712  -1.285  -1.240  1.00 76.41 158 A 1 
+ATOM 1232 C CA  . ASP A 1 158 ? 19.379  -0.116  -2.048  1.00 77.35 158 A 1 
+ATOM 1233 C C   . ASP A 1 158 ? 18.679  -0.499  -3.358  1.00 77.44 158 A 1 
+ATOM 1234 O O   . ASP A 1 158 ? 17.666  0.104   -3.700  1.00 75.93 158 A 1 
+ATOM 1235 C CB  . ASP A 1 158 ? 20.648  0.696   -2.335  1.00 75.86 158 A 1 
+ATOM 1236 C CG  . ASP A 1 158 ? 21.264  1.302   -1.067  1.00 71.33 158 A 1 
+ATOM 1237 O OD1 . ASP A 1 158 ? 20.533  1.423   -0.051  1.00 67.55 158 A 1 
+ATOM 1238 O OD2 . ASP A 1 158 ? 22.472  1.599   -1.114  1.00 66.77 158 A 1 
+ATOM 1239 N N   . GLU A 1 159 ? 19.144  -1.559  -4.036  1.00 78.35 159 A 1 
+ATOM 1240 C CA  . GLU A 1 159 ? 18.476  -2.079  -5.243  1.00 79.67 159 A 1 
+ATOM 1241 C C   . GLU A 1 159 ? 17.043  -2.530  -4.940  1.00 78.80 159 A 1 
+ATOM 1242 O O   . GLU A 1 159 ? 16.117  -2.187  -5.675  1.00 77.64 159 A 1 
+ATOM 1243 C CB  . GLU A 1 159 ? 19.263  -3.276  -5.791  1.00 79.61 159 A 1 
+ATOM 1244 C CG  . GLU A 1 159 ? 20.559  -2.858  -6.493  1.00 77.21 159 A 1 
+ATOM 1245 C CD  . GLU A 1 159 ? 21.517  -4.049  -6.706  1.00 76.82 159 A 1 
+ATOM 1246 O OE1 . GLU A 1 159 ? 22.263  -4.037  -7.699  1.00 70.87 159 A 1 
+ATOM 1247 O OE2 . GLU A 1 159 ? 21.526  -4.952  -5.827  1.00 72.79 159 A 1 
+ATOM 1248 N N   . CYS A 1 160 ? 16.843  -3.246  -3.837  1.00 77.99 160 A 1 
+ATOM 1249 C CA  . CYS A 1 160 ? 15.520  -3.709  -3.424  1.00 75.95 160 A 1 
+ATOM 1250 C C   . CYS A 1 160 ? 14.615  -2.528  -3.043  1.00 76.28 160 A 1 
+ATOM 1251 O O   . CYS A 1 160 ? 13.476  -2.451  -3.505  1.00 74.87 160 A 1 
+ATOM 1252 C CB  . CYS A 1 160 ? 15.665  -4.675  -2.247  1.00 73.15 160 A 1 
+ATOM 1253 S SG  . CYS A 1 160 ? 16.661  -6.093  -2.721  1.00 64.66 160 A 1 
+ATOM 1254 N N   . CYS A 1 161 ? 15.123  -1.588  -2.248  1.00 74.19 161 A 1 
+ATOM 1255 C CA  . CYS A 1 161 ? 14.385  -0.401  -1.838  1.00 74.87 161 A 1 
+ATOM 1256 C C   . CYS A 1 161 ? 13.969  0.444   -3.045  1.00 76.52 161 A 1 
+ATOM 1257 O O   . CYS A 1 161 ? 12.829  0.896   -3.121  1.00 75.83 161 A 1 
+ATOM 1258 C CB  . CYS A 1 161 ? 15.256  0.402   -0.869  1.00 71.37 161 A 1 
+ATOM 1259 S SG  . CYS A 1 161 ? 14.302  1.763   -0.150  1.00 61.38 161 A 1 
+ATOM 1260 N N   . TYR A 1 162 ? 14.869  0.621   -4.019  1.00 74.06 162 A 1 
+ATOM 1261 C CA  . TYR A 1 162 ? 14.565  1.349   -5.243  1.00 76.33 162 A 1 
+ATOM 1262 C C   . TYR A 1 162 ? 13.457  0.684   -6.060  1.00 76.99 162 A 1 
+ATOM 1263 O O   . TYR A 1 162 ? 12.517  1.362   -6.490  1.00 75.93 162 A 1 
+ATOM 1264 C CB  . TYR A 1 162 ? 15.849  1.493   -6.074  1.00 75.31 162 A 1 
+ATOM 1265 C CG  . TYR A 1 162 ? 15.633  2.287   -7.349  1.00 69.31 162 A 1 
+ATOM 1266 C CD1 . TYR A 1 162 ? 15.336  1.625   -8.551  1.00 64.84 162 A 1 
+ATOM 1267 C CD2 . TYR A 1 162 ? 15.674  3.692   -7.310  1.00 63.18 162 A 1 
+ATOM 1268 C CE1 . TYR A 1 162 ? 15.099  2.365   -9.720  1.00 58.29 162 A 1 
+ATOM 1269 C CE2 . TYR A 1 162 ? 15.432  4.436   -8.471  1.00 57.73 162 A 1 
+ATOM 1270 C CZ  . TYR A 1 162 ? 15.144  3.778   -9.683  1.00 57.60 162 A 1 
+ATOM 1271 O OH  . TYR A 1 162 ? 14.909  4.491   -10.818 1.00 56.08 162 A 1 
+ATOM 1272 N N   . PHE A 1 163 ? 13.533  -0.640  -6.243  1.00 74.27 163 A 1 
+ATOM 1273 C CA  . PHE A 1 163 ? 12.532  -1.397  -6.983  1.00 75.78 163 A 1 
+ATOM 1274 C C   . PHE A 1 163 ? 11.152  -1.344  -6.306  1.00 76.33 163 A 1 
+ATOM 1275 O O   . PHE A 1 163 ? 10.170  -0.963  -6.944  1.00 75.23 163 A 1 
+ATOM 1276 C CB  . PHE A 1 163 ? 13.014  -2.839  -7.149  1.00 74.56 163 A 1 
+ATOM 1277 C CG  . PHE A 1 163 ? 12.050  -3.700  -7.946  1.00 71.94 163 A 1 
+ATOM 1278 C CD1 . PHE A 1 163 ? 11.041  -4.427  -7.291  1.00 68.62 163 A 1 
+ATOM 1279 C CD2 . PHE A 1 163 ? 12.149  -3.759  -9.344  1.00 67.83 163 A 1 
+ATOM 1280 C CE1 . PHE A 1 163 ? 10.137  -5.199  -8.032  1.00 63.65 163 A 1 
+ATOM 1281 C CE2 . PHE A 1 163 ? 11.247  -4.535  -10.088 1.00 63.74 163 A 1 
+ATOM 1282 C CZ  . PHE A 1 163 ? 10.237  -5.264  -9.429  1.00 63.92 163 A 1 
+ATOM 1283 N N   . ASP A 1 164 ? 11.069  -1.643  -5.008  1.00 72.78 164 A 1 
+ATOM 1284 C CA  . ASP A 1 164 ? 9.806   -1.645  -4.266  1.00 74.40 164 A 1 
+ATOM 1285 C C   . ASP A 1 164 ? 9.194   -0.240  -4.198  1.00 73.55 164 A 1 
+ATOM 1286 O O   . ASP A 1 164 ? 7.994   -0.058  -4.425  1.00 73.78 164 A 1 
+ATOM 1287 C CB  . ASP A 1 164 ? 10.026  -2.224  -2.860  1.00 72.84 164 A 1 
+ATOM 1288 C CG  . ASP A 1 164 ? 10.327  -3.724  -2.856  1.00 68.98 164 A 1 
+ATOM 1289 O OD1 . ASP A 1 164 ? 9.846   -4.436  -3.770  1.00 66.06 164 A 1 
+ATOM 1290 O OD2 . ASP A 1 164 ? 10.989  -4.192  -1.910  1.00 66.52 164 A 1 
+ATOM 1291 N N   . ALA A 1 165 ? 10.009  0.790   -3.984  1.00 76.15 165 A 1 
+ATOM 1292 C CA  . ALA A 1 165 ? 9.557   2.176   -4.019  1.00 77.05 165 A 1 
+ATOM 1293 C C   . ALA A 1 165 ? 9.049   2.587   -5.405  1.00 78.14 165 A 1 
+ATOM 1294 O O   . ALA A 1 165 ? 8.075   3.335   -5.499  1.00 77.50 165 A 1 
+ATOM 1295 C CB  . ALA A 1 165 ? 10.691  3.092   -3.543  1.00 74.40 165 A 1 
+ATOM 1296 N N   . ALA A 1 166 ? 9.658   2.108   -6.490  1.00 76.97 166 A 1 
+ATOM 1297 C CA  . ALA A 1 166 ? 9.180   2.370   -7.849  1.00 77.54 166 A 1 
+ATOM 1298 C C   . ALA A 1 166 ? 7.790   1.755   -8.094  1.00 77.98 166 A 1 
+ATOM 1299 O O   . ALA A 1 166 ? 6.902   2.449   -8.591  1.00 77.35 166 A 1 
+ATOM 1300 C CB  . ALA A 1 166 ? 10.217  1.875   -8.862  1.00 76.26 166 A 1 
+ATOM 1301 N N   . LEU A 1 167 ? 7.560   0.516   -7.653  1.00 77.71 167 A 1 
+ATOM 1302 C CA  . LEU A 1 167 ? 6.246   -0.138  -7.746  1.00 77.31 167 A 1 
+ATOM 1303 C C   . LEU A 1 167 ? 5.180   0.627   -6.953  1.00 75.11 167 A 1 
+ATOM 1304 O O   . LEU A 1 167 ? 4.104   0.911   -7.483  1.00 75.61 167 A 1 
+ATOM 1305 C CB  . LEU A 1 167 ? 6.338   -1.586  -7.241  1.00 76.46 167 A 1 
+ATOM 1306 C CG  . LEU A 1 167 ? 7.131   -2.557  -8.129  1.00 70.75 167 A 1 
+ATOM 1307 C CD1 . LEU A 1 167 ? 7.127   -3.938  -7.469  1.00 67.73 167 A 1 
+ATOM 1308 C CD2 . LEU A 1 167 ? 6.521   -2.701  -9.525  1.00 68.08 167 A 1 
+ATOM 1309 N N   . ILE A 1 168 ? 5.472   1.023   -5.713  1.00 76.09 168 A 1 
+ATOM 1310 C CA  . ILE A 1 168 ? 4.535   1.786   -4.892  1.00 76.15 168 A 1 
+ATOM 1311 C C   . ILE A 1 168 ? 4.251   3.155   -5.511  1.00 75.80 168 A 1 
+ATOM 1312 O O   . ILE A 1 168 ? 3.089   3.563   -5.572  1.00 75.12 168 A 1 
+ATOM 1313 C CB  . ILE A 1 168 ? 5.033   1.892   -3.439  1.00 75.63 168 A 1 
+ATOM 1314 C CG1 . ILE A 1 168 ? 5.002   0.496   -2.774  1.00 71.75 168 A 1 
+ATOM 1315 C CG2 . ILE A 1 168 ? 4.157   2.871   -2.637  1.00 70.19 168 A 1 
+ATOM 1316 C CD1 . ILE A 1 168 ? 5.697   0.449   -1.418  1.00 65.64 168 A 1 
+ATOM 1317 N N   . ARG A 1 169 ? 5.251   3.865   -6.040  1.00 75.91 169 A 1 
+ATOM 1318 C CA  . ARG A 1 169 ? 5.037   5.144   -6.745  1.00 74.97 169 A 1 
+ATOM 1319 C C   . ARG A 1 169 ? 4.078   4.998   -7.922  1.00 73.94 169 A 1 
+ATOM 1320 O O   . ARG A 1 169 ? 3.231   5.868   -8.110  1.00 74.12 169 A 1 
+ATOM 1321 C CB  . ARG A 1 169 ? 6.372   5.719   -7.243  1.00 75.11 169 A 1 
+ATOM 1322 C CG  . ARG A 1 169 ? 7.183   6.373   -6.116  1.00 69.01 169 A 1 
+ATOM 1323 C CD  . ARG A 1 169 ? 8.569   6.768   -6.643  1.00 68.99 169 A 1 
+ATOM 1324 N NE  . ARG A 1 169 ? 9.447   7.206   -5.546  1.00 63.53 169 A 1 
+ATOM 1325 C CZ  . ARG A 1 169 ? 10.677  7.691   -5.676  1.00 54.31 169 A 1 
+ATOM 1326 N NH1 . ARG A 1 169 ? 11.208  7.897   -6.848  1.00 51.15 169 A 1 
+ATOM 1327 N NH2 . ARG A 1 169 ? 11.392  7.967   -4.631  1.00 47.83 169 A 1 
+ATOM 1328 N N   . MET A 1 170 ? 4.187   3.929   -8.694  1.00 74.17 170 A 1 
+ATOM 1329 C CA  . MET A 1 170 ? 3.274   3.658   -9.810  1.00 72.99 170 A 1 
+ATOM 1330 C C   . MET A 1 170 ? 1.858   3.348   -9.319  1.00 72.32 170 A 1 
+ATOM 1331 O O   . MET A 1 170 ? 0.897   3.911   -9.841  1.00 70.27 170 A 1 
+ATOM 1332 C CB  . MET A 1 170 ? 3.833   2.513   -10.665 1.00 72.61 170 A 1 
+ATOM 1333 C CG  . MET A 1 170 ? 5.084   2.946   -11.434 1.00 67.60 170 A 1 
+ATOM 1334 S SD  . MET A 1 170 ? 5.902   1.564   -12.274 1.00 61.56 170 A 1 
+ATOM 1335 C CE  . MET A 1 170 ? 7.263   2.397   -13.114 1.00 55.01 170 A 1 
+ATOM 1336 N N   . ASN A 1 171 ? 1.713   2.557   -8.253  1.00 77.31 171 A 1 
+ATOM 1337 C CA  . ASN A 1 171 ? 0.423   2.262   -7.626  1.00 75.20 171 A 1 
+ATOM 1338 C C   . ASN A 1 171 ? -0.248  3.528   -7.068  1.00 72.61 171 A 1 
+ATOM 1339 O O   . ASN A 1 171 ? -1.445  3.713   -7.245  1.00 71.24 171 A 1 
+ATOM 1340 C CB  . ASN A 1 171 ? 0.618   1.240   -6.506  1.00 75.27 171 A 1 
+ATOM 1341 C CG  . ASN A 1 171 ? 0.994   -0.146  -7.003  1.00 70.82 171 A 1 
+ATOM 1342 O OD1 . ASN A 1 171 ? 0.677   -0.569  -8.102  1.00 66.82 171 A 1 
+ATOM 1343 N ND2 . ASN A 1 171 ? 1.626   -0.934  -6.168  1.00 66.04 171 A 1 
+ATOM 1344 N N   . LEU A 1 172 ? 0.509   4.420   -6.421  1.00 74.55 172 A 1 
+ATOM 1345 C CA  . LEU A 1 172 ? 0.002   5.679   -5.870  1.00 71.91 172 A 1 
+ATOM 1346 C C   . LEU A 1 172 ? -0.274  6.737   -6.950  1.00 70.20 172 A 1 
+ATOM 1347 O O   . LEU A 1 172 ? -1.067  7.639   -6.721  1.00 67.68 172 A 1 
+ATOM 1348 C CB  . LEU A 1 172 ? 1.010   6.229   -4.846  1.00 71.15 172 A 1 
+ATOM 1349 C CG  . LEU A 1 172 ? 1.145   5.422   -3.544  1.00 66.39 172 A 1 
+ATOM 1350 C CD1 . LEU A 1 172 ? 2.219   6.076   -2.672  1.00 64.99 172 A 1 
+ATOM 1351 C CD2 . LEU A 1 172 ? -0.157  5.372   -2.757  1.00 63.65 172 A 1 
+ATOM 1352 N N   . LYS A 1 173 ? 0.350   6.650   -8.118  1.00 73.62 173 A 1 
+ATOM 1353 C CA  . LYS A 1 173 ? 0.060   7.542   -9.245  1.00 69.99 173 A 1 
+ATOM 1354 C C   . LYS A 1 173 ? -1.280  7.207   -9.891  1.00 66.96 173 A 1 
+ATOM 1355 O O   . LYS A 1 173 ? -2.031  8.120   -10.211 1.00 61.39 173 A 1 
+ATOM 1356 C CB  . LYS A 1 173 ? 1.216   7.489   -10.253 1.00 66.50 173 A 1 
+ATOM 1357 C CG  . LYS A 1 173 ? 1.038   8.546   -11.355 1.00 60.46 173 A 1 
+ATOM 1358 C CD  . LYS A 1 173 ? 2.169   8.490   -12.389 1.00 57.29 173 A 1 
+ATOM 1359 C CE  . LYS A 1 173 ? 1.872   9.520   -13.486 1.00 51.51 173 A 1 
+ATOM 1360 N NZ  . LYS A 1 173 ? 2.832   9.432   -14.610 1.00 45.26 173 A 1 
+ATOM 1361 N N   . SER A 1 174 ? -1.605  5.928   -10.030 1.00 64.85 174 A 1 
+ATOM 1362 C CA  . SER A 1 174 ? -2.817  5.467   -10.714 1.00 62.10 174 A 1 
+ATOM 1363 C C   . SER A 1 174 ? -4.142  5.939   -10.072 1.00 62.12 174 A 1 
+ATOM 1364 O O   . SER A 1 174 ? -5.021  6.389   -10.802 1.00 57.09 174 A 1 
+ATOM 1365 C CB  . SER A 1 174 ? -2.753  3.942   -10.851 1.00 56.15 174 A 1 
+ATOM 1366 O OG  . SER A 1 174 ? -3.723  3.486   -11.758 1.00 50.43 174 A 1 
+ATOM 1367 N N   . PRO A 1 175 ? -4.307  5.954   -8.726  1.00 59.06 175 A 1 
+ATOM 1368 C CA  . PRO A 1 175 ? -5.502  6.499   -8.084  1.00 56.38 175 A 1 
+ATOM 1369 C C   . PRO A 1 175 ? -5.696  7.993   -8.304  1.00 56.48 175 A 1 
+ATOM 1370 O O   . PRO A 1 175 ? -6.828  8.460   -8.226  1.00 53.56 175 A 1 
+ATOM 1371 C CB  . PRO A 1 175 ? -5.355  6.216   -6.581  1.00 52.47 175 A 1 
+ATOM 1372 C CG  . PRO A 1 175 ? -4.373  5.067   -6.524  1.00 51.31 175 A 1 
+ATOM 1373 C CD  . PRO A 1 175 ? -3.474  5.315   -7.727  1.00 53.50 175 A 1 
+ATOM 1374 N N   . ALA A 1 176 ? -4.635  8.764   -8.561  1.00 55.72 176 A 1 
+ATOM 1375 C CA  . ALA A 1 176 ? -4.749  10.194  -8.807  1.00 54.32 176 A 1 
+ATOM 1376 C C   . ALA A 1 176 ? -5.640  10.457  -10.016 1.00 56.42 176 A 1 
+ATOM 1377 O O   . ALA A 1 176 ? -6.641  11.156  -9.891  1.00 52.25 176 A 1 
+ATOM 1378 C CB  . ALA A 1 176 ? -3.351  10.811  -8.981  1.00 49.29 176 A 1 
+ATOM 1379 N N   . ASP A 1 177 ? -5.354  9.814   -11.135 1.00 54.38 177 A 1 
+ATOM 1380 C CA  . ASP A 1 177 ? -6.103  10.001  -12.377 1.00 55.67 177 A 1 
+ATOM 1381 C C   . ASP A 1 177 ? -7.571  9.556   -12.228 1.00 57.74 177 A 1 
+ATOM 1382 O O   . ASP A 1 177 ? -8.489  10.194  -12.747 1.00 53.31 177 A 1 
+ATOM 1383 C CB  . ASP A 1 177 ? -5.403  9.223   -13.510 1.00 50.98 177 A 1 
+ATOM 1384 C CG  . ASP A 1 177 ? -3.957  9.668   -13.810 1.00 46.16 177 A 1 
+ATOM 1385 O OD1 . ASP A 1 177 ? -3.563  10.792  -13.437 1.00 43.32 177 A 1 
+ATOM 1386 O OD2 . ASP A 1 177 ? -3.216  8.860   -14.419 1.00 42.66 177 A 1 
+ATOM 1387 N N   . GLY A 1 178 ? -7.821  8.479   -11.482 1.00 53.75 178 A 1 
+ATOM 1388 C CA  . GLY A 1 178 ? -9.167  7.966   -11.226 1.00 54.50 178 A 1 
+ATOM 1389 C C   . GLY A 1 178 ? -9.980  8.818   -10.253 1.00 57.06 178 A 1 
+ATOM 1390 O O   . GLY A 1 178 ? -11.124 9.165   -10.538 1.00 53.10 178 A 1 
+ATOM 1391 N N   . SER A 1 179 ? -9.399  9.192   -9.110  1.00 54.83 179 A 1 
+ATOM 1392 C CA  . SER A 1 179 ? -10.085 9.953   -8.057  1.00 57.54 179 A 1 
+ATOM 1393 C C   . SER A 1 179 ? -10.314 11.419  -8.445  1.00 59.34 179 A 1 
+ATOM 1394 O O   . SER A 1 179 ? -11.386 11.951  -8.188  1.00 57.00 179 A 1 
+ATOM 1395 C CB  . SER A 1 179 ? -9.328  9.864   -6.725  1.00 55.40 179 A 1 
+ATOM 1396 O OG  . SER A 1 179 ? -8.014  10.362  -6.836  1.00 50.35 179 A 1 
+ATOM 1397 N N   . GLU A 1 180 ? -9.370  12.064  -9.137  1.00 50.97 180 A 1 
+ATOM 1398 C CA  . GLU A 1 180 ? -9.546  13.423  -9.664  1.00 55.27 180 A 1 
+ATOM 1399 C C   . GLU A 1 180 ? -10.652 13.458  -10.726 1.00 54.98 180 A 1 
+ATOM 1400 O O   . GLU A 1 180 ? -11.476 14.377  -10.742 1.00 54.08 180 A 1 
+ATOM 1401 C CB  . GLU A 1 180 ? -8.221  13.962  -10.239 1.00 55.16 180 A 1 
+ATOM 1402 C CG  . GLU A 1 180 ? -7.173  14.247  -9.150  1.00 50.94 180 A 1 
+ATOM 1403 C CD  . GLU A 1 180 ? -5.841  14.845  -9.654  1.00 48.00 180 A 1 
+ATOM 1404 O OE1 . GLU A 1 180 ? -4.888  14.936  -8.846  1.00 46.14 180 A 1 
+ATOM 1405 O OE2 . GLU A 1 180 ? -5.776  15.302  -10.817 1.00 46.40 180 A 1 
+ATOM 1406 N N   . ARG A 1 181 ? -10.754 12.444  -11.581 1.00 47.14 181 A 1 
+ATOM 1407 C CA  . ARG A 1 181 ? -11.841 12.330  -12.554 1.00 51.41 181 A 1 
+ATOM 1408 C C   . ARG A 1 181 ? -13.204 12.168  -11.884 1.00 48.11 181 A 1 
+ATOM 1409 O O   . ARG A 1 181 ? -14.161 12.809  -12.328 1.00 48.96 181 A 1 
+ATOM 1410 C CB  . ARG A 1 181 ? -11.538 11.176  -13.524 1.00 52.81 181 A 1 
+ATOM 1411 C CG  . ARG A 1 181 ? -12.585 11.094  -14.640 1.00 48.43 181 A 1 
+ATOM 1412 C CD  . ARG A 1 181 ? -12.216 9.987   -15.624 1.00 47.20 181 A 1 
+ATOM 1413 N NE  . ARG A 1 181 ? -13.222 9.871   -16.680 1.00 43.37 181 A 1 
+ATOM 1414 C CZ  . ARG A 1 181 ? -13.169 9.064   -17.742 1.00 40.13 181 A 1 
+ATOM 1415 N NH1 . ARG A 1 181 ? -12.161 8.263   -17.923 1.00 37.53 181 A 1 
+ATOM 1416 N NH2 . ARG A 1 181 ? -14.138 9.060   -18.607 1.00 35.06 181 A 1 
+ATOM 1417 N N   . LEU A 1 182 ? -13.307 11.353  -10.835 1.00 39.70 182 A 1 
+ATOM 1418 C CA  . LEU A 1 182 ? -14.545 11.192  -10.068 1.00 41.23 182 A 1 
+ATOM 1419 C C   . LEU A 1 182 ? -14.939 12.500  -9.368  1.00 38.26 182 A 1 
+ATOM 1420 O O   . LEU A 1 182 ? -16.087 12.929  -9.495  1.00 37.99 182 A 1 
+ATOM 1421 C CB  . LEU A 1 182 ? -14.391 10.050  -9.047  1.00 43.11 182 A 1 
+ATOM 1422 C CG  . LEU A 1 182 ? -14.371 8.638   -9.665  1.00 39.79 182 A 1 
+ATOM 1423 C CD1 . LEU A 1 182 ? -13.986 7.608   -8.598  1.00 36.07 182 A 1 
+ATOM 1424 C CD2 . LEU A 1 182 ? -15.739 8.242   -10.238 1.00 40.00 182 A 1 
+ATOM 1425 N N   . ALA A 1 183 ? -13.993 13.198  -8.744  1.00 39.78 183 A 1 
+ATOM 1426 C CA  . ALA A 1 183 ? -14.234 14.487  -8.110  1.00 44.75 183 A 1 
+ATOM 1427 C C   . ALA A 1 183 ? -14.781 15.536  -9.099  1.00 41.27 183 A 1 
+ATOM 1428 O O   . ALA A 1 183 ? -15.687 16.294  -8.769  1.00 41.40 183 A 1 
+ATOM 1429 C CB  . ALA A 1 183 ? -12.936 14.968  -7.456  1.00 47.76 183 A 1 
+ATOM 1430 N N   . CYS A 1 184 ? -14.283 15.566  -10.330 1.00 32.19 184 A 1 
+ATOM 1431 C CA  . CYS A 1 184 ? -14.804 16.453  -11.369 1.00 34.55 184 A 1 
+ATOM 1432 C C   . CYS A 1 184 ? -16.255 16.121  -11.755 1.00 32.30 184 A 1 
+ATOM 1433 O O   . CYS A 1 184 ? -17.027 17.032  -12.013 1.00 33.52 184 A 1 
+ATOM 1434 C CB  . CYS A 1 184 ? -13.906 16.378  -12.608 1.00 35.54 184 A 1 
+ATOM 1435 S SG  . CYS A 1 184 ? -12.309 17.176  -12.301 1.00 28.71 184 A 1 
+ATOM 1436 N N   . VAL A 1 185 ? -16.627 14.841  -11.807 1.00 32.00 185 A 1 
+ATOM 1437 C CA  . VAL A 1 185 ? -17.999 14.423  -12.132 1.00 35.57 185 A 1 
+ATOM 1438 C C   . VAL A 1 185 ? -18.967 14.863  -11.039 1.00 35.39 185 A 1 
+ATOM 1439 O O   . VAL A 1 185 ? -19.999 15.449  -11.362 1.00 34.01 185 A 1 
+ATOM 1440 C CB  . VAL A 1 185 ? -18.069 12.909  -12.398 1.00 34.30 185 A 1 
+ATOM 1441 C CG1 . VAL A 1 185 ? -19.510 12.397  -12.549 1.00 28.66 185 A 1 
+ATOM 1442 C CG2 . VAL A 1 185 ? -17.339 12.560  -13.699 1.00 31.95 185 A 1 
+ATOM 1443 N N   . ASP A 1 186 ? -18.617 14.684  -9.766  1.00 26.03 186 A 1 
+ATOM 1444 C CA  . ASP A 1 186 ? -19.470 15.041  -8.632  1.00 30.53 186 A 1 
+ATOM 1445 C C   . ASP A 1 186 ? -19.718 16.557  -8.523  1.00 28.96 186 A 1 
+ATOM 1446 O O   . ASP A 1 186 ? -20.795 16.987  -8.127  1.00 28.96 186 A 1 
+ATOM 1447 C CB  . ASP A 1 186 ? -18.843 14.524  -7.327  1.00 31.67 186 A 1 
+ATOM 1448 C CG  . ASP A 1 186 ? -18.893 13.003  -7.161  1.00 27.53 186 A 1 
+ATOM 1449 O OD1 . ASP A 1 186 ? -19.534 12.311  -7.982  1.00 25.82 186 A 1 
+ATOM 1450 O OD2 . ASP A 1 186 ? -18.270 12.524  -6.186  1.00 26.76 186 A 1 
+ATOM 1451 N N   . ILE A 1 187 ? -18.761 17.391  -8.925  1.00 27.63 187 A 1 
+ATOM 1452 C CA  . ILE A 1 187 ? -18.912 18.855  -8.931  1.00 31.11 187 A 1 
+ATOM 1453 C C   . ILE A 1 187 ? -19.864 19.333  -10.043 1.00 31.52 187 A 1 
+ATOM 1454 O O   . ILE A 1 187 ? -20.398 20.441  -9.981  1.00 30.21 187 A 1 
+ATOM 1455 C CB  . ILE A 1 187 ? -17.516 19.518  -9.019  1.00 30.68 187 A 1 
+ATOM 1456 C CG1 . ILE A 1 187 ? -16.700 19.239  -7.735  1.00 27.97 187 A 1 
+ATOM 1457 C CG2 . ILE A 1 187 ? -17.587 21.044  -9.238  1.00 29.65 187 A 1 
+ATOM 1458 C CD1 . ILE A 1 187 ? -15.195 19.519  -7.875  1.00 27.09 187 A 1 
+ATOM 1459 N N   . THR A 1 188 ? -20.072 18.530  -11.088 1.00 24.86 188 A 1 
+ATOM 1460 C CA  . THR A 1 188 ? -20.902 18.888  -12.249 1.00 29.77 188 A 1 
+ATOM 1461 C C   . THR A 1 188 ? -22.350 18.385  -12.175 1.00 30.53 188 A 1 
+ATOM 1462 O O   . THR A 1 188 ? -23.119 18.680  -13.097 1.00 29.38 188 A 1 
+ATOM 1463 C CB  . THR A 1 188 ? -20.261 18.460  -13.575 1.00 27.82 188 A 1 
+ATOM 1464 O OG1 . THR A 1 188 ? -19.938 17.094  -13.610 1.00 24.10 188 A 1 
+ATOM 1465 C CG2 . THR A 1 188 ? -18.980 19.239  -13.870 1.00 24.49 188 A 1 
+ATOM 1466 N N   . GLN A 1 189 ? -22.708 17.632  -11.136 1.00 23.14 189 A 1 
+ATOM 1467 C CA  . GLN A 1 189 ? -24.064 17.132  -10.881 1.00 29.12 189 A 1 
+ATOM 1468 C C   . GLN A 1 189 ? -24.784 18.004  -9.838  1.00 26.08 189 A 1 
+ATOM 1469 O O   . GLN A 1 189 ? -26.015 18.169  -9.992  1.00 23.33 189 A 1 
+ATOM 1470 C CB  . GLN A 1 189 ? -24.013 15.671  -10.415 1.00 26.87 189 A 1 
+ATOM 1471 C CG  . GLN A 1 189 ? -23.602 14.733  -11.559 1.00 23.48 189 A 1 
+ATOM 1472 C CD  . GLN A 1 189 ? -23.665 13.244  -11.205 1.00 21.61 189 A 1 
+ATOM 1473 O OE1 . GLN A 1 189 ? -24.046 12.804  -10.128 1.00 21.55 189 A 1 
+ATOM 1474 N NE2 . GLN A 1 189 ? -23.303 12.378  -12.120 1.00 23.10 189 A 1 
+ATOM 1475 O OXT . GLN A 1 189 ? -24.089 18.457  -8.899  1.00 23.38 189 A 1 
+#
